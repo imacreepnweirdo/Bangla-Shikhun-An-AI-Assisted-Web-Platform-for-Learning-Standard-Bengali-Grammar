@@ -32,7 +32,7 @@ This repository contains multiple components:
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/imacreepnweirdo/Bangla-Shikhun-An-AI-Assisted-Web-Platform-for-Learning-Standard-Bengali-Grammar
 cd BanglaLanguageLearningold
 ```
 
