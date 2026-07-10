@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Noto Sans Bengali', 'Noto Serif Bengali', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply text-gray-900 bg-gray-50;
+  }
+  
+  /* Bengali text optimizations */
+  .bengali-text {
+    @apply font-bengali;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+  }
+  
+  /* Input field styling for Bengali */
+  input[type="text"],
+  textarea {
+    @apply font-bengali;
+  }
+  
+  /* Focus styles for accessibility */
+  *:focus {
+    @apply outline-none ring-2 ring-bengal-500 ring-offset-2;
+  }
+}
+
+@layer components {
+  .btn-bengali {
+    @apply font-bengali font-medium;
+  }
+  
+  .text-bengali {
+    @apply font-bengali;
+  }
+}

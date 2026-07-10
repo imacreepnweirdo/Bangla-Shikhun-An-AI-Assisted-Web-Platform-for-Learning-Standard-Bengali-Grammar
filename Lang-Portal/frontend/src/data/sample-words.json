@@ -1,0 +1,12 @@
+[
+  {"id": 1, "bengali": "বাংলা", "english": "Bengali", "transliteration": "Bangla", "part_of_speech": "বিশেষ্য", "grammar_tags": ["ণত্ব", "সর্বনাম"], "example_sentence": "বাংলা আমার মাতৃভাষা।", "correct_count": 15, "wrong_count": 3},
+  {"id": 2, "bengali": "শিক্ষা", "english": "Education", "transliteration": "Shikkha", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সমাস", "স্ত্রীবাচক"], "example_sentence": "শিক্ষা জ্ঞানের আলো।", "correct_count": 12, "wrong_count": 5},
+  {"id": 3, "bengali": "ব্যাকরণ", "english": "Grammar", "transliteration": "Byakoron", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সমাস", "তদ্ধিত"], "example_sentence": "ব্যাকরণ ভাষার নিয়ম।", "correct_count": 8, "wrong_count": 7},
+  {"id": 4, "bengali": "সাহিত্য", "english": "Literature", "transliteration": "Sahitto", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সমাস", "তদ্ধিত"], "example_sentence": "বাংলা সাহিত্য সমৃদ্ধ।", "correct_count": 10, "wrong_count": 2},
+  {"id": 5, "bengali": "ছাত্র", "english": "Student", "transliteration": "Chhatro", "part_of_speech": "বিশেষ্য", "grammar_tags": ["কারক", "বিভক্তি"], "example_sentence": "ছাত্ররা পড়াশোনা করে।", "correct_count": 20, "wrong_count": 4},
+  {"id": 6, "bengali": "বিদ্যালয়", "english": "School", "transliteration": "Bidyaloy", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সমাস", "স্ত্রীবাচক"], "example_sentence": "বিদ্যালয়ে শিক্ষা দেওয়া হয়।", "correct_count": 18, "wrong_count": 6},
+  {"id": 7, "bengali": "অনুশীলন", "english": "Practice", "transliteration": "Onushilon", "part_of_speech": "বিশেষ্য", "grammar_tags": ["তদ্ধিত", "কর্মধারয়"], "example_sentence": "নিয়মিত অনুশীলনে দক্ষতা বাড়ে।", "correct_count": 14, "wrong_count": 3},
+  {"id": 8, "bengali": "ভাষা", "english": "Language", "transliteration": "Bhasha", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্ত্রীবাচক", "সমাস"], "example_sentence": "ভাষা মানুষের পরিচয়।", "correct_count": 22, "wrong_count": 1},
+  {"id": 9, "bengali": "বর্ণমালা", "english": "Alphabet", "transliteration": "Bornomala", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সমাস", "তদ্ধিত"], "example_sentence": "বাংলা বর্ণমালায় ৫০টি বর্ণ আছে।", "correct_count": 16, "wrong_count": 4},
+  {"id": 10, "bengali": "বাক্য", "english": "Sentence", "transliteration": "Bakko", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্ত্রীবাচক"], "example_sentence": "বাক্য অর্থপূর্ণ হয়।", "correct_count": 19, "wrong_count": 2}
+]

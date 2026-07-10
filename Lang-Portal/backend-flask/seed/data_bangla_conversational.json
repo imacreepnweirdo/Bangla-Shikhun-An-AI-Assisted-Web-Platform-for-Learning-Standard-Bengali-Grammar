@@ -1,0 +1,77 @@
+[
+  { "bengali": "আমি", "transliteration": "ami", "english": "I / me", "part_of_speech": "সর্বনাম", "grammar_tags": ["ব্যক্তিবাচক"], "phonetic_hint": "আ-মি" },
+  { "bengali": "তুমি", "transliteration": "tumi", "english": "you (informal)", "part_of_speech": "সর্বনাম", "grammar_tags": ["ব্যক্তিবাচক"], "phonetic_hint": "তু-মি" },
+  { "bengali": "আপনি", "transliteration": "apni", "english": "you (polite)", "part_of_speech": "সর্বনাম", "grammar_tags": ["ব্যক্তিবাচক"], "phonetic_hint": "আপ-নি" },
+  { "bengali": "সে", "transliteration": "se", "english": "he / she", "part_of_speech": "সর্বনাম", "grammar_tags": ["ব্যক্তিবাচক"], "phonetic_hint": "সে" },
+  { "bengali": "আমরা", "transliteration": "amra", "english": "we", "part_of_speech": "সর্বনাম", "grammar_tags": ["ব্যক্তিবাচক"], "phonetic_hint": "আম-রা" },
+  { "bengali": "তারা", "transliteration": "tara", "english": "they", "part_of_speech": "সর্বনাম", "grammar_tags": ["ব্যক্তিবাচক"], "phonetic_hint": "তা-রা" },
+
+  { "bengali": "এটা", "transliteration": "eta", "english": "this (thing)", "part_of_speech": "সর্বনাম", "grammar_tags": ["নির্দেশক"], "phonetic_hint": "এ-টা" },
+  { "bengali": "ওটা", "transliteration": "ota", "english": "that (thing)", "part_of_speech": "সর্বনাম", "grammar_tags": ["নির্দেশক"], "phonetic_hint": "ও-টা" },
+  { "bengali": "এখানে", "transliteration": "ekhane", "english": "here", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["স্থান"], "phonetic_hint": "এখা-নে" },
+  { "bengali": "ওখানে", "transliteration": "okhane", "english": "there", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["স্থান"], "phonetic_hint": "ওখা-নে" },
+  { "bengali": "আজ", "transliteration": "aj", "english": "today", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সময়"], "phonetic_hint": "আজ" },
+  { "bengali": "কাল", "transliteration": "kal", "english": "tomorrow / yesterday", "part_of_speech": "বিশেষ্য", "grammar_tags": ["সময়"], "phonetic_hint": "কাল" },
+  { "bengali": "এখন", "transliteration": "ekhon", "english": "now", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["সময়"], "phonetic_hint": "এ-খন" },
+
+  { "bengali": "হ্যাঁ", "transliteration": "hya", "english": "yes", "part_of_speech": "অব্যয়", "grammar_tags": ["সম্মতি"], "phonetic_hint": "হ্যাঁ" },
+  { "bengali": "না", "transliteration": "na", "english": "no / not", "part_of_speech": "অব্যয়", "grammar_tags": ["নিষেধ"], "phonetic_hint": "না" },
+  { "bengali": "ঠিক", "transliteration": "thik", "english": "okay / correct", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "ঠিক" },
+
+  { "bengali": "ধন্যবাদ", "transliteration": "dhonnobad", "english": "thank you", "part_of_speech": "অব্যয়", "grammar_tags": ["শিষ্টাচার"], "phonetic_hint": "ধন্-ন্য-বাদ" },
+  { "bengali": "দুঃখিত", "transliteration": "dukkhito", "english": "sorry", "part_of_speech": "বিশেষণ", "grammar_tags": ["শিষ্টাচার"], "phonetic_hint": "দুক্-খি-তো" },
+  { "bengali": "অনুগ্রহ করে", "transliteration": "onugroho kore", "english": "please", "part_of_speech": "অব্যয়", "grammar_tags": ["শিষ্টাচার"], "phonetic_hint": "অ-নু-গ্র-হ ক-রে" },
+
+  { "bengali": "কি", "transliteration": "ki", "english": "what", "part_of_speech": "সর্বনাম", "grammar_tags": ["প্রশ্নবাচক"], "phonetic_hint": "কি" },
+  { "bengali": "কেন", "transliteration": "keno", "english": "why", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["প্রশ্নবাচক"], "phonetic_hint": "কে-নো" },
+  { "bengali": "কখন", "transliteration": "kokhon", "english": "when", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["প্রশ্নবাচক"], "phonetic_hint": "ক-খন" },
+  { "bengali": "কোথায়", "transliteration": "kothay", "english": "where", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["প্রশ্নবাচক"], "phonetic_hint": "কো-থায়" },
+  { "bengali": "কিভাবে", "transliteration": "kibhabe", "english": "how", "part_of_speech": "ক্রিয়া-বিশেষণ", "grammar_tags": ["প্রশ্নবাচক"], "phonetic_hint": "কি-ভা-বে" },
+  { "bengali": "কত", "transliteration": "koto", "english": "how many / how much", "part_of_speech": "বিশেষণ", "grammar_tags": ["প্রশ্নবাচক"], "phonetic_hint": "ক-তো" },
+
+  { "bengali": "ভালো", "transliteration": "bhalo", "english": "good / well", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "ভা-লো" },
+  { "bengali": "খারাপ", "transliteration": "kharap", "english": "bad", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "খা-রাপ" },
+  { "bengali": "বড়", "transliteration": "boro", "english": "big", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "বো-ড়ো" },
+  { "bengali": "ছোট", "transliteration": "chhoto", "english": "small", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "ছো-টো" },
+  { "bengali": "নতুন", "transliteration": "notun", "english": "new", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "ন-তুন" },
+  { "bengali": "পুরোনো", "transliteration": "purono", "english": "old", "part_of_speech": "বিশেষণ", "grammar_tags": ["গুণ"], "phonetic_hint": "পু-রো-নো" },
+
+  { "bengali": "আমি জানি", "transliteration": "ami jani", "english": "I know", "part_of_speech": "বাক্যাংশ", "grammar_tags": ["কথোপকথন"], "phonetic_hint": "আ-মি জা-নি" },
+  { "bengali": "আমি বুঝি না", "transliteration": "ami bujhi na", "english": "I don't understand", "part_of_speech": "বাক্যাংশ", "grammar_tags": ["কথোপকথন"], "phonetic_hint": "আ-মি বু-ঝি না" },
+  { "bengali": "আবার বলুন", "transliteration": "abar bolun", "english": "say it again", "part_of_speech": "বাক্যাংশ", "grammar_tags": ["কথোপকথন"], "phonetic_hint": "আ-বার বো-লুন" },
+
+  { "bengali": "খাওয়া", "transliteration": "khawa", "english": "to eat", "part_of_speech": "ক্রিয়া", "grammar_tags": ["কর্ম"], "phonetic_hint": "খা-ও-য়া" },
+  { "bengali": "পান করা", "transliteration": "pan kora", "english": "to drink", "part_of_speech": "ক্রিয়া", "grammar_tags": ["কর্ম"], "phonetic_hint": "পান ক-রা" },
+  { "bengali": "যাওয়া", "transliteration": "jaowa", "english": "to go", "part_of_speech": "ক্রিয়া", "grammar_tags": ["গতি"], "phonetic_hint": "যা-ও-য়া" },
+  { "bengali": "আসা", "transliteration": "asha", "english": "to come", "part_of_speech": "ক্রিয়া", "grammar_tags": ["গতি"], "phonetic_hint": "আ-শা" },
+  { "bengali": "দেখা", "transliteration": "dekha", "english": "to see", "part_of_speech": "ক্রিয়া", "grammar_tags": ["ইন্দ্রিয়"], "phonetic_hint": "দে-খা" },
+  { "bengali": "শোনা", "transliteration": "shona", "english": "to hear", "part_of_speech": "ক্রিয়া", "grammar_tags": ["ইন্দ্রিয়"], "phonetic_hint": "শো-না" },
+  { "bengali": "বলা", "transliteration": "bola", "english": "to say", "part_of_speech": "ক্রিয়া", "grammar_tags": ["ভাষা"], "phonetic_hint": "বো-লা" },
+  { "bengali": "করা", "transliteration": "kora", "english": "to do", "part_of_speech": "ক্রিয়া", "grammar_tags": ["কর্ম"], "phonetic_hint": "কো-রা" },
+  { "bengali": "হওয়া", "transliteration": "howa", "english": "to be / become", "part_of_speech": "ক্রিয়া", "grammar_tags": ["অবস্থা"], "phonetic_hint": "হ-ও-য়া" },
+  { "bengali": "চাই", "transliteration": "chai", "english": "want", "part_of_speech": "ক্রিয়া", "grammar_tags": ["ইচ্ছা"], "phonetic_hint": "চাই" },
+
+  { "bengali": "পানি", "transliteration": "pani", "english": "water", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "পা-নি" },
+  { "bengali": "চা", "transliteration": "cha", "english": "tea", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "চা" },
+  { "bengali": "ভাত", "transliteration": "bhat", "english": "rice", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "ভাত" },
+  { "bengali": "রুটি", "transliteration": "ruti", "english": "bread", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "রু-টি" },
+  { "bengali": "ডাল", "transliteration": "dal", "english": "lentils", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "ডাল" },
+  { "bengali": "মাছ", "transliteration": "machh", "english": "fish", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "মাছ" },
+  { "bengali": "মাংস", "transliteration": "mangsho", "english": "meat", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "মাং-সো" },
+  { "bengali": "ডিম", "transliteration": "dim", "english": "egg", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "ডিম" },
+  { "bengali": "সবজি", "transliteration": "shobji", "english": "vegetables", "part_of_speech": "বিশেষ্য", "grammar_tags": ["খাদ্য"], "phonetic_hint": "শোব-জি" },
+
+  { "bengali": "বাড়ি", "transliteration": "bari", "english": "home", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্থান"], "phonetic_hint": "বা-ড়ি" },
+  { "bengali": "স্কুল", "transliteration": "school", "english": "school", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্থান"], "phonetic_hint": "স্কুল" },
+  { "bengali": "কলেজ", "transliteration": "college", "english": "college", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্থান"], "phonetic_hint": "ক-লেজ" },
+  { "bengali": "হাসপাতাল", "transliteration": "hashpatal", "english": "hospital", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্থান"], "phonetic_hint": "হাস-পা-তাল" },
+  { "bengali": "বাজার", "transliteration": "bajar", "english": "market", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্থান"], "phonetic_hint": "বা-জার" },
+  { "bengali": "দোকান", "transliteration": "dokan", "english": "shop", "part_of_speech": "বিশেষ্য", "grammar_tags": ["স্থান"], "phonetic_hint": "দো-কান" },
+
+  { "bengali": "এক", "transliteration": "ek", "english": "one", "part_of_speech": "সংখ্যাবাচক", "grammar_tags": ["সংখ্যা"], "phonetic_hint": "এক" },
+  { "bengali": "দুই", "transliteration": "dui", "english": "two", "part_of_speech": "সংখ্যাবাচক", "grammar_tags": ["সংখ্যা"], "phonetic_hint": "দুই" },
+  { "bengali": "তিন", "transliteration": "tin", "english": "three", "part_of_speech": "সংখ্যাবাচক", "grammar_tags": ["সংখ্যা"], "phonetic_hint": "তিন" },
+  { "bengali": "চার", "transliteration": "char", "english": "four", "part_of_speech": "সংখ্যাবাচক", "grammar_tags": ["সংখ্যা"], "phonetic_hint": "চার" },
+  { "bengali": "পাঁচ", "transliteration": "pach", "english": "five", "part_of_speech": "সংখ্যাবাচক", "grammar_tags": ["সংখ্যা"], "phonetic_hint": "পাঁচ" }
+]
+

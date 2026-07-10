@@ -1,0 +1,1074 @@
+[
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 1,
+    "level": 1,
+    "question": "বাংলা বর্ণমালায় মোট কয়টি বর্ণ আছে?",
+    "payload_json": "{\"opts\": [\"৪৮টি\", \"৪৯টি\", \"৫০টি\", \"৫২টি\"], \"correct\": \"৫০টি\", \"explanation\": \"বাংলা বর্ণমালায় ১১টি স্বরবর্ণ ও ৩৯টি ব্যঞ্জনবর্ণ মিলিয়ে মোট ৫০টি বর্ণ আছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 1,
+    "level": 1,
+    "question": "ধ্বনির লিখিত রূপকে কী বলে?",
+    "payload_json": "{\"opts\": [\"শব্দ\", \"বর্ণ\", \"পদ\", \"বাক্য\"], \"correct\": \"বর্ণ\", \"explanation\": \"ধ্বনির লিখিত বা মুদ্রিত রূপকে বর্ণ বলে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 1,
+    "level": 1,
+    "question": "বাংলা লিপি কোন লিপি থেকে উৎপত্তি হয়েছে?",
+    "payload_json": "{\"opts\": [\"দেবনাগরী\", \"ব্রাহ্মী\", \"আরবি\", \"রোমান\"], \"correct\": \"ব্রাহ্মী\", \"explanation\": \"বাংলা লিপি প্রাচীন ব্রাহ্মী লিপি থেকে ক্রমবিকশিত হয়েছে।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 1,
+    "level": 1,
+    "question": "ধ্বনি চোখে দেখা যায়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"ধ্বনি কানে শোনা যায়, চোখে দেখা যায় না। বর্ণ চোখে দেখা যায়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 1,
+    "level": 1,
+    "question": "বাংলা বর্ণমালায় স্বরবর্ণ ১১টি।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, বাংলায় স্বরবর্ণ ১১টি: অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 2,
+    "level": 1,
+    "question": "বাংলায় স্বরবর্ণ কয়টি?",
+    "payload_json": "{\"opts\": [\"৯টি\", \"১০টি\", \"১১টি\", \"১২টি\"], \"correct\": \"১১টি\", \"explanation\": \"বাংলায় স্বরবর্ণ ১১টি: অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 2,
+    "level": 1,
+    "question": "নিচের কোনটি যৌগিক স্বর?",
+    "payload_json": "{\"opts\": [\"অ\", \"আ\", \"ঐ\", \"এ\"], \"correct\": \"ঐ\", \"explanation\": \"ঐ (অ+ই) এবং ঔ (অ+উ) হলো যৌগিক স্বর।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 2,
+    "level": 1,
+    "question": "\"ঋতু\" শব্দে কোন কারচিহ্ন আছে?",
+    "payload_json": "{\"opts\": [\"ই-কার\", \"উ-কার\", \"ঋ-কার\", \"এ-কার\"], \"correct\": \"ঋ-কার\", \"explanation\": \"\\\"ঋতু\\\" শব্দে ত-এর সাথে ঋ-কার (ৃ) যুক্ত আছে: ত+ৃ = তৃ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 2,
+    "level": 1,
+    "question": "বাংলায় \"ই\" এবং \"ঈ\" উচ্চারণ সম্পূর্ণ আলাদা।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"আধুনিক বাংলায় ই এবং ঈ একইভাবে উচ্চারিত হয়, শুধু বানানে পার্থক্য আছে।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 2,
+    "level": 1,
+    "question": "\"অ\" বর্ণের নিজস্ব কোনো কারচিহ্ন নেই।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"অ\\\" বর্ণের কোনো কারচিহ্ন নেই। অন্য সব স্বরবর্ণের কারচিহ্ন আছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 3,
+    "level": 1,
+    "question": "বাংলায় ব্যঞ্জনবর্ণ কয়টি?",
+    "payload_json": "{\"opts\": [\"৩৫টি\", \"৩৭টি\", \"৩৯টি\", \"৪১টি\"], \"correct\": \"৩৯টি\", \"explanation\": \"বাংলায় ব্যঞ্জনবর্ণ মোট ৩৯টি।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 3,
+    "level": 1,
+    "question": "\"ণ\" কোন বর্গের বর্ণ?",
+    "payload_json": "{\"opts\": [\"ক-বর্গ\", \"চ-বর্গ\", \"ট-বর্গ\", \"ত-বর্গ\"], \"correct\": \"ট-বর্গ\", \"explanation\": \"\\\"ণ\\\" হলো ট-বর্গের নাসিক্য বর্ণ (ট ঠ ড ঢ ণ)।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 3,
+    "level": 1,
+    "question": "অন্তঃস্থ বর্ণ কয়টি?",
+    "payload_json": "{\"opts\": [\"৩টি\", \"৪টি\", \"৫টি\", \"৬টি\"], \"correct\": \"৪টি\", \"explanation\": \"অন্তঃস্থ বর্ণ ৪টি: য, র, ল, ব।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 3,
+    "level": 1,
+    "question": "\"শ\" একটি ঊষ্মবর্ণ।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, শ, ষ, স, হ — এই চারটি ঊষ্মবর্ণ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 3,
+    "level": 1,
+    "question": "\"প\" একটি মহাপ্রাণ বর্ণ।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"প\\\" অল্পপ্রাণ বর্ণ। \\\"ফ\\\" হলো মহাপ্রাণ বর্ণ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 4,
+    "level": 1,
+    "question": "কোন কারচিহ্নটি বর্ণের বামদিকে বসে?",
+    "payload_json": "{\"opts\": [\"আ-কার\", \"ই-কার\", \"ঈ-কার\", \"উ-কার\"], \"correct\": \"ই-কার\", \"explanation\": \"ই-কার (ি), এ-কার (ে), ঐ-কার (ৈ) বর্ণের বামদিকে বসে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 4,
+    "level": 1,
+    "question": "\"চাঁদ\" শব্দে কোন বিশেষ চিহ্ন ব্যবহার হয়েছে?",
+    "payload_json": "{\"opts\": [\"অনুস্বার\", \"বিসর্গ\", \"চন্দ্রবিন্দু\", \"হসন্ত\"], \"correct\": \"চন্দ্রবিন্দু\", \"explanation\": \"\\\"চাঁদ\\\" শব্দে চন্দ্রবিন্দু (ঁ) ব্যবহার হয়েছে, যা অনুনাসিক ধ্বনি বোঝায়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 4,
+    "level": 1,
+    "question": "বাংলায় মোট ১০টি কারচিহ্ন আছে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, আ-কার, ই-কার, ঈ-কার, উ-কার, ঊ-কার, ঋ-কার, এ-কার, ঐ-কার, ও-কার, ঔ-কার — মোট ১০টি।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "borno_o_dhoni",
+    "lesson_id": 4,
+    "level": 1,
+    "question": "\"অনুস্বার\" ও \"বিসর্গ\" উভয়ই স্বরবর্ণ।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"অনুস্বার (ং) ও বিসর্গ (ঃ) স্বরবর্ণ নয়, এগুলো বিশেষ চিহ্ন।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 5,
+    "level": 2,
+    "question": "\"প্রিয়\" শব্দে কোন ফলা আছে?",
+    "payload_json": "{\"opts\": [\"ব-ফলা\", \"র-ফলা\", \"ন-ফলা\", \"ম-ফলা\"], \"correct\": \"র-ফলা\", \"explanation\": \"\\\"প্রিয়\\\" = প + র-ফলা + ি + য়। এখানে \\\"প\\\"-এর সাথে র-ফলা যুক্ত হয়েছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 5,
+    "level": 2,
+    "question": "\"কর্ম\" শব্দে কোনটি আছে?",
+    "payload_json": "{\"opts\": [\"র-ফলা\", \"রেফ\", \"ম-ফলা\", \"ব-ফলা\"], \"correct\": \"রেফ\", \"explanation\": \"\\\"কর্ম\\\" = ক + রেফ + ম। \\\"র\\\" আগে থাকায় রেফ হয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 5,
+    "level": 2,
+    "question": "ব-ফলা সবসময় উচ্চারিত হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"ব-ফলা অধিকাংশ ক্ষেত্রে উচ্চারিত হয় না। যেমন \\\"বিশ্ব\\\" শব্দে ব-ফলা নীরব।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 5,
+    "level": 2,
+    "question": "\"র\" পরে থাকলে রেফ হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"র\\\" আগে থাকলে রেফ হয়, পরে থাকলে র-ফলা হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 6,
+    "level": 2,
+    "question": "\"ক্ষ\" যুক্তবর্ণটি কোন দুটি বর্ণ দিয়ে গঠিত?",
+    "payload_json": "{\"opts\": [\"ক্+ষ\", \"ক্+শ\", \"খ্+ষ\", \"ক্+স\"], \"correct\": \"ক্+ষ\", \"explanation\": \"\\\"ক্ষ\\\" = ক্ + ষ। এটি একটি গুরুত্বপূর্ণ যুক্তবর্ণ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 6,
+    "level": 2,
+    "question": "\"জ্ঞান\" শব্দে \"জ্ঞ\"-এর উচ্চারণ কেমন?",
+    "payload_json": "{\"opts\": [\"জ্+ঞ = \\\"জঞা\\\"\", \"\\\"গ্যাঁ\\\" এর মতো\", \"\\\"জ্ন\\\" এর মতো\", \"\\\"ঝান\\\" এর মতো\"], \"correct\": \"\\\"গ্যাঁ\\\" এর মতো\", \"explanation\": \"\\\"জ্ঞ\\\" উচ্চারণ হয় \\\"গ্যাঁ\\\" এর মতো। তাই \\\"জ্ঞান\\\" উচ্চারিত হয় \\\"গ্যান\\\"।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 6,
+    "level": 2,
+    "question": "\"ত্র\" = ত্ + র হলে এটি একটি যুক্তবর্ণ।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"ত্র\\\" হলো ত্ ও র-এর যুক্তরূপ। উদাহরণ: ত্রুটি, ছাত্র।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "juktoborno_fola",
+    "lesson_id": 6,
+    "level": 2,
+    "question": "\"ক্ষ\" = ক্ + শ।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"ক্ষ\\\" = ক্ + ষ (মূর্ধন্য ষ), শ (তালব্য শ) নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "নিচের কোন শব্দের বানান সঠিক?",
+    "payload_json": "{\"opts\": [\"ঘন্টা\", \"ঘণ্টা\", \"ঘোনটা\", \"ঘন্তা\"], \"correct\": \"ঘণ্টা\", \"explanation\": \"\\\"ট\\\"-এর আগে মূর্ধন্য \\\"ণ\\\" হয়, তাই \\\"ঘণ্টা\\\" সঠিক।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "\"পরিণাম\" শব্দে ণত্ববিধানের কোন নিয়ম প্রযোজ্য?",
+    "payload_json": "{\"opts\": [\"র-এর পরে ণ\", \"ঋ-কার-এর পরে ণ\", \"পরি-উপসর্গের পরে ণ\", \"ট-বর্গের আগে ণ\"], \"correct\": \"পরি-উপসর্গের পরে ণ\", \"explanation\": \"\\\"পরিণাম\\\" = পরি + ণাম। \\\"পরি\\\" উপসর্গের পরে \\\"ন\\\" মূর্ধন্য ণ হয়ে যায়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "কোন শব্দে ণত্ববিধান প্রযোজ্য নয়?",
+    "payload_json": "{\"opts\": [\"রণ\", \"তৃণ\", \"বানান\", \"ঘণ্টা\"], \"correct\": \"বানান\", \"explanation\": \"\\\"বানান\\\" একটি তদ্ভব শব্দ। ণত্ববিধান শুধু তৎসম শব্দে প্রযোজ্য।\"}"
+  },
+  {
+    "item_type": "fill",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "কৃষ্__ (ণ/ন)",
+    "payload_json": "{\"answer\": \"ণ\", \"hint\": \"ষ-এর পরে ণ হয়\"}"
+  },
+  {
+    "item_type": "fill",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "ঘ__টা (ণ/ন)",
+    "payload_json": "{\"answer\": \"ণ\", \"hint\": \"ট-এর আগে ণ হয়\"}"
+  },
+  {
+    "item_type": "fill",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "প্র__াম (ণ/ন)",
+    "payload_json": "{\"answer\": \"ণ\", \"hint\": \"প্র উপসর্গের পরে ণ হয়\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "\"রাণী\" শব্দে ণ ব্যবহার সঠিক।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"র\\\"-এর পরে ণ হয়, তাই \\\"রাণী\\\" সঠিক।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 7,
+    "level": 3,
+    "question": "ণত্ববিধান তদ্ভব শব্দেও প্রযোজ্য।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"ণত্ববিধান শুধু তৎসম (সংস্কৃত থেকে আগত) শব্দে প্রযোজ্য, তদ্ভব শব্দে নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "\"অভিষেক\" শব্দে ষত্ববিধানের কোন নিয়ম প্রযোজ্য?",
+    "payload_json": "{\"opts\": [\"ই-কার-এর পরে ষ\", \"অভি উপসর্গের পরে ষ\", \"ষ-এর পরে ট\", \"ক-বর্গের পরে ষ\"], \"correct\": \"অভি উপসর্গের পরে ষ\", \"explanation\": \"\\\"অভিষেক\\\" = অভি + সেক। \\\"অভি\\\" উপসর্গের পরে \\\"স\\\" → \\\"ষ\\\" হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "নিচের কোন শব্দের বানান সঠিক?",
+    "payload_json": "{\"opts\": [\"কস্ট\", \"কষ্ট\", \"কশ্ট\", \"কস্ঠ\"], \"correct\": \"কষ্ট\", \"explanation\": \"\\\"কষ্ট\\\" সঠিক। ষ-এর পরে ট-বর্গ আসে, তাই \\\"কষ্ট\\\"।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "\"শ্রেষ্ঠ\" শব্দে কোন নিয়ম প্রযোজ্য?",
+    "payload_json": "{\"opts\": [\"ষ-এর পরে ঠ\", \"শ-এর পরে ষ\", \"ই-কার-এর পরে ষ\", \"প্রতি উপসর্গের পরে ষ\"], \"correct\": \"ষ-এর পরে ঠ\", \"explanation\": \"\\\"শ্রেষ্ঠ\\\" = শ্রেষ্ + ঠ। ষ-এর পরে ট-বর্গের বর্ণ (এখানে ঠ) আসে।\"}"
+  },
+  {
+    "item_type": "fill",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "নি__েধ (স/ষ)",
+    "payload_json": "{\"answer\": \"ষ\", \"hint\": \"নি উপসর্গের পরে ষ হয়\"}"
+  },
+  {
+    "item_type": "fill",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "কৃ__ক (স/ষ)",
+    "payload_json": "{\"answer\": \"ষ\", \"hint\": \"ঋ-কার-এর পরে ষ হয়\"}"
+  },
+  {
+    "item_type": "fill",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "ক__্ট (ষ/স)",
+    "payload_json": "{\"answer\": \"ষ\", \"hint\": \"ট-এর আগে ষ আসে\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "\"নিষেধ\" শব্দে \"ষ\" ব্যবহার সঠিক।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"নি\\\" উপসর্গের পরে \\\"স\\\" → \\\"ষ\\\" হয়, তাই \\\"নিষেধ\\\" সঠিক।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "noto_sho_bidhan",
+    "lesson_id": 8,
+    "level": 3,
+    "question": "ষত্ববিধান বিদেশি শব্দেও প্রযোজ্য।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"ষত্ববিধান শুধু তৎসম শব্দে প্রযোজ্য। বিদেশি শব্দে নিজস্ব বানান অনুসরণ করা হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 9,
+    "level": 2,
+    "question": "\"রাহেলা গান গায়\" — এই বাক্যে \"গায়\" কোন পদ?",
+    "payload_json": "{\"opts\": [\"বিশেষ্য\", \"বিশেষণ\", \"ক্রিয়া\", \"অব্যয়\"], \"correct\": \"ক্রিয়া\", \"explanation\": \"\\\"গায়\\\" কাজ প্রকাশ করে, তাই এটি ক্রিয়া পদ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 9,
+    "level": 2,
+    "question": "বাংলায় পদ কত প্রকার?",
+    "payload_json": "{\"opts\": [\"৪ প্রকার\", \"৫ প্রকার\", \"৬ প্রকার\", \"৮ প্রকার\"], \"correct\": \"৫ প্রকার\", \"explanation\": \"বাংলায় পদ ৫ প্রকার: বিশেষ্য, সর্বনাম, বিশেষণ, ক্রিয়া, অব্যয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 9,
+    "level": 2,
+    "question": "বাক্যে ব্যবহৃত প্রতিটি শব্দকে পদ বলে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, বাক্যে ব্যবহৃত প্রতিটি শব্দই পদ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 9,
+    "level": 2,
+    "question": "অব্যয় পদ বাক্যে পরিবর্তিত হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"অব্যয় পদ সর্বদা অপরিবর্তনীয় — কাল, পুরুষ, বচন অনুযায়ী পরিবর্তন হয় না।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 10,
+    "level": 2,
+    "question": "\"সততা\" কোন ধরনের বিশেষ্য?",
+    "payload_json": "{\"opts\": [\"সংজ্ঞাবাচক\", \"জাতিবাচক\", \"গুণবাচক\", \"বস্তুবাচক\"], \"correct\": \"গুণবাচক\", \"explanation\": \"\\\"সততা\\\" একটি গুণের নাম, তাই এটি গুণবাচক বিশেষ্য।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 10,
+    "level": 2,
+    "question": "\"দল\" কোন ধরনের বিশেষ্য?",
+    "payload_json": "{\"opts\": [\"জাতিবাচক\", \"সমষ্টিবাচক\", \"বস্তুবাচক\", \"সংজ্ঞাবাচক\"], \"correct\": \"সমষ্টিবাচক\", \"explanation\": \"\\\"দল\\\" একটি সমষ্টির নাম, তাই এটি সমষ্টিবাচক বিশেষ্য।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 10,
+    "level": 2,
+    "question": "\"ঢাকা\" একটি সংজ্ঞাবাচক বিশেষ্য।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"ঢাকা\\\" একটি নির্দিষ্ট স্থানের নাম, তাই এটি সংজ্ঞাবাচক বিশেষ্য।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 10,
+    "level": 2,
+    "question": "অপ্রাণিবাচক বিশেষ্যের বহুবচনে \"রা\" যুক্ত হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"অপ্রাণিবাচক বিশেষ্যের বহুবচনে \\\"গুলো/গুলি\\\" ব্যবহৃত হয়, \\\"রা\\\" নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 11,
+    "level": 2,
+    "question": "\"আমি, তুমি, সে\" — এগুলো কোন ধরনের সর্বনাম?",
+    "payload_json": "{\"opts\": [\"নির্দেশক\", \"ব্যক্তিবাচক\", \"অনির্দেশক\", \"প্রশ্নবাচক\"], \"correct\": \"ব্যক্তিবাচক\", \"explanation\": \"\\\"আমি, তুমি, সে\\\" ব্যক্তিবাচক সর্বনাম — ব্যক্তির পরিবর্তে ব্যবহৃত হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 11,
+    "level": 2,
+    "question": "\"কেউ আসেনি\" — এখানে \"কেউ\" কোন ধরনের সর্বনাম?",
+    "payload_json": "{\"opts\": [\"ব্যক্তিবাচক\", \"নির্দেশক\", \"অনির্দেশক\", \"সাপেক্ষ\"], \"correct\": \"অনির্দেশক\", \"explanation\": \"\\\"কেউ\\\" অনির্দিষ্ট ব্যক্তি নির্দেশ করে, তাই এটি অনির্দেশক সর্বনাম।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 11,
+    "level": 2,
+    "question": "বাংলায় \"সে\" সর্বনামটি পুরুষ ও নারী উভয়ের জন্য ব্যবহৃত হয়।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, বাংলায় তৃতীয় পুরুষ সর্বনাম \\\"সে\\\" লিঙ্গনিরপেক্ষ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 11,
+    "level": 2,
+    "question": "\"তিনি\" শব্দটি অবজ্ঞাসূচক সর্বনাম।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"তিনি\\\" সম্মানসূচক সর্বনাম, অবজ্ঞাসূচক নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 12,
+    "level": 2,
+    "question": "\"সুন্দর ফুল\" — এখানে \"সুন্দর\" কোন ধরনের বিশেষণ?",
+    "payload_json": "{\"opts\": [\"সংখ্যাবাচক\", \"রূপবাচক\", \"গুণবাচক\", \"অবস্থাবাচক\"], \"correct\": \"রূপবাচক\", \"explanation\": \"\\\"সুন্দর\\\" আকার/রূপ বোঝায়, তাই এটি রূপবাচক বিশেষণ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 12,
+    "level": 2,
+    "question": "\"পাখি ওড়ে\" — এই ক্রিয়াটি কোন প্রকার?",
+    "payload_json": "{\"opts\": [\"সকর্মক\", \"অকর্মক\", \"দ্বিকর্মক\", \"অসমাপিকা\"], \"correct\": \"অকর্মক\", \"explanation\": \"\\\"ওড়ে\\\" ক্রিয়ার কোনো কর্ম নেই, তাই এটি অকর্মক ক্রিয়া।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 12,
+    "level": 2,
+    "question": "বিশেষণ পদ বাক্যে পরিবর্তিত হয় না।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, বিশেষণ পদ সর্বদা অপরিবর্তনীয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 12,
+    "level": 2,
+    "question": "\"সে বই পড়ে\" — এখানে \"পড়ে\" একটি অকর্মক ক্রিয়া।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"সে বই পড়ে\\\" — এখানে \\\"বই\\\" হলো কর্ম, তাই \\\"পড়ে\\\" সকর্মক ক্রিয়া।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 13,
+    "level": 3,
+    "question": "\"সে অসুস্থ কিন্তু স্কুলে এসেছে\" — \"কিন্তু\" কোন ধরনের অব্যয়?",
+    "payload_json": "{\"opts\": [\"সংযোজক\", \"বিয়োজক\", \"সংকোচক\", \"ফলবোধক\"], \"correct\": \"সংকোচক\", \"explanation\": \"\\\"কিন্তু\\\" বিপরীত ভাব বোঝায়, তাই এটি সংকোচক অব্যয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 13,
+    "level": 3,
+    "question": "\"তাই, সুতরাং, অতএব\" — এগুলো কোন ধরনের অব্যয়?",
+    "payload_json": "{\"opts\": [\"সংযোজক\", \"কারণবোধক\", \"ফলবোধক\", \"বিস্ময়বোধক\"], \"correct\": \"ফলবোধক\", \"explanation\": \"\\\"তাই, সুতরাং, অতএব\\\" ফল বা পরিণাম বোঝায়, তাই ফলবোধক অব্যয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 13,
+    "level": 3,
+    "question": "অব্যয় পদ বাক্যভেদে রূপান্তরিত হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"অব্যয় পদ সর্বদা অপরিবর্তনীয় — এটিই অব্যয়ের সংজ্ঞাগত বৈশিষ্ট্য।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "pod_prokoron",
+    "lesson_id": 13,
+    "level": 3,
+    "question": "বাংলায় অনুসর্গ বিশেষ্যের পরে বসে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, বাংলায় অনুসর্গ postposition — বিশেষ্যের পরে বসে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobder_utso",
+    "lesson_id": 14,
+    "level": 3,
+    "question": "\"হাত\" কোন ধরনের শব্দ?",
+    "payload_json": "{\"opts\": [\"তৎসম\", \"তদ্ভব\", \"দেশি\", \"বিদেশি\"], \"correct\": \"তদ্ভব\", \"explanation\": \"\\\"হাত\\\" সংস্কৃত \\\"হস্ত\\\" থেকে পরিবর্তিত হয়ে আসা তদ্ভব শব্দ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobder_utso",
+    "lesson_id": 14,
+    "level": 3,
+    "question": "\"কলম\" শব্দটি কোন ভাষা থেকে এসেছে?",
+    "payload_json": "{\"opts\": [\"ফারসি\", \"আরবি\", \"পর্তুগিজ\", \"ইংরেজি\"], \"correct\": \"আরবি\", \"explanation\": \"\\\"কলম\\\" আরবি \\\"কালাম\\\" থেকে এসেছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobder_utso",
+    "lesson_id": 14,
+    "level": 3,
+    "question": "\"নদী, বায়ু, সূর্য\" — এগুলো কোন ধরনের শব্দ?",
+    "payload_json": "{\"opts\": [\"তৎসম\", \"তদ্ভব\", \"দেশি\", \"বিদেশি\"], \"correct\": \"তৎসম\", \"explanation\": \"\\\"নদী, বায়ু, সূর্য\\\" সংস্কৃত থেকে সরাসরি অপরিবর্তিত আসা তৎসম শব্দ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shobder_utso",
+    "lesson_id": 14,
+    "level": 3,
+    "question": "\"আনারস\" একটি পর্তুগিজ শব্দ।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"আনারস\\\" (abacaxi) পর্তুগিজ ভাষা থেকে এসেছে।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shobder_utso",
+    "lesson_id": 14,
+    "level": 3,
+    "question": "\"চোখ\" একটি তৎসম শব্দ।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"চোখ\\\" তদ্ভব শব্দ — সংস্কৃত \\\"চক্ষু\\\" থেকে পরিবর্তিত হয়ে এসেছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "upasarga",
+    "lesson_id": 15,
+    "level": 3,
+    "question": "\"অপমান\" শব্দে কোন উপসর্গ ব্যবহৃত হয়েছে?",
+    "payload_json": "{\"opts\": [\"প্র\", \"অপ\", \"অনু\", \"বি\"], \"correct\": \"অপ\", \"explanation\": \"\\\"অপমান\\\" = অপ + মান। \\\"অপ\\\" উপসর্গ বিকৃত বা নষ্ট অর্থ বোঝায়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "upasarga",
+    "lesson_id": 15,
+    "level": 3,
+    "question": "\"সুনাম\" শব্দে কোন উপসর্গ ব্যবহৃত হয়েছে?",
+    "payload_json": "{\"opts\": [\"সম\", \"সু (সংস্কৃত)\", \"সু (বাংলা)\", \"সত\"], \"correct\": \"সু (বাংলা)\", \"explanation\": \"\\\"সুনাম\\\" = সু + নাম। এখানে \\\"সু\\\" বাংলা উপসর্গ যা ভালো অর্থ বোঝায়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "upasarga",
+    "lesson_id": 15,
+    "level": 3,
+    "question": "উপসর্গের নিজস্ব স্বাধীন অর্থ আছে।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"উপসর্গের নিজস্ব কোনো স্বাধীন অর্থ নেই। এটি মূল শব্দের সাথে যুক্ত হয়ে অর্থ পরিবর্তন করে।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "upasarga",
+    "lesson_id": 15,
+    "level": 3,
+    "question": "\"প্র\" একটি সংস্কৃত উপসর্গ।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"প্র\\\" একটি সংস্কৃত উপসর্গ। এটি \\\"প্রকৃষ্ট\\\" বা \\\"সামনে\\\" অর্থে ব্যবহৃত হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "protyoy",
+    "lesson_id": 16,
+    "level": 4,
+    "question": "\"লেখক\" শব্দে কোন প্রত্যয় যুক্ত হয়েছে?",
+    "payload_json": "{\"opts\": [\"অন\", \"আ\", \"ক\", \"দার\"], \"correct\": \"ক\", \"explanation\": \"\\\"লেখক\\\" = লিখ্ (ধাতু) + ক (প্রত্যয়)। \\\"ক\\\" প্রত্যয় কর্তৃবাচক শব্দ তৈরি করে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "protyoy",
+    "lesson_id": 16,
+    "level": 4,
+    "question": "\"জমিদার\" শব্দে কোন প্রত্যয় আছে?",
+    "payload_json": "{\"opts\": [\"ওয়ালা\", \"দার\", \"গার\", \"আলি\"], \"correct\": \"দার\", \"explanation\": \"\\\"জমিদার\\\" = জমি + দার। \\\"দার\\\" প্রত্যয় মালিকানা বোঝায়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "protyoy",
+    "lesson_id": 16,
+    "level": 4,
+    "question": "প্রত্যয় শব্দের আগে যুক্ত হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"প্রত্যয় শব্দের পরে যুক্ত হয়। শব্দের আগে যুক্ত হয় উপসর্গ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "protyoy",
+    "lesson_id": 16,
+    "level": 4,
+    "question": "কৃৎ প্রত্যয় ধাতুর সাথে যুক্ত হয়।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, কৃৎ প্রত্যয় ধাতু বা ক্রিয়ামূলের সাথে যুক্ত হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shondhi",
+    "lesson_id": 17,
+    "level": 4,
+    "question": "\"বিদ্যালয়\" শব্দের সন্ধি বিচ্ছেদ কী?",
+    "payload_json": "{\"opts\": [\"বিদ্যা + লয়\", \"বিদ্যা + আলয়\", \"বিদ + আলয়\", \"বিদ্যাল + য়\"], \"correct\": \"বিদ্যা + আলয়\", \"explanation\": \"\\\"বিদ্যালয়\\\" = বিদ্যা + আলয়। আ + আ = আ (স্বরসন্ধি)।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shondhi",
+    "lesson_id": 17,
+    "level": 4,
+    "question": "\"সূর্যোদয়\" এর সন্ধি বিচ্ছেদ কী?",
+    "payload_json": "{\"opts\": [\"সূর্য + উদয়\", \"সূর্য + ওদয়\", \"সূর্যো + দয়\", \"সূর + যোদয়\"], \"correct\": \"সূর্য + উদয়\", \"explanation\": \"\\\"সূর্যোদয়\\\" = সূর্য + উদয়। অ + উ = ও (স্বরসন্ধি)।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shondhi",
+    "lesson_id": 17,
+    "level": 4,
+    "question": "সন্ধিতে দুটি ধ্বনির মিলন ঘটে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, সন্ধি হলো পাশাপাশি দুটি ধ্বনির মিলন।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shondhi",
+    "lesson_id": 17,
+    "level": 4,
+    "question": "\"হিমালয়\" = হিম + আলয় একটি ব্যঞ্জনসন্ধি।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"হিমালয়\\\" = হিম + আলয় একটি স্বরসন্ধি (অ + আ = আ)।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shomas",
+    "lesson_id": 18,
+    "level": 4,
+    "question": "\"রাজপুত্র\" কোন সমাস?",
+    "payload_json": "{\"opts\": [\"দ্বন্দ্ব\", \"কর্মধারয়\", \"তৎপুরুষ\", \"বহুব্রীহি\"], \"correct\": \"তৎপুরুষ\", \"explanation\": \"\\\"রাজপুত্র\\\" = রাজার পুত্র। পরপদ \\\"পুত্র\\\" প্রধান, তাই এটি তৎপুরুষ সমাস।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shomas",
+    "lesson_id": 18,
+    "level": 4,
+    "question": "\"চতুর্ভুজ\" (বিষ্ণু অর্থে) কোন সমাস?",
+    "payload_json": "{\"opts\": [\"দ্বিগু\", \"তৎপুরুষ\", \"বহুব্রীহি\", \"কর্মধারয়\"], \"correct\": \"বহুব্রীহি\", \"explanation\": \"\\\"চতুর্ভুজ\\\" = চারটি ভুজ আছে যার (বিষ্ণু) — বাইরের কাউকে বোঝায়, তাই বহুব্রীহি।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shomas",
+    "lesson_id": 18,
+    "level": 4,
+    "question": "\"মা-বাবা\" একটি দ্বন্দ্ব সমাস।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"মা-বাবা\\\" = মা এবং বাবা — উভয় পদই প্রধান, তাই দ্বন্দ্ব সমাস।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shomas",
+    "lesson_id": 18,
+    "level": 4,
+    "question": "বহুব্রীহি সমাসে অর্থ পদগুলোর মধ্যে থাকে।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"বহুব্রীহি সমাসে অর্থ পদগুলোর মধ্যে নয়, বরং বাইরের অন্য কিছুকে বোঝায়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "karok_bibhokti",
+    "lesson_id": 19,
+    "level": 4,
+    "question": "\"গাছ থেকে পাতা পড়ে\" — \"গাছ থেকে\" কোন কারক?",
+    "payload_json": "{\"opts\": [\"করণ কারক\", \"অপাদান কারক\", \"অধিকরণ কারক\", \"কর্মকারক\"], \"correct\": \"অপাদান কারক\", \"explanation\": \"\\\"গাছ থেকে\\\" = কোথা থেকে পড়ছে? প্রশ্নের উত্তর, তাই অপাদান কারক।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "karok_bibhokti",
+    "lesson_id": 19,
+    "level": 4,
+    "question": "\"স্কুলে পড়ে\" — \"স্কুলে\" কোন কারক?",
+    "payload_json": "{\"opts\": [\"করণ কারক\", \"কর্মকারক\", \"অধিকরণ কারক\", \"অপাদান কারক\"], \"correct\": \"অধিকরণ কারক\", \"explanation\": \"\\\"স্কুলে\\\" = কোথায় পড়ে? প্রশ্নের উত্তর, তাই অধিকরণ কারক।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "karok_bibhokti",
+    "lesson_id": 19,
+    "level": 4,
+    "question": "সম্বন্ধ পদ একটি কারক।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"সম্বন্ধ পদ কারক নয়। বাংলায় ছয়টি কারক আছে এবং সম্বন্ধ পদ তাদের একটি নয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "karok_bibhokti",
+    "lesson_id": 19,
+    "level": 4,
+    "question": "\"কলম দিয়ে লেখা\" — \"কলম দিয়ে\" করণ কারক।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"কলম দিয়ে\\\" = কী দিয়ে লেখা হচ্ছে? — করণ কারক।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 20,
+    "level": 2,
+    "question": "বাক্যের কয়টি গুণ আছে?",
+    "payload_json": "{\"opts\": [\"দুটি\", \"তিনটি\", \"চারটি\", \"পাঁচটি\"], \"correct\": \"তিনটি\", \"explanation\": \"বাক্যের তিনটি গুণ: আকাঙ্ক্ষা, আসত্তি এবং যোগ্যতা।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 20,
+    "level": 2,
+    "question": "\"যে পরিশ্রম করে, সে সফল হয়\" — এটি কোন ধরনের বাক্য?",
+    "payload_json": "{\"opts\": [\"সরল বাক্য\", \"মিশ্র বাক্য\", \"যৌগিক বাক্য\", \"প্রশ্নবোধক বাক্য\"], \"correct\": \"মিশ্র বাক্য\", \"explanation\": \"একটি প্রধান বাক্য ও একটি অধীন বাক্য আছে, তাই এটি মিশ্র বাক্য।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 20,
+    "level": 2,
+    "question": "\"বরফ গরম\" একটি সম্পূর্ণ বাক্য।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"বরফ গরম\\\" বাক্যের যোগ্যতা নেই — অর্থগত মিল নেই, তাই এটি বাক্য হিসেবে গ্রহণযোগ্য নয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 20,
+    "level": 2,
+    "question": "যৌগিক বাক্যে দুটি সরল বাক্য সংযোজক অব্যয় দিয়ে যুক্ত থাকে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, যৌগিক বাক্যে দুটি স্বাধীন সরল বাক্য \\\"এবং\\\", \\\"কিন্তু\\\" ইত্যাদি অব্যয় দিয়ে যুক্ত থাকে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 21,
+    "level": 4,
+    "question": "\"সে সৎ\" — এর না-বাচক রূপান্তর কোনটি?",
+    "payload_json": "{\"opts\": [\"\\\"সে সৎ নয়\\\"\", \"\\\"সে মিথ্যাবাদী নয়\\\"\", \"\\\"সে সততা মানে না\\\"\", \"\\\"সে কখনো সত্য বলে না\\\"\"], \"correct\": \"\\\"সে মিথ্যাবাদী নয়\\\"\", \"explanation\": \"\\\"সৎ\\\"-এর বিপরীত \\\"মিথ্যাবাদী\\\"। হ্যাঁ-বাচক \\\"সে সৎ\\\" = না-বাচক \\\"সে মিথ্যাবাদী নয়।\\\"\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 21,
+    "level": 4,
+    "question": "বাক্য রূপান্তরে কোনটি অপরিবর্তিত থাকে?",
+    "payload_json": "{\"opts\": [\"বাক্যের গঠন\", \"বাক্যের অর্থ\", \"বাক্যের পদের সংখ্যা\", \"বাক্যের ধরন\"], \"correct\": \"বাক্যের অর্থ\", \"explanation\": \"বাক্য রূপান্তরে অর্থ অপরিবর্তিত রেখে গঠন বা ধরন পরিবর্তন করা হয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 21,
+    "level": 4,
+    "question": "বাক্য রূপান্তরে অর্থ পরিবর্তন হয়।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"বাক্য রূপান্তরে অর্থ অপরিবর্তিত থাকে, শুধু গঠন বা ধরন পরিবর্তন হয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bakko_gothon",
+    "lesson_id": 21,
+    "level": 4,
+    "question": "\"সবাই তাকে ভালোবাসে\" = \"কেউ তাকে ঘৃণা করে না\" — এই রূপান্তর সঠিক।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, অর্থ একই থেকে না-বাচক রূপে প্রকাশ করা হয়েছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "biramchinho",
+    "lesson_id": 22,
+    "level": 3,
+    "question": "প্রশ্নবোধক বাক্যের শেষে কোন চিহ্ন বসে?",
+    "payload_json": "{\"opts\": [\"দাঁড়ি (।)\", \"কমা (,)\", \"প্রশ্নচিহ্ন (?)\", \"বিস্ময়চিহ্ন (!)\"], \"correct\": \"প্রশ্নচিহ্ন (?)\", \"explanation\": \"প্রশ্নবোধক বাক্যের শেষে প্রশ্নচিহ্ন (?) বসে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "biramchinho",
+    "lesson_id": 22,
+    "level": 3,
+    "question": "\"আম, কাঁঠাল, লিচু\" — এখানে কমার ব্যবহার কী বোঝাচ্ছে?",
+    "payload_json": "{\"opts\": [\"বাক্য শেষ\", \"তালিকায় সামান্য বিরতি\", \"বড় বিরতি\", \"বিস্ময়\"], \"correct\": \"তালিকায় সামান্য বিরতি\", \"explanation\": \"সমজাতীয় পদের তালিকায় সামান্য বিরতির জন্য কমা ব্যবহৃত হয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "biramchinho",
+    "lesson_id": 22,
+    "level": 3,
+    "question": "বাংলায় বাক্যের শেষে দাঁড়ি (।) ব্যবহৃত হয়।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, বাংলায় সম্পূর্ণ বাক্যের শেষে দাঁড়ি (।) বসে।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "biramchinho",
+    "lesson_id": 22,
+    "level": 3,
+    "question": "কমার অবস্থান বাক্যের অর্থ পরিবর্তন করতে পারে না।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"কমার অবস্থান বাক্যের অর্থ সম্পূর্ণ পরিবর্তন করে দিতে পারে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shuddho_banan",
+    "lesson_id": 23,
+    "level": 4,
+    "question": "নিচের কোন বানানটি সঠিক?",
+    "payload_json": "{\"opts\": [\"সহযোগীতা\", \"সহযোগীতাঁ\", \"সহযোগিতা\", \"সহযোগিতাঁ\"], \"correct\": \"সহযোগিতা\", \"explanation\": \"\\\"সহযোগিতা\\\" সঠিক — হ্রস্ব ই ব্যবহৃত হয়, দীর্ঘ ঈ নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shuddho_banan",
+    "lesson_id": 23,
+    "level": 4,
+    "question": "\"পোষ্ট অফিস\"-এর সঠিক বানান কোনটি?",
+    "payload_json": "{\"opts\": [\"পোষ্ট\", \"পোস্ট\", \"পষ্ট\", \"পৌষ্ট\"], \"correct\": \"পোস্ট\", \"explanation\": \"\\\"পোস্ট\\\" বিদেশি শব্দ। বিদেশি শব্দে মূর্ধন্য ষ ব্যবহৃত হয় না।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shuddho_banan",
+    "lesson_id": 23,
+    "level": 4,
+    "question": "নিচের কোন শব্দটি সঠিক?",
+    "payload_json": "{\"opts\": [\"ব্যাকরন\", \"ব্যাকরণ\", \"বাকরণ\", \"বাকরন\"], \"correct\": \"ব্যাকরণ\", \"explanation\": \"\\\"ব্যাকরণ\\\" সঠিক — \\\"র\\\"-এর পরে মূর্ধন্য ণ হয় (ণত্ববিধান)।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shuddho_banan",
+    "lesson_id": 23,
+    "level": 4,
+    "question": "\"আগামিকাল\" বানানটি সঠিক।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"আগামিকাল\\\" সঠিক — হ্রস্ব ই ব্যবহৃত হয়। \\\"আগামীকাল\\\" ভুল।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shuddho_banan",
+    "lesson_id": 23,
+    "level": 4,
+    "question": "বিদেশি শব্দে ষত্ববিধান প্রযোজ্য।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"বিদেশি শব্দে ষত্ববিধান প্রযোজ্য নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 24,
+    "level": 4,
+    "question": "\"কূপমণ্ডুক\" বাগধারার অর্থ কী?",
+    "payload_json": "{\"opts\": [\"চতুর ব্যক্তি\", \"সংকীর্ণমনা ব্যক্তি\", \"শক্তিশালী ব্যক্তি\", \"দানশীল ব্যক্তি\"], \"correct\": \"সংকীর্ণমনা ব্যক্তি\", \"explanation\": \"\\\"কূপমণ্ডুক\\\" অর্থ কূপের ব্যাঙ — যে সংকীর্ণ পরিবেশে থাকে এবং বৃহত্তর জগৎ সম্পর্কে অজ্ঞ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 24,
+    "level": 4,
+    "question": "\"খাল কেটে কুমির আনা\" বাগধারার অর্থ কী?",
+    "payload_json": "{\"opts\": [\"নদীতে কুমির দেখা\", \"নিজেই বিপদ ডেকে আনা\", \"অন্যের উপকার করা\", \"দূর থেকে সাহায্য করা\"], \"correct\": \"নিজেই বিপদ ডেকে আনা\", \"explanation\": \"\\\"খাল কেটে কুমির আনা\\\" মানে নিজেই নিজের বিপদ ডেকে আনা।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 24,
+    "level": 4,
+    "question": "\"ঘোড়ার ডিম\" মানে অলীক বা অর্থহীন বস্তু।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, ঘোড়া ডিম দেয় না — তাই \\\"ঘোড়ার ডিম\\\" মানে এমন কিছু যা নেই বা অর্থহীন।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 24,
+    "level": 4,
+    "question": "\"পাকা হাত\" মানে অদক্ষতা।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"পাকা হাত\\\" মানে দক্ষ হাত। \\\"কাঁচা হাত\\\" মানে অদক্ষ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 25,
+    "level": 4,
+    "question": "\"সবুরে মেওয়া ফলে\" — প্রবাদটির অর্থ কী?",
+    "payload_json": "{\"opts\": [\"ফলের জন্য অপেক্ষা করতে হয়\", \"ধৈর্য ধরলে সাফল্য আসে\", \"মেওয়া ফল ভালো\", \"সবুর করা ভালো নয়\"], \"correct\": \"ধৈর্য ধরলে সাফল্য আসে\", \"explanation\": \"\\\"সবুর\\\" = ধৈর্য। \\\"মেওয়া\\\" = ফল। ধৈর্য ধরলে কাঙ্ক্ষিত ফল পাওয়া যায়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 25,
+    "level": 4,
+    "question": "\"অতি লোভে তাঁতি নষ্ট\" — এর মূল শিক্ষা কী?",
+    "payload_json": "{\"opts\": [\"তাঁতি ভালো পেশা নয়\", \"লোভ ক্ষতির কারণ হয়\", \"সৎভাবে কাজ করো\", \"পরিশ্রম করো\"], \"correct\": \"লোভ ক্ষতির কারণ হয়\", \"explanation\": \"অতিরিক্ত লোভ শেষ পর্যন্ত ক্ষতির কারণ হয় — এটাই এই প্রবাদের শিক্ষা।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 25,
+    "level": 4,
+    "question": "\"যত গর্জে তত বর্ষে না\" — এই প্রবাদের অর্থ হলো বাচাল মানুষ কম কাজ করে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, যে বেশি কথা বলে সে কম কাজ করে — এটাই এই প্রবাদের মূল অর্থ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "bagdhara_probad",
+    "lesson_id": 25,
+    "level": 4,
+    "question": "প্রবাদ ও বাগধারা একই জিনিস।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"প্রবাদ পূর্ণ বাক্য ও নৈতিক শিক্ষা দেয়, বাগধারা শব্দগুচ্ছ যা রূপক অর্থ বহন করে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobdartho",
+    "lesson_id": 26,
+    "level": 3,
+    "question": "\"মাথা\" শব্দের \"নেতা\" অর্থটি কোন প্রকার অর্থ?",
+    "payload_json": "{\"opts\": [\"মুখ্যার্থ\", \"গৌণার্থ\", \"লক্ষণার্থ\", \"ব্যঙ্গার্থ\"], \"correct\": \"গৌণার্থ\", \"explanation\": \"\\\"মাথা\\\" শব্দের মুখ্যার্থ শরীরের অংশ, কিন্তু \\\"নেতা\\\" অর্থটি গৌণ বা রূপান্তরিত অর্থ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobdartho",
+    "lesson_id": 26,
+    "level": 3,
+    "question": "কোনটি বহুঅর্থক শব্দ?",
+    "payload_json": "{\"opts\": [\"নাইট্রোজেন\", \"কাল\", \"হাইড্রোজেন\", \"অক্সিজেন\"], \"correct\": \"কাল\", \"explanation\": \"\\\"কাল\\\" শব্দটি বহুঅর্থক — গতকাল, আগামীকাল, মৃত্যু, কালো রং বোঝায়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shobdartho",
+    "lesson_id": 26,
+    "level": 3,
+    "question": "শব্দার্থ সময়ের সাথে পরিবর্তিত হতে পারে।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, শব্দের অর্থ সময়, সমাজ ও প্রেক্ষাপটের সাথে পরিবর্তিত হয়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shobdartho",
+    "lesson_id": 26,
+    "level": 3,
+    "question": "সব শব্দই একার্থক।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"বাংলায় অনেক বহুঅর্থক শব্দ আছে যাদের একাধিক অর্থ আছে।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 27,
+    "level": 3,
+    "question": "\"রবি, ভানু, আদিত্য\" কোন শব্দের প্রতিশব্দ?",
+    "payload_json": "{\"opts\": [\"চাঁদ\", \"সূর্য\", \"তারা\", \"মেঘ\"], \"correct\": \"সূর্য\", \"explanation\": \"\\\"রবি, ভানু, আদিত্য, দিনমণি, অর্ক, প্রভাকর\\\" — এগুলো সবই সূর্যের প্রতিশব্দ।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 27,
+    "level": 3,
+    "question": "\"জলধর, জীমূত, নীরদ\" — এগুলো কোন শব্দের প্রতিশব্দ?",
+    "payload_json": "{\"opts\": [\"নদী\", \"বৃষ্টি\", \"মেঘ\", \"পুকুর\"], \"correct\": \"মেঘ\", \"explanation\": \"\\\"জলধর, জীমূত, নীরদ, পয়োদ, অভ্র\\\" — এগুলো মেঘের প্রতিশব্দ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 27,
+    "level": 3,
+    "question": "\"গগন\" শব্দটি \"আকাশ\"-এর প্রতিশব্দ।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"গগন, অম্বর, নভ\\\" — এগুলো আকাশের প্রতিশব্দ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 27,
+    "level": 3,
+    "question": "\"বসুধা\" সূর্যের প্রতিশব্দ।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"বসুধা\\\" পৃথিবীর প্রতিশব্দ। সূর্যের প্রতিশব্দ হলো রবি, ভানু, আদিত্য।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 28,
+    "level": 3,
+    "question": "\"বিজয়\"-এর বিপরীত শব্দ কোনটি?",
+    "payload_json": "{\"opts\": [\"সফলতা\", \"পরাজয়\", \"পুরস্কার\", \"অর্জন\"], \"correct\": \"পরাজয়\", \"explanation\": \"\\\"বিজয়\\\"-এর বিপরীত শব্দ \\\"পরাজয়\\\"।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 28,
+    "level": 3,
+    "question": "\"প্রশংসা\"-এর বিপরীত শব্দ কী?",
+    "payload_json": "{\"opts\": [\"সম্মান\", \"পুরস্কার\", \"নিন্দা\", \"অপমান\"], \"correct\": \"নিন্দা\", \"explanation\": \"\\\"প্রশংসা\\\"-এর বিপরীত শব্দ \\\"নিন্দা\\\"।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 28,
+    "level": 3,
+    "question": "\"অ\" উপসর্গ যোগ করে বিপরীত শব্দ তৈরি করা যায়।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, \\\"অ\\\" উপসর্গ যোগ করে বিপরীত শব্দ তৈরি হয়: সৎ → অসৎ, ন্যায় → অন্যায়।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shomarthok_biporit",
+    "lesson_id": 28,
+    "level": 3,
+    "question": "\"দিন\"-এর বিপরীত \"সন্ধ্যা\"।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"\\\"দিন\\\"-এর বিপরীত \\\"রাত\\\", \\\"সন্ধ্যা\\\" নয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobder_shrenibibhag",
+    "lesson_id": 29,
+    "level": 4,
+    "question": "\"কাল\" শব্দটি কয়টি অর্থে ব্যবহৃত হয়?",
+    "payload_json": "{\"opts\": [\"একটি\", \"দুটি\", \"তিনটি বা তার বেশি\", \"কোনো অর্থ নেই\"], \"correct\": \"তিনটি বা তার বেশি\", \"explanation\": \"\\\"কাল\\\" = গতকাল, আগামীকাল, অন্ধকার, মৃত্যু — একাধিক অর্থে ব্যবহৃত হয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "shobder_shrenibibhag",
+    "lesson_id": 29,
+    "level": 4,
+    "question": "\"চক্ষু\" শব্দের তদ্ভব রূপ কোনটি?",
+    "payload_json": "{\"opts\": [\"নাক\", \"কান\", \"চোখ\", \"মাথা\"], \"correct\": \"চোখ\", \"explanation\": \"\\\"চক্ষু\\\" সংস্কৃত শব্দ, এর তদ্ভব রূপ \\\"চোখ\\\"।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shobder_shrenibibhag",
+    "lesson_id": 29,
+    "level": 4,
+    "question": "\"হস্ত\" শব্দের তদ্ভব রূপ \"হাত\"।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, সংস্কৃত \\\"হস্ত\\\" পরিবর্তিত হয়ে বাংলায় \\\"হাত\\\" হয়েছে।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "shobder_shrenibibhag",
+    "lesson_id": 29,
+    "level": 4,
+    "question": "সব বাংলা শব্দের একটিমাত্র অর্থ আছে।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"বাংলায় অনেক বহুঅর্থক শব্দ আছে — যেমন \\\"কাল\\\", \\\"মাথা\\\", \\\"হাত\\\"।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "sharbik_porjalochona",
+    "lesson_id": 30,
+    "level": 5,
+    "question": "বাংলা ব্যাকরণের কয়টি প্রধান শাখা?",
+    "payload_json": "{\"opts\": [\"তিনটি\", \"চারটি\", \"পাঁচটি\", \"ছয়টি\"], \"correct\": \"চারটি\", \"explanation\": \"বাংলা ব্যাকরণের চারটি প্রধান শাখা: ধ্বনিতত্ত্ব, শব্দতত্ত্ব, বাক্যতত্ত্ব, অর্থতত্ত্ব।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "sharbik_porjalochona",
+    "lesson_id": 30,
+    "level": 5,
+    "question": "কারক ও বিভক্তি কোন শাখার আলোচ্য বিষয়?",
+    "payload_json": "{\"opts\": [\"ধ্বনিতত্ত্ব\", \"শব্দতত্ত্ব\", \"বাক্যতত্ত্ব\", \"অর্থতত্ত্ব\"], \"correct\": \"বাক্যতত্ত্ব\", \"explanation\": \"কারক ও বিভক্তি বাক্যতত্ত্বের আলোচ্য বিষয়।\"}"
+  },
+  {
+    "item_type": "mcq",
+    "topic_key": "sharbik_porjalochona",
+    "lesson_id": 30,
+    "level": 5,
+    "question": "\"সমার্থক শব্দ\" কোন শাখার বিষয়?",
+    "payload_json": "{\"opts\": [\"ধ্বনিতত্ত্ব\", \"শব্দতত্ত্ব\", \"বাক্যতত্ত্ব\", \"অর্থতত্ত্ব\"], \"correct\": \"অর্থতত্ত্ব\", \"explanation\": \"সমার্থক শব্দ, বিপরীত শব্দ, বাগধারা — এগুলো অর্থতত্ত্বের অন্তর্গত।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "sharbik_porjalochona",
+    "lesson_id": 30,
+    "level": 5,
+    "question": "ণত্ববিধান ধ্বনিতত্ত্বের অংশ।",
+    "payload_json": "{\"isTrue\": true, \"explanation\": \"হ্যাঁ, ণত্ববিধান ও ষত্ববিধান ধ্বনিতত্ত্বের (বানানবিধির) অংশ।\"}"
+  },
+  {
+    "item_type": "tf",
+    "topic_key": "sharbik_porjalochona",
+    "lesson_id": 30,
+    "level": 5,
+    "question": "বাগধারা বাক্যতত্ত্বের অংশ।",
+    "payload_json": "{\"isTrue\": false, \"explanation\": \"বাগধারা অর্থতত্ত্বের অংশ — এটি শব্দের রূপক অর্থ নিয়ে কাজ করে।\"}"
+  }
+]

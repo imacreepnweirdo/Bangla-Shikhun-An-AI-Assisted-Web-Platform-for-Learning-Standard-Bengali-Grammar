@@ -1,0 +1,1019 @@
+[
+  {
+    "id": 1,
+    "title": "ভাষা ও ব্যাকরণ",
+    "group_name": "Grammar Lesson 1: Language and Grammar Foundations",
+    "objective": "Understand what language is, why Bangla has its own features, and what grammar studies.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "ভাষা",
+        "transliteration": "bhasha",
+        "english": "language; the system people use to express thoughts through sounds, words, and sentences",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ভাষা",
+          "মূল ধারণা"
+        ]
+      },
+      {
+        "bengali": "বাংলা ভাষা",
+        "transliteration": "bangla bhasha",
+        "english": "the Bengali language; an Indo-Aryan language with its own script and literary tradition",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ভাষা"
+        ]
+      },
+      {
+        "bengali": "লিপি",
+        "transliteration": "lipi",
+        "english": "script; the written symbol system of a language",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "লিপি"
+        ]
+      },
+      {
+        "bengali": "বাংলা লিপি",
+        "transliteration": "bangla lipi",
+        "english": "the script used to write Bengali",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "লিপি"
+        ]
+      },
+      {
+        "bengali": "ব্যাকরণ",
+        "transliteration": "byakoron",
+        "english": "grammar; the study of a language sound, word, and sentence structure",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ব্যাকরণ"
+        ]
+      },
+      {
+        "bengali": "ধ্বনি",
+        "transliteration": "dhoni",
+        "english": "sound; the smallest spoken unit considered in language study",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ধ্বনিতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "শব্দ",
+        "transliteration": "shobdo",
+        "english": "word; a meaningful unit made from one or more sounds",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "শব্দতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "বাক্য",
+        "transliteration": "bakko",
+        "english": "sentence; a complete expression of thought made with words",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বাক্যতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "অর্থ",
+        "transliteration": "ortho",
+        "english": "meaning; the idea or sense carried by a word or sentence",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "অর্থতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "সূত্র",
+        "transliteration": "sutro",
+        "english": "rule or principle arranged concisely in grammar",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ব্যাকরণ"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain ভাষা in your own words.",
+        "answer_hint": "language; the system people use to express thoughts through sounds, words, and sentences"
+      },
+      {
+        "prompt": "Explain বাংলা ভাষা in your own words.",
+        "answer_hint": "the Bengali language; an Indo-Aryan language with its own script and literary tradition"
+      },
+      {
+        "prompt": "Explain লিপি in your own words.",
+        "answer_hint": "script; the written symbol system of a language"
+      },
+      {
+        "prompt": "Explain বাংলা লিপি in your own words.",
+        "answer_hint": "the script used to write Bengali"
+      },
+      {
+        "prompt": "Explain ব্যাকরণ in your own words.",
+        "answer_hint": "grammar; the study of a language sound, word, and sentence structure"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "ধ্বনি ও বর্ণমালা",
+    "group_name": "Grammar Lesson 2: Sounds and Alphabet",
+    "objective": "Practice core terms from Bengali sound study and the alphabet.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "বর্ণ",
+        "transliteration": "borno",
+        "english": "letter; a written sign representing a sound",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বর্ণমালা"
+        ]
+      },
+      {
+        "bengali": "বর্ণমালা",
+        "transliteration": "bornomala",
+        "english": "alphabet; the arranged set of letters in Bengali",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বর্ণমালা"
+        ]
+      },
+      {
+        "bengali": "স্বরবর্ণ",
+        "transliteration": "shoroborno",
+        "english": "vowel letter; a letter pronounced without obstruction",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বর্ণমালা",
+          "স্বর"
+        ]
+      },
+      {
+        "bengali": "ব্যঞ্জনবর্ণ",
+        "transliteration": "byonjonborno",
+        "english": "consonant letter; a letter pronounced with some obstruction",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বর্ণমালা",
+          "ব্যঞ্জন"
+        ]
+      },
+      {
+        "bengali": "স্বরধ্বনি",
+        "transliteration": "shorodhoni",
+        "english": "vowel sound in Bengali phonology",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ধ্বনিতত্ত্ব",
+          "স্বর"
+        ]
+      },
+      {
+        "bengali": "ব্যঞ্জনধ্বনি",
+        "transliteration": "byonjonodhoni",
+        "english": "consonant sound in Bengali phonology",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ধ্বনিতত্ত্ব",
+          "ব্যঞ্জন"
+        ]
+      },
+      {
+        "bengali": "উচ্চারণ",
+        "transliteration": "uccharon",
+        "english": "pronunciation; the way sounds are spoken",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ধ্বনিতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "বাগ্‌যন্ত্র",
+        "transliteration": "bagjantra",
+        "english": "speech organs used to produce sounds",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ধ্বনিতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "ধ্বনিদল",
+        "transliteration": "dhonidol",
+        "english": "syllabic sound group used in sound analysis",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ধ্বনিতত্ত্ব"
+        ]
+      },
+      {
+        "bengali": "যুক্তব্যঞ্জন",
+        "transliteration": "juktobyanjon",
+        "english": "conjunct consonant formed by joining consonants",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বর্ণমালা",
+          "যুক্তব্যঞ্জন"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain বর্ণ in your own words.",
+        "answer_hint": "letter; a written sign representing a sound"
+      },
+      {
+        "prompt": "Explain বর্ণমালা in your own words.",
+        "answer_hint": "alphabet; the arranged set of letters in Bengali"
+      },
+      {
+        "prompt": "Explain স্বরবর্ণ in your own words.",
+        "answer_hint": "vowel letter; a letter pronounced without obstruction"
+      },
+      {
+        "prompt": "Explain ব্যঞ্জনবর্ণ in your own words.",
+        "answer_hint": "consonant letter; a letter pronounced with some obstruction"
+      },
+      {
+        "prompt": "Explain স্বরধ্বনি in your own words.",
+        "answer_hint": "vowel sound in Bengali phonology"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "শব্দের শ্রেণিবিভাগ",
+    "group_name": "Grammar Lesson 3: Word Classes",
+    "objective": "Learn the major Bengali parts of speech used throughout grammar study.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "পদ",
+        "transliteration": "pod",
+        "english": "part of speech or grammatical word used in a sentence",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ"
+        ]
+      },
+      {
+        "bengali": "বিশেষ্য",
+        "transliteration": "bisheshyo",
+        "english": "noun; a word naming a person, place, thing, quality, or idea",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "বিশেষ্য"
+        ]
+      },
+      {
+        "bengali": "সর্বনাম",
+        "transliteration": "shorbonam",
+        "english": "pronoun; a word used in place of a noun",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "সর্বনাম"
+        ]
+      },
+      {
+        "bengali": "বিশেষণ",
+        "transliteration": "bisheshon",
+        "english": "adjective; a word that qualifies a noun or pronoun",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "বিশেষণ"
+        ]
+      },
+      {
+        "bengali": "ক্রিয়া",
+        "transliteration": "kriya",
+        "english": "verb; a word expressing action, state, or occurrence",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "ক্রিয়া"
+        ]
+      },
+      {
+        "bengali": "ক্রিয়া-বিশেষণ",
+        "transliteration": "kriya-bisheshon",
+        "english": "adverb; a word that modifies a verb, adjective, or sentence",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "ক্রিয়া-বিশেষণ"
+        ]
+      },
+      {
+        "bengali": "অব্যয়",
+        "transliteration": "obboy",
+        "english": "indeclinable word; a word that does not change by inflection",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "অব্যয়"
+        ]
+      },
+      {
+        "bengali": "অনুসর্গ",
+        "transliteration": "onusorgo",
+        "english": "postposition-like element used after nouns or pronouns",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "অনুসর্গ"
+        ]
+      },
+      {
+        "bengali": "যোজক",
+        "transliteration": "jojok",
+        "english": "connector or conjunction joining words or clauses",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ",
+          "যোজক"
+        ]
+      },
+      {
+        "bengali": "আবেগসূচক",
+        "transliteration": "abegsuchok",
+        "english": "interjection-like word expressing feeling",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "পদ"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain পদ in your own words.",
+        "answer_hint": "part of speech or grammatical word used in a sentence"
+      },
+      {
+        "prompt": "Explain বিশেষ্য in your own words.",
+        "answer_hint": "noun; a word naming a person, place, thing, quality, or idea"
+      },
+      {
+        "prompt": "Explain সর্বনাম in your own words.",
+        "answer_hint": "pronoun; a word used in place of a noun"
+      },
+      {
+        "prompt": "Explain বিশেষণ in your own words.",
+        "answer_hint": "adjective; a word that qualifies a noun or pronoun"
+      },
+      {
+        "prompt": "Explain ক্রিয়া in your own words.",
+        "answer_hint": "verb; a word expressing action, state, or occurrence"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "বিশেষ্য ও সর্বনাম",
+    "group_name": "Grammar Lesson 4: Nouns and Pronouns",
+    "objective": "Practice noun and pronoun categories with common textbook terminology.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "ব্যক্তিবাচক বিশেষ্য",
+        "transliteration": "byoktibachok bisheshyo",
+        "english": "proper noun naming a particular person or place",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষ্য"
+        ]
+      },
+      {
+        "bengali": "জাতিবাচক বিশেষ্য",
+        "transliteration": "jatibachok bisheshyo",
+        "english": "common noun naming a class or kind",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষ্য"
+        ]
+      },
+      {
+        "bengali": "বস্তুবাচক বিশেষ্য",
+        "transliteration": "bostubachok bisheshyo",
+        "english": "material noun naming a substance or object",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষ্য"
+        ]
+      },
+      {
+        "bengali": "ভাববাচক বিশেষ্য",
+        "transliteration": "bhabbachok bisheshyo",
+        "english": "abstract noun naming a quality, state, or feeling",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষ্য"
+        ]
+      },
+      {
+        "bengali": "পুরুষবাচক সর্বনাম",
+        "transliteration": "purushbachok shorbonam",
+        "english": "personal pronoun such as আমি, তুমি, সে",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সর্বনাম"
+        ]
+      },
+      {
+        "bengali": "নির্দেশক সর্বনাম",
+        "transliteration": "nirdeshok shorbonam",
+        "english": "demonstrative pronoun such as এ, ও, সে",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সর্বনাম"
+        ]
+      },
+      {
+        "bengali": "প্রশ্নবাচক সর্বনাম",
+        "transliteration": "proshnobachok shorbonam",
+        "english": "interrogative pronoun used to ask questions",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সর্বনাম"
+        ]
+      },
+      {
+        "bengali": "সম্বন্ধবাচক সর্বনাম",
+        "transliteration": "shombondhobachok shorbonam",
+        "english": "relative pronoun connecting related ideas",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সর্বনাম"
+        ]
+      },
+      {
+        "bengali": "অনির্দিষ্ট সর্বনাম",
+        "transliteration": "onirdishto shorbonam",
+        "english": "indefinite pronoun referring to an unspecified person or thing",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সর্বনাম"
+        ]
+      },
+      {
+        "bengali": "পারস্পরিক সর্বনাম",
+        "transliteration": "parosporik shorbonam",
+        "english": "reciprocal pronoun showing mutual relation",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সর্বনাম"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain ব্যক্তিবাচক বিশেষ্য in your own words.",
+        "answer_hint": "proper noun naming a particular person or place"
+      },
+      {
+        "prompt": "Explain জাতিবাচক বিশেষ্য in your own words.",
+        "answer_hint": "common noun naming a class or kind"
+      },
+      {
+        "prompt": "Explain বস্তুবাচক বিশেষ্য in your own words.",
+        "answer_hint": "material noun naming a substance or object"
+      },
+      {
+        "prompt": "Explain ভাববাচক বিশেষ্য in your own words.",
+        "answer_hint": "abstract noun naming a quality, state, or feeling"
+      },
+      {
+        "prompt": "Explain পুরুষবাচক সর্বনাম in your own words.",
+        "answer_hint": "personal pronoun such as আমি, তুমি, সে"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "বিশেষণ ও ক্রিয়া",
+    "group_name": "Grammar Lesson 5: Adjectives and Verbs",
+    "objective": "Study how Bengali describes qualities and expresses action or state.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "গুণবাচক বিশেষণ",
+        "transliteration": "gunbachok bisheshon",
+        "english": "adjective expressing quality",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষণ"
+        ]
+      },
+      {
+        "bengali": "সংখ্যাবাচক বিশেষণ",
+        "transliteration": "shongkhyabachok bisheshon",
+        "english": "adjective expressing number or quantity",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষণ"
+        ]
+      },
+      {
+        "bengali": "পরিমাণবাচক বিশেষণ",
+        "transliteration": "porimanbachok bisheshon",
+        "english": "adjective expressing measure or amount",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষণ"
+        ]
+      },
+      {
+        "bengali": "নির্দেশক বিশেষণ",
+        "transliteration": "nirdeshok bisheshon",
+        "english": "adjective indicating a specific noun",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিশেষণ"
+        ]
+      },
+      {
+        "bengali": "সকর্মক ক্রিয়া",
+        "transliteration": "shokormok kriya",
+        "english": "transitive verb taking an object",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ক্রিয়া"
+        ]
+      },
+      {
+        "bengali": "অকর্মক ক্রিয়া",
+        "transliteration": "okormok kriya",
+        "english": "intransitive verb not taking an object",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ক্রিয়া"
+        ]
+      },
+      {
+        "bengali": "সমাপিকা ক্রিয়া",
+        "transliteration": "shomapika kriya",
+        "english": "finite verb that completes a sentence predicate",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ক্রিয়া"
+        ]
+      },
+      {
+        "bengali": "অসমাপিকা ক্রিয়া",
+        "transliteration": "oshomapika kriya",
+        "english": "non-finite verb form that does not complete the predicate alone",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ক্রিয়া"
+        ]
+      },
+      {
+        "bengali": "যৌগিক ক্রিয়া",
+        "transliteration": "jogik kriya",
+        "english": "compound verb made from more than one verbal element",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ক্রিয়া"
+        ]
+      },
+      {
+        "bengali": "ক্রিয়ার কাল",
+        "transliteration": "kriyar kal",
+        "english": "verb tense showing time of action",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "ক্রিয়া",
+          "কাল"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain গুণবাচক বিশেষণ in your own words.",
+        "answer_hint": "adjective expressing quality"
+      },
+      {
+        "prompt": "Explain সংখ্যাবাচক বিশেষণ in your own words.",
+        "answer_hint": "adjective expressing number or quantity"
+      },
+      {
+        "prompt": "Explain পরিমাণবাচক বিশেষণ in your own words.",
+        "answer_hint": "adjective expressing measure or amount"
+      },
+      {
+        "prompt": "Explain নির্দেশক বিশেষণ in your own words.",
+        "answer_hint": "adjective indicating a specific noun"
+      },
+      {
+        "prompt": "Explain সকর্মক ক্রিয়া in your own words.",
+        "answer_hint": "transitive verb taking an object"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "কারক ও বিভক্তি",
+    "group_name": "Grammar Lesson 6: Case and Inflection",
+    "objective": "Learn how Bengali marks relationships between words in sentences.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "কারক",
+        "transliteration": "karok",
+        "english": "case relation; the role of a noun or pronoun in relation to the verb",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "বিভক্তি",
+        "transliteration": "bibhakti",
+        "english": "case ending or inflectional marker added to words",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিভক্তি"
+        ]
+      },
+      {
+        "bengali": "কর্তৃকারক",
+        "transliteration": "kortrikarok",
+        "english": "nominative/agent relation: the doer of the action",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "কর্মকারক",
+        "transliteration": "kormokarok",
+        "english": "object relation: the thing acted upon",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "করণকারক",
+        "transliteration": "koronkarok",
+        "english": "instrumental relation: means or instrument of action",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "সম্প্রদানকারক",
+        "transliteration": "shomprodan karok",
+        "english": "recipient relation: to or for whom something is given",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "অপাদানকারক",
+        "transliteration": "opadan karok",
+        "english": "ablative relation: source, separation, or cause",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "অধিকরণকারক",
+        "transliteration": "odhikoron karok",
+        "english": "locative relation: place, time, or context",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "সম্বন্ধ পদ",
+        "transliteration": "shombondho pod",
+        "english": "possessive or relational form connected with another word",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "কারক"
+        ]
+      },
+      {
+        "bengali": "শূন্য বিভক্তি",
+        "transliteration": "shunyo bibhakti",
+        "english": "zero ending where case relation is understood without a visible marker",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বিভক্তি"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain কারক in your own words.",
+        "answer_hint": "case relation; the role of a noun or pronoun in relation to the verb"
+      },
+      {
+        "prompt": "Explain বিভক্তি in your own words.",
+        "answer_hint": "case ending or inflectional marker added to words"
+      },
+      {
+        "prompt": "Explain কর্তৃকারক in your own words.",
+        "answer_hint": "nominative/agent relation: the doer of the action"
+      },
+      {
+        "prompt": "Explain কর্মকারক in your own words.",
+        "answer_hint": "object relation: the thing acted upon"
+      },
+      {
+        "prompt": "Explain করণকারক in your own words.",
+        "answer_hint": "instrumental relation: means or instrument of action"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "সন্ধি ও শব্দগঠন",
+    "group_name": "Grammar Lesson 7: Sandhi and Word Formation",
+    "objective": "Practice terms for sound combination and word formation.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "সন্ধি",
+        "transliteration": "shondhi",
+        "english": "sound combination; joining sounds at word or morpheme boundaries",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সন্ধি"
+        ]
+      },
+      {
+        "bengali": "সন্ধি-বিচ্ছেদ",
+        "transliteration": "shondhi-bicched",
+        "english": "splitting a sandhi form into its original parts",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সন্ধি"
+        ]
+      },
+      {
+        "bengali": "স্বরসন্ধি",
+        "transliteration": "shoroshondhi",
+        "english": "sandhi involving vowel sounds",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সন্ধি",
+          "স্বর"
+        ]
+      },
+      {
+        "bengali": "ব্যঞ্জনসন্ধি",
+        "transliteration": "byonjonshondhi",
+        "english": "sandhi involving consonant sounds",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সন্ধি",
+          "ব্যঞ্জন"
+        ]
+      },
+      {
+        "bengali": "বিসর্গসন্ধি",
+        "transliteration": "bishorgoshondhi",
+        "english": "sandhi involving visarga-like sound change",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সন্ধি"
+        ]
+      },
+      {
+        "bengali": "উপসর্গ",
+        "transliteration": "uposorgo",
+        "english": "prefix added before a root or word to form meaning",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "শব্দগঠন"
+        ]
+      },
+      {
+        "bengali": "প্রত্যয়",
+        "transliteration": "protyoy",
+        "english": "suffix added after a root or word to form meaning",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "শব্দগঠন"
+        ]
+      },
+      {
+        "bengali": "সমাস",
+        "transliteration": "shomash",
+        "english": "compound formation where multiple words form one grammatical unit",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "সমাস"
+        ]
+      },
+      {
+        "bengali": "প্রকৃতি",
+        "transliteration": "prokriti",
+        "english": "base or root form before suffixation",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "শব্দগঠন"
+        ]
+      },
+      {
+        "bengali": "শব্দগঠন",
+        "transliteration": "shobdogothon",
+        "english": "word formation process in grammar",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "শব্দতত্ত্ব"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain সন্ধি in your own words.",
+        "answer_hint": "sound combination; joining sounds at word or morpheme boundaries"
+      },
+      {
+        "prompt": "Explain সন্ধি-বিচ্ছেদ in your own words.",
+        "answer_hint": "splitting a sandhi form into its original parts"
+      },
+      {
+        "prompt": "Explain স্বরসন্ধি in your own words.",
+        "answer_hint": "sandhi involving vowel sounds"
+      },
+      {
+        "prompt": "Explain ব্যঞ্জনসন্ধি in your own words.",
+        "answer_hint": "sandhi involving consonant sounds"
+      },
+      {
+        "prompt": "Explain বিসর্গসন্ধি in your own words.",
+        "answer_hint": "sandhi involving visarga-like sound change"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "বাক্য, অর্থ ও রীতি",
+    "group_name": "Grammar Lesson 8: Sentences, Meaning, and Style",
+    "objective": "Review sentence types, meaning relations, and Bengali language styles.",
+    "source_files": [
+      "bangla_grammar_ocr_corrected.txt",
+      "grammar_dataset_corrected.json",
+      "grammar_dataset_corrected.jsonl"
+    ],
+    "key_terms": [
+      {
+        "bengali": "বাক্যতত্ত্ব",
+        "transliteration": "bakkototto",
+        "english": "syntax; the study of sentence structure",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বাক্য"
+        ]
+      },
+      {
+        "bengali": "সরল বাক্য",
+        "transliteration": "shorol bakko",
+        "english": "simple sentence with one main clause",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বাক্য"
+        ]
+      },
+      {
+        "bengali": "যৌগিক বাক্য",
+        "transliteration": "jogik bakko",
+        "english": "compound sentence joined by coordination",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বাক্য"
+        ]
+      },
+      {
+        "bengali": "জটিল বাক্য",
+        "transliteration": "jotil bakko",
+        "english": "complex sentence with subordinate clause relation",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "বাক্য"
+        ]
+      },
+      {
+        "bengali": "অর্থতত্ত্ব",
+        "transliteration": "orthototto",
+        "english": "semantics; the study of meaning",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "অর্থ"
+        ]
+      },
+      {
+        "bengali": "বিপরীত শব্দ",
+        "transliteration": "biporit shobdo",
+        "english": "antonym; a word with opposite meaning",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "অর্থ"
+        ]
+      },
+      {
+        "bengali": "প্রতিশব্দ",
+        "transliteration": "protishobdo",
+        "english": "synonym; a word with similar meaning",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "অর্থ"
+        ]
+      },
+      {
+        "bengali": "বাগ্‌ধারা",
+        "transliteration": "bagdhara",
+        "english": "idiom; fixed expression with special meaning",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "অর্থ"
+        ]
+      },
+      {
+        "bengali": "প্রমিত রীতি",
+        "transliteration": "promito riti",
+        "english": "standard formal style of Bengali usage",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "রীতি"
+        ]
+      },
+      {
+        "bengali": "সাধু রীতি",
+        "transliteration": "shadhu riti",
+        "english": "older formal literary Bengali style",
+        "part_of_speech": "বিশেষ্য",
+        "grammar_tags": [
+          "রীতি"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Explain বাক্যতত্ত্ব in your own words.",
+        "answer_hint": "syntax; the study of sentence structure"
+      },
+      {
+        "prompt": "Explain সরল বাক্য in your own words.",
+        "answer_hint": "simple sentence with one main clause"
+      },
+      {
+        "prompt": "Explain যৌগিক বাক্য in your own words.",
+        "answer_hint": "compound sentence joined by coordination"
+      },
+      {
+        "prompt": "Explain জটিল বাক্য in your own words.",
+        "answer_hint": "complex sentence with subordinate clause relation"
+      },
+      {
+        "prompt": "Explain অর্থতত্ত্ব in your own words.",
+        "answer_hint": "semantics; the study of meaning"
+      }
+    ]
+  }
+]

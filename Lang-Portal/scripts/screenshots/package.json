@@ -1,0 +1,12 @@
+{
+  "name": "bangla-app-screenshots",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "shoot": "node capture.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.0"
+  }
+}

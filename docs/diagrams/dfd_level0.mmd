@@ -1,0 +1,17 @@
+---
+config:
+  theme: neutral
+---
+%% DFD Level 0 (Context Diagram)
+flowchart LR
+    Learner["Learner"]
+    Admin["Admin"]
+    Gemini["Gemini AI<br/>(External LLM API)"]
+    P0(("0<br/>Bangla Shikhun<br/>Bengali Grammar<br/>Learning Platform"))
+
+    Learner -- "credentials · lesson requests ·<br/>quiz & practice answers · chat / voice input" --> P0
+    P0 -- "lessons & quizzes · practice items ·<br/>feedback & scores · progress reports · AI replies" --> Learner
+    Admin -- "admin credentials · generation requests ·<br/>review decisions" --> P0
+    P0 -- "review queue · batch status · dashboards" --> Admin
+    P0 -- "prompts (item generation · tutor chat)" --> Gemini
+    Gemini -- "generated practice items · AI responses" --> P0

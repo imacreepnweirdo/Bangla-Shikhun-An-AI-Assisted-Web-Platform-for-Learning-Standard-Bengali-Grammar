@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Bengali Samasa Analysis",
+    "description": "Learn Bangla grammar through comprehensive samasa (compound word) exercises with examples from dwandwa, tatpurush, karmadharay, and bahuvrihi samas.",
+    "url": "http://localhost:5000/activities/samasa_analysis",
+    "preview_url": "https://via.placeholder.com/300x200?text=Samasa+Analysis",
+    "release_date": "2026",
+    "average_duration": 15,
+    "focus": "Samasa Grammar Analysis"
+  },
+  {
+    "id": 2,
+    "name": "সমাস বিশ্লেষণ",
+    "description": "বাংলা সমাসের সব ধরনের উদাহরণ শিখুন এবং দ্বন্দ্ব, তৎপুরুষ, কর্মধারয় ও বহুব্রীহি সমাস বুঝুন।",
+    "url": "http://localhost:5000/activities/samasa_analysis",
+    "preview_url": "https://via.placeholder.com/300x200?text=Samasa+Analysis",
+    "release_date": "2026",
+    "average_duration": 15,
+    "focus": "সমাস ও রচনা বিশ্লেষণ"
+  },
+  {
+    "id": 613,
+    "name": "সমাস বিশ্লেষণ",
+    "description": "বাংলা সমাসের সব ধরনের উদাহরণ শিখুন এবং দ্বন্দ্ব, তৎপুরুষ, কর্মধারয় ও বহুব্রীহি সমাস বুঝুন।",
+    "url": "http://localhost:5000/activities/samasa_analysis",
+    "preview_url": "https://via.placeholder.com/300x200?text=Samasa+Analysis",
+    "release_date": "2026",
+    "average_duration": 15,
+    "focus": "সমাস ও রচনা বিশ্লেষণ"
+  },
+  {
+    "id": 3,
+    "name": "Samasa Analysis",
+    "description": "Practice Bangla shomas grammar with comprehensive exercises from shomas_rules.json including all samas types.",
+    "url": "http://localhost:5000/activities/shomas_grammar",
+    "preview_url": "https://via.placeholder.com/300x200?text=Shomas+Drills",
+    "release_date": "2026",
+    "average_duration": 12,
+    "focus": "Shomas Grammar Practice"
+  },
+  {
+    "id": 4,
+    "name": "কুইজ",
+    "description": "বহুনির্বাচনী এবং শূন্যস্থান পূরণের প্রশ্নের মাধ্যমে আপনার জ্ঞান পরীক্ষা করুন।",
+    "url": "http://localhost:5000/activities/quiz",
+    "preview_url": "https://via.placeholder.com/300x200?text=Quiz",
+    "release_date": "2026",
+    "average_duration": 8,
+    "focus": "মূল্যায়ন"
+  },
+  {
+    "id": 5,
+    "name": "ডিক্টেশন",
+    "description": "বাংলা বাক্য শুনুন এবং আপনি যা শুনেন তা টাইপ করুন।",
+    "url": "http://localhost:5000/activities/dictation",
+    "preview_url": "https://via.placeholder.com/300x200?text=Dictation",
+    "release_date": "2026",
+    "average_duration": 10,
+    "focus": "শ্রবণ ও উচ্চারণ"
+  },
+  {
+    "id": 6,
+    "name": "সন্ধি-বিচ্ছেদ",
+    "description": "যখন দুটি শব্দ একসাথে আসে তখন কীভাবে বর্ণ পরিবর্তিত হয় এবং কীভাবে শব্দগুলি আলাদা করতে হয় তা শিখুন।",
+    "url": "http://localhost:5000/activities/sandhi_bichhed",
+    "preview_url": "https://via.placeholder.com/300x200?text=Sandhi-Bichhed",
+    "release_date": "2026",
+    "average_duration": 15,
+    "focus": "সন্ধি নিয়ম"
+  },
+  {
+    "id": 7,
+    "name": "ফ্ল্যাশকার্ড",
+    "description": "ইন্টারেক্টিভ ফ্ল্যাশকার্ড সেট দিয়ে নতুন শব্দভাণ্ডার শিখুন।",
+    "url": "http://localhost:5000/activities/flashcards",
+    "preview_url": "https://via.placeholder.com/300x200?text=Flashcards",
+    "release_date": "2026",
+    "average_duration": 15,
+    "focus": "শব্দভাণ্ডার"
+  },
+  {
+    "id": 8,
+    "name": "বিপরীত শব্দ",
+    "description": "বাংলা শব্দের বিপরীত অর্থ বা বিপরীতার্থক শব্দ খুঁজে বের করুন।",
+    "url": "http://localhost:5000/activities/antonyms",
+    "preview_url": "https://via.placeholder.com/300x200?text=Antonyms",
+    "release_date": "2026",
+    "average_duration": 8,
+    "focus": "বিপরীত শব্দভাণ্ডার"
+  }
+]

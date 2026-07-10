@@ -1,0 +1,6516 @@
+{
+  "version": "1.0",
+  "total": 217,
+  "exercises": [
+    {
+      "id": "mcq_0001",
+      "type": "mcq",
+      "question": "ব্রেইল পদ্ধতি ব্যবহার করে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শ্রবণ-শক্তিহীনরা"
+        },
+        {
+          "key": "খ",
+          "text": "দৃষ্টি-শক্তিহীনরা"
+        },
+        {
+          "key": "গ",
+          "text": "মানসিক-শক্তিহীনরা"
+        },
+        {
+          "key": "ঘ",
+          "text": "শারীরিক-শক্তিহীনরা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0002",
+      "type": "mcq",
+      "question": "বাংলা ভাষায় কথা বলে প্রায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "১৫ কোটি লোক"
+        },
+        {
+          "key": "খ",
+          "text": "২০ কোটি লোক"
+        },
+        {
+          "key": "গ",
+          "text": "২৫ কোটি লোক"
+        },
+        {
+          "key": "ঘ",
+          "text": "৩০ কোটি লোক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0003",
+      "type": "mcq",
+      "question": "নিচের কোনটি ভাষা-পরিবারের নাম নয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ইন্দো-ইউরোপীয়"
+        },
+        {
+          "key": "খ",
+          "text": "আফ্রিকীয়"
+        },
+        {
+          "key": "গ",
+          "text": "দ্রাবিড়ীয়"
+        },
+        {
+          "key": "ঘ",
+          "text": "ইন্দো-ইরানীয়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0004",
+      "type": "mcq",
+      "question": "ধ্রুপদি ভাষা হিসেবে স্বীকৃত",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সংস্কৃত ও পালি"
+        },
+        {
+          "key": "খ",
+          "text": "অসমীয়া ও ওড়িয়া"
+        },
+        {
+          "key": "গ",
+          "text": "নেপালি ও সিংহলি"
+        },
+        {
+          "key": "ঘ",
+          "text": "হিন্দি ও উর্দু"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0005",
+      "type": "mcq",
+      "question": "বাংলা ভাষার প্রাচীন নমুনা পাওয়া যায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "মহাভারতে"
+        },
+        {
+          "key": "খ",
+          "text": "চর্যাপদে"
+        },
+        {
+          "key": "গ",
+          "text": "পদাবলিতে"
+        },
+        {
+          "key": "ঘ",
+          "text": "মঙ্গলকাব্যে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0006",
+      "type": "mcq",
+      "question": "বাংলা ভাষার নিজস্ব লিপি কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ব্রাহ্মী"
+        },
+        {
+          "key": "খ",
+          "text": "মণিপুরি"
+        },
+        {
+          "key": "গ",
+          "text": "বাংলা"
+        },
+        {
+          "key": "ঘ",
+          "text": "কুটিল"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0007",
+      "type": "mcq",
+      "question": "ভারতের কোন প্রদেশের অন্যতম দাপ্তরিক ভাষা বাংলা",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কেরালা"
+        },
+        {
+          "key": "খ",
+          "text": "ওড়িশা"
+        },
+        {
+          "key": "গ",
+          "text": "ত্রিপুরা"
+        },
+        {
+          "key": "ঘ",
+          "text": "হরিয়ানা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 1,
+      "topic": "ভাষা ও বাংলা ভাষা",
+      "topic_en": "Language & Bengali",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0008",
+      "type": "mcq",
+      "question": "বাংলা ব্যাকরণ প্রথম প্রকাশিত হয় কত খ্রিষ্টাব্দে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "১৫৫৩"
+        },
+        {
+          "key": "খ",
+          "text": "১৭৪৩"
+        },
+        {
+          "key": "গ",
+          "text": "১৭৭৮"
+        },
+        {
+          "key": "ঘ",
+          "text": "১৯৪৮"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 2,
+      "topic": "বাংলা ব্যাকরণ",
+      "topic_en": "Bengali Grammar",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0009",
+      "type": "mcq",
+      "question": "ভাষার ক্ষুদ্রতম উপাদান",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ধ্বনি"
+        },
+        {
+          "key": "খ",
+          "text": "অক্ষর"
+        },
+        {
+          "key": "গ",
+          "text": "শব্দ"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাক্য"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 2,
+      "topic": "বাংলা ব্যাকরণ",
+      "topic_en": "Bengali Grammar",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0010",
+      "type": "mcq",
+      "question": "নিচের কোনটি রূপতত্ত্বের আলোচ্য বিষয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শব্দগঠন"
+        },
+        {
+          "key": "খ",
+          "text": "প্রতিশব্দ"
+        },
+        {
+          "key": "গ",
+          "text": "অক্ষর"
+        },
+        {
+          "key": "ঘ",
+          "text": "কারক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 2,
+      "topic": "বাংলা ব্যাকরণ",
+      "topic_en": "Bengali Grammar",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0011",
+      "type": "mcq",
+      "question": "শব্দগঠন নিয়ে আলোচনা করা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ধ্বনিতত্ত্বে"
+        },
+        {
+          "key": "খ",
+          "text": "রূপতত্ত্বে"
+        },
+        {
+          "key": "গ",
+          "text": "অর্থতত্ত্বে"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাক্যতত্ত্বে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 2,
+      "topic": "বাংলা ব্যাকরণ",
+      "topic_en": "Bengali Grammar",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0012",
+      "type": "mcq",
+      "question": "বর্তমানে লেখ্য ভাষার আদর্শ রীতিকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাধু রীতি"
+        },
+        {
+          "key": "খ",
+          "text": "লেখ্য রীতি"
+        },
+        {
+          "key": "গ",
+          "text": "আঞ্চলিক রীতি"
+        },
+        {
+          "key": "ঘ",
+          "text": "প্রমিত রীতি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 3,
+      "topic": "ভাষার রীতি",
+      "topic_en": "Language Styles",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0013",
+      "type": "mcq",
+      "question": "বাংলা ভাষায় সাধু গদ্য রীতির সূচনা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রাচীন যুগে"
+        },
+        {
+          "key": "খ",
+          "text": "মধ্যযুগে"
+        },
+        {
+          "key": "গ",
+          "text": "উনিশ শতকের শুরুতে"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিশ শতকের শুরুতে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 3,
+      "topic": "ভাষার রীতি",
+      "topic_en": "Language Styles",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0014",
+      "type": "mcq",
+      "question": "নিচের কোনটি সাধু রীতির ক্রিয়াপদ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "করিল"
+        },
+        {
+          "key": "খ",
+          "text": "করেছে"
+        },
+        {
+          "key": "গ",
+          "text": "করত"
+        },
+        {
+          "key": "ঘ",
+          "text": "করলাম"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 3,
+      "topic": "ভাষার রীতি",
+      "topic_en": "Language Styles",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0015",
+      "type": "mcq",
+      "question": "বাংলাদেশের রংপুর অঞ্চলে কোন উপভাষার ব্যবহার পাওয়া যায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বরেন্দ্রী"
+        },
+        {
+          "key": "খ",
+          "text": "রাঢ়ী"
+        },
+        {
+          "key": "গ",
+          "text": "কামরূপী"
+        },
+        {
+          "key": "ঘ",
+          "text": "পূর্বী"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 3,
+      "topic": "ভাষার রীতি",
+      "topic_en": "Language Styles",
+      "unit": 1,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0016",
+      "type": "mcq",
+      "question": "ফুসফুস থেকে তৈরি বাতাস কীসের মাধ্যমে বের হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নাসারন্ধ্র"
+        },
+        {
+          "key": "খ",
+          "text": "মুখবিবর"
+        },
+        {
+          "key": "গ",
+          "text": "তালু"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক ও খ উভয়ই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 4,
+      "topic": "উচ্চারণ প্রত্যঙ্গ",
+      "topic_en": "Articulation Organs",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0017",
+      "type": "mcq",
+      "question": "মুখগহ্বরের কোন অংশে তালুর অবস্থান",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সামনে"
+        },
+        {
+          "key": "খ",
+          "text": "পিছনে"
+        },
+        {
+          "key": "গ",
+          "text": "উপরে"
+        },
+        {
+          "key": "ঘ",
+          "text": "নিচে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 4,
+      "topic": "উচ্চারণ প্রত্যঙ্গ",
+      "topic_en": "Articulation Organs",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0018",
+      "type": "mcq",
+      "question": "কোন ধ্বনিগুলো উচ্চারণের সময়ে মুখগহ্বরের কোথাও বাধা পায় না",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সস্বরধ্বনি"
+        },
+        {
+          "key": "খ",
+          "text": "ব্যঞ্জনধ্বনি"
+        },
+        {
+          "key": "গ",
+          "text": "মৌলিকধ্বনি"
+        },
+        {
+          "key": "ঘ",
+          "text": "যুগাধ্বনি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 5,
+      "topic": "ধ্বনি ও বর্ণ",
+      "topic_en": "Phoneme & Letter",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0019",
+      "type": "mcq",
+      "question": "ধ্বনির প্রতীককে বলা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শব্দ"
+        },
+        {
+          "key": "খ",
+          "text": "বাক্য"
+        },
+        {
+          "key": "গ",
+          "text": "বর্ণ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ভাষা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 5,
+      "topic": "ধ্বনি ও বর্ণ",
+      "topic_en": "Phoneme & Letter",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0020",
+      "type": "mcq",
+      "question": "ব্যঞ্জনবর্ণের বিকল্প রূপের নাম",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কারবর্ণ"
+        },
+        {
+          "key": "খ",
+          "text": "অনুবর্ণ"
+        },
+        {
+          "key": "গ",
+          "text": "ফলা"
+        },
+        {
+          "key": "ঘ",
+          "text": "রেফ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 5,
+      "topic": "ধ্বনি ও বর্ণ",
+      "topic_en": "Phoneme & Letter",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0021",
+      "type": "mcq",
+      "question": "নিচের কোন জোড়টি যুক্তবর্ণের রূপভেদকে প্রকাশ করে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "স্বচ্ছ ও স্বচ্ছ"
+        },
+        {
+          "key": "খ",
+          "text": "কার ও ফলা"
+        },
+        {
+          "key": "গ",
+          "text": "স্বচ্ছ ও যুক্ত"
+        },
+        {
+          "key": "ঘ",
+          "text": "অস্বচ্ছ ও উন্মুক্ত"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 5,
+      "topic": "ধ্বনি ও বর্ণ",
+      "topic_en": "Phoneme & Letter",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0022",
+      "type": "mcq",
+      "question": "উচ্চারণের সময়ে জিভের কোন অবস্থানের কারণে সস্বরধ্বনি ভাগ করা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উচ্চতা"
+        },
+        {
+          "key": "খ",
+          "text": "সম্মুখ"
+        },
+        {
+          "key": "গ",
+          "text": "পশ্চাৎ"
+        },
+        {
+          "key": "ঘ",
+          "text": "সবগুলোই সঠিক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 6,
+      "topic": "স্বরধ্বনি",
+      "topic_en": "Vowel Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0023",
+      "type": "mcq",
+      "question": "জিভের সম্মুখ বা অবস্থান অনুযায়ী সস্বরধ্বনি কত প্রকার",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দুই"
+        },
+        {
+          "key": "খ",
+          "text": "তিন"
+        },
+        {
+          "key": "গ",
+          "text": "চার"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাচ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 6,
+      "topic": "স্বরধ্বনি",
+      "topic_en": "Vowel Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0024",
+      "type": "mcq",
+      "question": "শব্দের মধ্যে কোন কোন সস্বরধ্বনি আছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অ+ই"
+        },
+        {
+          "key": "খ",
+          "text": "আ+ই"
+        },
+        {
+          "key": "গ",
+          "text": "আ+ এ"
+        },
+        {
+          "key": "ঘ",
+          "text": "আ+উ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 6,
+      "topic": "স্বরধ্বনি",
+      "topic_en": "Vowel Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0025",
+      "type": "mcq",
+      "question": "বাক্প্রত্যঙ্গের ঠিক যে জায়গায় বাতাস বাধা পেয়ে ব্যঞ্জনধ্বনি সৃষ্টি হয়, সেই জায়গাটি হলো ব্যঞ্জনের",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উচ্চারণ স্থান"
+        },
+        {
+          "key": "খ",
+          "text": "উচ্চারণ প্রকৃতি"
+        },
+        {
+          "key": "গ",
+          "text": "ধ্বনি সৃষ্টি"
+        },
+        {
+          "key": "ঘ",
+          "text": "ধ্বনি প্রকৃতি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0026",
+      "type": "mcq",
+      "question": "দন্ত ব্যঞ্জনধ্বনির মুখ্য বাক্প্রত্যঙ্গ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নিচের ঠোঁট"
+        },
+        {
+          "key": "খ",
+          "text": "জিভের ডগা"
+        },
+        {
+          "key": "গ",
+          "text": "আলজিহ্বা"
+        },
+        {
+          "key": "ঘ",
+          "text": "দাঁত"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0027",
+      "type": "mcq",
+      "question": "তালব্য ব্যঞ্জনধ্বনির উদাহরণ আছে কোন শব্দে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শসা"
+        },
+        {
+          "key": "খ",
+          "text": "ঘাস"
+        },
+        {
+          "key": "গ",
+          "text": "কল"
+        },
+        {
+          "key": "ঘ",
+          "text": "দল"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0028",
+      "type": "mcq",
+      "question": "পার্শিক ব্যঞ্জনধ্বনির উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ল"
+        },
+        {
+          "key": "খ",
+          "text": "ম"
+        },
+        {
+          "key": "গ",
+          "text": "ন"
+        },
+        {
+          "key": "ঘ",
+          "text": "থ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0029",
+      "type": "mcq",
+      "question": "কোনগুলো ঘোষ ব্যঞ্জন",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ব, ভ"
+        },
+        {
+          "key": "খ",
+          "text": "ট, ঠ"
+        },
+        {
+          "key": "গ",
+          "text": "চ, ছ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ত, দ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0030",
+      "type": "mcq",
+      "question": "ফুসফুস থেকে নির্গত বায়ুপ্রবাহ কম থাকলে সেগুলোকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ঘোষ ধ্বনি"
+        },
+        {
+          "key": "খ",
+          "text": "অঘোষ ধ্বনি"
+        },
+        {
+          "key": "গ",
+          "text": "অল্পপ্রাণ ধ্বনি"
+        },
+        {
+          "key": "ঘ",
+          "text": "মহাপ্রাণ ধ্বনি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0031",
+      "type": "mcq",
+      "question": "কম্পিত ব্যঞ্জনের উপস্থিতি আছে কোন শব্দে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বড়ো"
+        },
+        {
+          "key": "খ",
+          "text": "গাঢ়"
+        },
+        {
+          "key": "গ",
+          "text": "চানাচুর"
+        },
+        {
+          "key": "ঘ",
+          "text": "হঠাৎ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 7,
+      "topic": "ব্যঞ্জনধ্বনি",
+      "topic_en": "Consonant Sounds",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0032",
+      "type": "mcq",
+      "question": "ব-ফলার উচ্চারণ নেই কোন শব্দে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অশ্ব"
+        },
+        {
+          "key": "খ",
+          "text": "পকৃ"
+        },
+        {
+          "key": "গ",
+          "text": "বিশ্বাস"
+        },
+        {
+          "key": "ঘ",
+          "text": "শ্বশুর"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 8,
+      "topic": "বর্ণমালা",
+      "topic_en": "Alphabet",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0033",
+      "type": "mcq",
+      "question": "অদ্য শব্দের উচ্চারণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ওদ্্দো"
+        },
+        {
+          "key": "খ",
+          "text": "অদদো"
+        },
+        {
+          "key": "গ",
+          "text": "অদ্দো"
+        },
+        {
+          "key": "ঘ",
+          "text": "ওইদ্দো"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 8,
+      "topic": "বর্ণমালা",
+      "topic_en": "Alphabet",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0034",
+      "type": "mcq",
+      "question": "খিণ'-এর উচ্চারণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "রিন্"
+        },
+        {
+          "key": "খ",
+          "text": "রিণ্"
+        },
+        {
+          "key": "গ",
+          "text": "খন্"
+        },
+        {
+          "key": "ঘ",
+          "text": "ঋণ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 8,
+      "topic": "বর্ণমালা",
+      "topic_en": "Alphabet",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0035",
+      "type": "mcq",
+      "question": "কোন বর্ণটির নিজস্ব কোনো ধ্বনি নেই",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ক্ষ"
+        },
+        {
+          "key": "খ",
+          "text": "গ"
+        },
+        {
+          "key": "গ",
+          "text": "ৎ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ঞ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 8,
+      "topic": "বর্ণমালা",
+      "topic_en": "Alphabet",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0036",
+      "type": "mcq",
+      "question": "কখনো আযা-এর মতো উচ্চারিত হয়, যেমন",
+      "options": [
+        {
+          "key": "ক",
+          "text": "রাত"
+        },
+        {
+          "key": "খ",
+          "text": "কাতুকুতু"
+        },
+        {
+          "key": "গ",
+          "text": "জ্ঞান"
+        },
+        {
+          "key": "ঘ",
+          "text": "একা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 8,
+      "topic": "বর্ণমালা",
+      "topic_en": "Alphabet",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0037",
+      "type": "mcq",
+      "question": "এ\" বর্ণের বিবৃত উচ্চারণের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "একটি"
+        },
+        {
+          "key": "খ",
+          "text": "এবার"
+        },
+        {
+          "key": "গ",
+          "text": "দেশ"
+        },
+        {
+          "key": "ঘ",
+          "text": "খেলা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 8,
+      "topic": "বর্ণমালা",
+      "topic_en": "Alphabet",
+      "unit": 2,
+      "difficulty": "easy",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0038",
+      "type": "mcq",
+      "question": "শব্দ যখন বাক্যে ব্যবহৃত হয় তখন তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পদাণু"
+        },
+        {
+          "key": "খ",
+          "text": "পদ"
+        },
+        {
+          "key": "গ",
+          "text": "বাক্যাংশ"
+        },
+        {
+          "key": "ঘ",
+          "text": "প্রকৃতি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0039",
+      "type": "mcq",
+      "question": "কোনটি শব্দের শেষে যুক্ত হয় নাঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রত্যয়"
+        },
+        {
+          "key": "খ",
+          "text": "বিভক্তি"
+        },
+        {
+          "key": "গ",
+          "text": "বলক"
+        },
+        {
+          "key": "ঘ",
+          "text": "উপসর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0040",
+      "type": "mcq",
+      "question": "যেসব শব্দাংশ পদের যুক্ত হয়ে বক্তব্য জোরালো করে তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বলক"
+        },
+        {
+          "key": "খ",
+          "text": "প্রত্যয়"
+        },
+        {
+          "key": "গ",
+          "text": "বিভক্তি"
+        },
+        {
+          "key": "ঘ",
+          "text": "উপসর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0041",
+      "type": "mcq",
+      "question": "কোনটি সাধিত শব্দ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "গাছ"
+        },
+        {
+          "key": "খ",
+          "text": "পরিচালক"
+        },
+        {
+          "key": "গ",
+          "text": "মাছ"
+        },
+        {
+          "key": "ঘ",
+          "text": "চাদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0042",
+      "type": "mcq",
+      "question": "শব্দের কোথায় প্রত্যয় যুক্ত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রথমে"
+        },
+        {
+          "key": "খ",
+          "text": "শেষে"
+        },
+        {
+          "key": "গ",
+          "text": "মধ্যে."
+        },
+        {
+          "key": "ঘ",
+          "text": "যে কোনো স্থানে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0043",
+      "type": "mcq",
+      "question": "কোনটি নির্দেশক",
+      "options": [
+        {
+          "key": "ক",
+          "text": "রা"
+        },
+        {
+          "key": "খ",
+          "text": "পরি"
+        },
+        {
+          "key": "গ",
+          "text": "টুকু"
+        },
+        {
+          "key": "ঘ",
+          "text": "ই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0044",
+      "type": "mcq",
+      "question": "কোনটি নয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রত্যয়"
+        },
+        {
+          "key": "খ",
+          "text": "নির্দেশক"
+        },
+        {
+          "key": "গ",
+          "text": "বলক"
+        },
+        {
+          "key": "ঘ",
+          "text": "ব"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0045",
+      "type": "mcq",
+      "question": "নৌকার ছইয়ে নীল মাছরাঙাটি বসে আছে' বাক্যে অলগ্রক পদ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নৌকার"
+        },
+        {
+          "key": "খ",
+          "text": "ছইয়ে"
+        },
+        {
+          "key": "গ",
+          "text": "নীল"
+        },
+        {
+          "key": "ঘ",
+          "text": "মাছরাঙাটি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 9,
+      "topic": "শব্দ ও পদ",
+      "topic_en": "Words & Morphemes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0046",
+      "type": "mcq",
+      "question": "নিচের কোনটি উপসর্গ যোগে গঠিত শব্দ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রবীণ"
+        },
+        {
+          "key": "খ",
+          "text": "ভিখারি"
+        },
+        {
+          "key": "গ",
+          "text": "বাবুয়ানা"
+        },
+        {
+          "key": "ঘ",
+          "text": "সেলাই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 10,
+      "topic": "উপসর্গ",
+      "topic_en": "Prefixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0047",
+      "type": "mcq",
+      "question": "নিচের কোন শব্দে অপূর্ণ অর্থে না\" উপসর্গ ব্যবহৃত হয়েছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নাহক"
+        },
+        {
+          "key": "খ",
+          "text": "নাজুক"
+        },
+        {
+          "key": "গ",
+          "text": "নালায়েক"
+        },
+        {
+          "key": "ঘ",
+          "text": "নাদাবি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 10,
+      "topic": "উপসর্গ",
+      "topic_en": "Prefixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0048",
+      "type": "mcq",
+      "question": "ঈষৎ অর্থ প্রকাশ করছে কোন উপসর্গ যুক্ত শব্দটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "আখাম্বা"
+        },
+        {
+          "key": "খ",
+          "text": "উপকূল"
+        },
+        {
+          "key": "গ",
+          "text": "অনভিজ্ঞ"
+        },
+        {
+          "key": "ঘ",
+          "text": "আরক্ত"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 10,
+      "topic": "উপসর্গ",
+      "topic_en": "Prefixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0049",
+      "type": "mcq",
+      "question": "নিচের কোনটি উপসর্গ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "গুলোে"
+        },
+        {
+          "key": "খ",
+          "text": "উপ"
+        },
+        {
+          "key": "গ",
+          "text": "টা"
+        },
+        {
+          "key": "ঘ",
+          "text": "ও"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 10,
+      "topic": "উপসর্গ",
+      "topic_en": "Prefixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0050",
+      "type": "mcq",
+      "question": "ধাতুর পরে যেসব প্রত্যয় যুক্ত হয় তাদের কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কৃৎ প্রত্যয়"
+        },
+        {
+          "key": "খ",
+          "text": "তদ্ধিত প্রত্যয়."
+        },
+        {
+          "key": "গ",
+          "text": "কৃদন্তশব্দ"
+        },
+        {
+          "key": "ঘ",
+          "text": "তদ্ধিতান্ত পদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 11,
+      "topic": "প্রত্যয়",
+      "topic_en": "Suffixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0051",
+      "type": "mcq",
+      "question": "নিচের কোনটি তদ্ধিতান্ত শব্দের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "খেলনা"
+        },
+        {
+          "key": "খ",
+          "text": "নাগর"
+        },
+        {
+          "key": "গ",
+          "text": "গমন"
+        },
+        {
+          "key": "ঘ",
+          "text": "পড়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 11,
+      "topic": "প্রত্যয়",
+      "topic_en": "Suffixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0052",
+      "type": "mcq",
+      "question": "নিচের কোনটির নিজস্ব অর্থ আছেঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রত্যয়"
+        },
+        {
+          "key": "খ",
+          "text": "উপসর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "শব্দ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ব"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 11,
+      "topic": "প্রত্যয়",
+      "topic_en": "Suffixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0053",
+      "type": "mcq",
+      "question": "নিচের কোনটি কৃদন্ত শব্দের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ভাজি"
+        },
+        {
+          "key": "খ",
+          "text": "বিবাহিত"
+        },
+        {
+          "key": "গ",
+          "text": "দৈনিক"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাগলামি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 11,
+      "topic": "প্রত্যয়",
+      "topic_en": "Suffixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0054",
+      "type": "mcq",
+      "question": "নিচের কোন শব্দটি প্রত্যয় যোগে গঠিত",
+      "options": [
+        {
+          "key": "ক",
+          "text": "লাগোয়া"
+        },
+        {
+          "key": "খ",
+          "text": "ঘরোয়া"
+        },
+        {
+          "key": "গ",
+          "text": "পড়ুয়া"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাড়িওয়ালা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 11,
+      "topic": "প্রত্যয়",
+      "topic_en": "Suffixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0055",
+      "type": "mcq",
+      "question": "অবজ্ঞা অর্থে কোন শব্দটি ব্যবহার হয়েছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কানাই"
+        },
+        {
+          "key": "খ",
+          "text": "গেঁয়ো"
+        },
+        {
+          "key": "গ",
+          "text": "চোরা"
+        },
+        {
+          "key": "ঘ",
+          "text": "বেতো"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 11,
+      "topic": "প্রত্যয়",
+      "topic_en": "Suffixes",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0056",
+      "type": "mcq",
+      "question": "সমাসের মাধ্যমে গঠিত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নতুন শব্দ"
+        },
+        {
+          "key": "খ",
+          "text": "নতুন বাক্য"
+        },
+        {
+          "key": "গ",
+          "text": "নতুন বর্ণ"
+        },
+        {
+          "key": "ঘ",
+          "text": "নতুন ধ্বনি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0057",
+      "type": "mcq",
+      "question": "সমাসবদ্ধ পদকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সমস্তপদ"
+        },
+        {
+          "key": "খ",
+          "text": "সমস্যমান পদ"
+        },
+        {
+          "key": "গ",
+          "text": "পূর্বপদ"
+        },
+        {
+          "key": "ঘ",
+          "text": "পরপদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0058",
+      "type": "mcq",
+      "question": "ব্যাসবাক্য কাকে ব্যাখ্যা করে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পূর্বপদ"
+        },
+        {
+          "key": "খ",
+          "text": "পরপদ"
+        },
+        {
+          "key": "গ",
+          "text": "সমস্তপদ"
+        },
+        {
+          "key": "ঘ",
+          "text": "সমস্যমান পদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0059",
+      "type": "mcq",
+      "question": "পরীক্ষা নিয়ন্ত্রক পরীক্ষার সময়সূচি স্কুল-কলেজে পাঠানোর নির্দেশ দিয়েছেন' - এই বাক্যে সময়সূচি কোন",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সমস্তপদ"
+        },
+        {
+          "key": "খ",
+          "text": "সমস্যমান পদ"
+        },
+        {
+          "key": "গ",
+          "text": "পূর্বপদ"
+        },
+        {
+          "key": "ঘ",
+          "text": "পরপদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0060",
+      "type": "mcq",
+      "question": "নিচের কোনটি দ্বন্দ সমাসের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নয়-ছয়"
+        },
+        {
+          "key": "খ",
+          "text": "খাসজমি"
+        },
+        {
+          "key": "গ",
+          "text": "কনকচাপা"
+        },
+        {
+          "key": "ঘ",
+          "text": "ব্রিফলা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0061",
+      "type": "mcq",
+      "question": "নিচের কোনটি কর্মধারয় সমাসের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "হাতঘড়ি"
+        },
+        {
+          "key": "খ",
+          "text": "চোখে-মুখে."
+        },
+        {
+          "key": "গ",
+          "text": "সেতার"
+        },
+        {
+          "key": "ঘ",
+          "text": "তেলেভাজা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0062",
+      "type": "mcq",
+      "question": "নিচের কোনটির ব্যাসবাক্যে 'যে' যোজক রয়েছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বেগুনভাজা"
+        },
+        {
+          "key": "খ",
+          "text": "ব্রিফলা"
+        },
+        {
+          "key": "গ",
+          "text": "ঘরজামাই"
+        },
+        {
+          "key": "ঘ",
+          "text": "হাতঘড়ি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0063",
+      "type": "mcq",
+      "question": "মধ্যপদলোপী কর্মধারয়ের উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "চৌরাস্তা"
+        },
+        {
+          "key": "খ",
+          "text": "ঘিভাত"
+        },
+        {
+          "key": "গ",
+          "text": "চালাকচতুর"
+        },
+        {
+          "key": "ঘ",
+          "text": "টাকমাথা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0064",
+      "type": "mcq",
+      "question": "নিচের কোনটিতে উপমেয় পদের সাথে উপমান পদের অভেদ কল্পনা করা হয়েছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কাজলকালো"
+        },
+        {
+          "key": "খ",
+          "text": "মনমাঝি"
+        },
+        {
+          "key": "গ",
+          "text": "তুষারশুভ্র"
+        },
+        {
+          "key": "ঘ",
+          "text": "চৌরাস্তা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0065",
+      "type": "mcq",
+      "question": "বিভক্তি লোপ পাওয়া তৎপুরুষ সমাসের উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ছেলে-ভুলানো"
+        },
+        {
+          "key": "খ",
+          "text": "তেলেভাজা"
+        },
+        {
+          "key": "গ",
+          "text": "গরুরগাড়ি"
+        },
+        {
+          "key": "ঘ",
+          "text": "হাতে কাটা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0066",
+      "type": "mcq",
+      "question": "নিচের কোনটি অলুক তৎপুরুষ সমাসের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "গ্রামছাড়া"
+        },
+        {
+          "key": "খ",
+          "text": "গাছপাকা"
+        },
+        {
+          "key": "গ",
+          "text": "ধানক্ষেত"
+        },
+        {
+          "key": "ঘ",
+          "text": "গরুরগাড়ি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0067",
+      "type": "mcq",
+      "question": "কোন সমাসে পূর্বপদ ও পরপদের কোনোটির অর্থ না বুঝিয়ে অন্য কিছু বোঝায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দ্ধিগু সমাস"
+        },
+        {
+          "key": "খ",
+          "text": "তৎপুরুষ সাস"
+        },
+        {
+          "key": "গ",
+          "text": "বনুবীহি সমাস"
+        },
+        {
+          "key": "ঘ",
+          "text": "কর্মধারয় সমাস"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0068",
+      "type": "mcq",
+      "question": "যে বহুবীহি সমাসে সমস্তপদে পূর্বপদের বিভক্তি অক্ষুণ্ন থাকে তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সংখ্যাবাচক বনুবীহি"
+        },
+        {
+          "key": "খ",
+          "text": "ব্যতিহার বুবীহি"
+        },
+        {
+          "key": "গ",
+          "text": "পদলোপী বহুবীহি"
+        },
+        {
+          "key": "ঘ",
+          "text": "অলুক বহুবীহি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 12,
+      "topic": "সমাস",
+      "topic_en": "Compound Words (Samas)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0069",
+      "type": "mcq",
+      "question": "পাশাপাশি ধ্বনির মিলনকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "একত্রীকরণ"
+        },
+        {
+          "key": "খ",
+          "text": "সন্নিবেশ"
+        },
+        {
+          "key": "গ",
+          "text": "সমাস"
+        },
+        {
+          "key": "ঘ",
+          "text": "সন্ধি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0070",
+      "type": "mcq",
+      "question": "অ/আ + অ/আ আসূত্রের উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উত্তরাধিকার"
+        },
+        {
+          "key": "খ",
+          "text": "জনৈক"
+        },
+        {
+          "key": "গ",
+          "text": "অতীন্দ্িয়ী"
+        },
+        {
+          "key": "ঘ",
+          "text": "নাবিক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0071",
+      "type": "mcq",
+      "question": "স্বরের সঙ্গে যে সন্ধি হয় তাকে কোন সন্ধি বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "স্বরসন্ধি"
+        },
+        {
+          "key": "খ",
+          "text": "ব্যঞ্জনসন্ধি"
+        },
+        {
+          "key": "গ",
+          "text": "বিসর্গসন্ধি"
+        },
+        {
+          "key": "ঘ",
+          "text": "স্বর-ব্যঞ্জন সন্ধি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0072",
+      "type": "mcq",
+      "question": "ব্যঞ্জনসন্ধি কতভাবে হতে পারে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "এক"
+        },
+        {
+          "key": "খ",
+          "text": "দুই"
+        },
+        {
+          "key": "গ",
+          "text": "তিন"
+        },
+        {
+          "key": "ঘ",
+          "text": "চার"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0073",
+      "type": "mcq",
+      "question": "পরিচ্ছেদ কোন নিয়মে ব্যঞ্জনসন্ধি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "স্বর +স্বর"
+        },
+        {
+          "key": "খ",
+          "text": "স্বর +ব্যঞ্জন"
+        },
+        {
+          "key": "গ",
+          "text": "ব্যঞন +ব্যঞ্জন"
+        },
+        {
+          "key": "ঘ",
+          "text": "ব্যঞ্জন + স্বর"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0074",
+      "type": "mcq",
+      "question": "নিচের কোনটিতে জ-এর প্রভাবে ত হয়েছে জ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সন্ধ্যা"
+        },
+        {
+          "key": "খ",
+          "text": "উজ্ভ্বল"
+        },
+        {
+          "key": "গ",
+          "text": "বিপদমূলক"
+        },
+        {
+          "key": "ঘ",
+          "text": "চলচ্চিত্র"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0075",
+      "type": "mcq",
+      "question": "নিচের কোনটি বিসর্গ সন্ধির উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ষষ্ঠ"
+        },
+        {
+          "key": "খ",
+          "text": "সম্মান"
+        },
+        {
+          "key": "গ",
+          "text": "স্বচ্ছ"
+        },
+        {
+          "key": "ঘ",
+          "text": "মনোযোগ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0076",
+      "type": "mcq",
+      "question": "নিচের কোনটিতে বিসর্গ ও\" হয়ে গেছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নীরোগ"
+        },
+        {
+          "key": "খ",
+          "text": "আরওগ্য"
+        },
+        {
+          "key": "গ",
+          "text": "তিরোধান"
+        },
+        {
+          "key": "ঘ",
+          "text": "ভৌগোলিক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0077",
+      "type": "mcq",
+      "question": "নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নায়ক"
+        },
+        {
+          "key": "খ",
+          "text": "পিত্রালয়"
+        },
+        {
+          "key": "গ",
+          "text": "শুভেচ্ছা"
+        },
+        {
+          "key": "ঘ",
+          "text": "একাদশ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 13,
+      "topic": "সন্ধি",
+      "topic_en": "Sandhi (Phonemic Junction)",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0078",
+      "type": "mcq",
+      "question": "অভিন্ন বা সামান্য পরিবর্তিত হয়ে দুইবার ব্যবহৃত হওয়া শব্দকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শব্দ পরিবর্তন"
+        },
+        {
+          "key": "খ",
+          "text": "শব্দদ্বিতব"
+        },
+        {
+          "key": "গ",
+          "text": "শব্দ গঠন"
+        },
+        {
+          "key": "ঘ",
+          "text": "শব্দ প্রয়োগ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0079",
+      "type": "mcq",
+      "question": "শব্দদ্বিত্ব কত প্রকার",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দুই"
+        },
+        {
+          "key": "খ",
+          "text": "তিন"
+        },
+        {
+          "key": "গ",
+          "text": "চার"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাচ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0080",
+      "type": "mcq",
+      "question": "পর পর প্রয়োগ হওয়া কাছাকাছি চেহারার শব্দকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অনুকার"
+        },
+        {
+          "key": "খ",
+          "text": "পুনরাবৃত্ত"
+        },
+        {
+          "key": "গ",
+          "text": "ধ্বন্যাত্ক"
+        },
+        {
+          "key": "ঘ",
+          "text": "পদদ্বিত্ব"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0081",
+      "type": "mcq",
+      "question": "কোন ধরনের দ্বিত্বে বিভক্তি যুক্ত হতে দেখা যায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অনুকার দ্বিত্বে"
+        },
+        {
+          "key": "খ",
+          "text": "পুনরাবৃত্ত দ্বিত্বে"
+        },
+        {
+          "key": "গ",
+          "text": "ধ্বন্যাত্মক দ্বিত্বে"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক ও খ উভয়ই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0082",
+      "type": "mcq",
+      "question": "কোনটি ধ্বন্যাত্বক দ্বিত্বের উদাহরণঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "চুপচাপ"
+        },
+        {
+          "key": "খ",
+          "text": "সুরে সুরে"
+        },
+        {
+          "key": "গ",
+          "text": "চোখে চোখে"
+        },
+        {
+          "key": "ঘ",
+          "text": "ডং ঢং"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0083",
+      "type": "mcq",
+      "question": "বিভক্তিযুক্ত শব্দদ্বিত্ব কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ঝাঁকে ঝাকে"
+        },
+        {
+          "key": "খ",
+          "text": "হায়হায়"
+        },
+        {
+          "key": "গ",
+          "text": "ঘুম ঘুম"
+        },
+        {
+          "key": "ঘ",
+          "text": "কত কত"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0084",
+      "type": "mcq",
+      "question": "নিচের কোন ধ্বন্যাত্ক দ্বিত্বের মাঝখানে সস্বরধ্বনির আগমন ঘটেছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "খপাখপ"
+        },
+        {
+          "key": "খ",
+          "text": "থকথকে"
+        },
+        {
+          "key": "গ",
+          "text": "ভট ভট"
+        },
+        {
+          "key": "ঘ",
+          "text": "মজায় মজায়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 14,
+      "topic": "দ্বিরুক্ত শব্দ",
+      "topic_en": "Reduplicated Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0085",
+      "type": "mcq",
+      "question": "বিশেষ্য ও বিশেষণের নারী ও নরভেদের নাম কী",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ব"
+        },
+        {
+          "key": "খ",
+          "text": "নির্দেশক"
+        },
+        {
+          "key": "গ",
+          "text": "বলক"
+        },
+        {
+          "key": "ঘ",
+          "text": "লিঙ্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 15,
+      "topic": "নর-নারীবাচক শব্দ",
+      "topic_en": "Gender Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0086",
+      "type": "mcq",
+      "question": "নিচের কোন শব্দটি উভলিঙ্গ প্রকাশক",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সন্তান"
+        },
+        {
+          "key": "খ",
+          "text": "ভেড়ি"
+        },
+        {
+          "key": "গ",
+          "text": "ছাত্র"
+        },
+        {
+          "key": "ঘ",
+          "text": "ঘর"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 15,
+      "topic": "নর-নারীবাচক শব্দ",
+      "topic_en": "Gender Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0087",
+      "type": "mcq",
+      "question": "লিঙ্গ' শব্দ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "গাড়ি"
+        },
+        {
+          "key": "খ",
+          "text": "মন্ত্রী"
+        },
+        {
+          "key": "গ",
+          "text": "মানুষ"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাখি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 15,
+      "topic": "নর-নারীবাচক শব্দ",
+      "topic_en": "Gender Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0088",
+      "type": "mcq",
+      "question": "কোন শব্দটি অপত্রীবাচক",
+      "options": [
+        {
+          "key": "ক",
+          "text": "মাতা"
+        },
+        {
+          "key": "খ",
+          "text": "দাদি"
+        },
+        {
+          "key": "গ",
+          "text": "চাচি"
+        },
+        {
+          "key": "ঘ",
+          "text": "শিক্ষিকা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 15,
+      "topic": "নর-নারীবাচক শব্দ",
+      "topic_en": "Gender Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0089",
+      "type": "mcq",
+      "question": "নিচের কোনটি নিত্য নারীবাচক শব্দ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শিক্ষিকা"
+        },
+        {
+          "key": "খ",
+          "text": "জেলেনি"
+        },
+        {
+          "key": "গ",
+          "text": "মেয়ে"
+        },
+        {
+          "key": "ঘ",
+          "text": "সতীন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 15,
+      "topic": "নর-নারীবাচক শব্দ",
+      "topic_en": "Gender Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0090",
+      "type": "mcq",
+      "question": "অক প্রত্যয় দিয়ে গঠিত নরবাচক শব্দকে নারীবাচক করার সময়ে -অক' এর জায়গায় কী হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-একা"
+        },
+        {
+          "key": "খ",
+          "text": "-ওকা"
+        },
+        {
+          "key": "গ",
+          "text": "-ইকা"
+        },
+        {
+          "key": "ঘ",
+          "text": "-আকা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 15,
+      "topic": "নর-নারীবাচক শব্দ",
+      "topic_en": "Gender Words",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0091",
+      "type": "mcq",
+      "question": "নিচের কোনটি সংখ্যাবর্ণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পাঁচ"
+        },
+        {
+          "key": "খ",
+          "text": "৩"
+        },
+        {
+          "key": "গ",
+          "text": "আড়াই"
+        },
+        {
+          "key": "ঘ",
+          "text": "৪ঠা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 16,
+      "topic": "সংখ্যাবাচক শব্দ",
+      "topic_en": "Numerals",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0092",
+      "type": "mcq",
+      "question": "নিচের কোনটি সংখ্যাশব্দ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বারো"
+        },
+        {
+          "key": "খ",
+          "text": "২৩৩"
+        },
+        {
+          "key": "গ",
+          "text": "দুজন"
+        },
+        {
+          "key": "ঘ",
+          "text": "একাকী"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 16,
+      "topic": "সংখ্যাবাচক শব্দ",
+      "topic_en": "Numerals",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0093",
+      "type": "mcq",
+      "question": "একের পর এক যে সংখ্যাগ্তলো আসে সেগুলোকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ক্রমবাচক"
+        },
+        {
+          "key": "খ",
+          "text": "পুরণবাচক"
+        },
+        {
+          "key": "গ",
+          "text": "সংখ্যাবাচক"
+        },
+        {
+          "key": "ঘ",
+          "text": "তারিখবাচক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 16,
+      "topic": "সংখ্যাবাচক শব্দ",
+      "topic_en": "Numerals",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0094",
+      "type": "mcq",
+      "question": "নিচের কোনটি পুরণবাচক সংখ্যাশব্দ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পহেলা"
+        },
+        {
+          "key": "খ",
+          "text": "সাত"
+        },
+        {
+          "key": "গ",
+          "text": "সতেরো"
+        },
+        {
+          "key": "ঘ",
+          "text": "দ্ি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 16,
+      "topic": "সংখ্যাবাচক শব্দ",
+      "topic_en": "Numerals",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0095",
+      "type": "mcq",
+      "question": "নিচের কোনটি পুরণবাচক সংখ্যাশব্দ নয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উনিশে"
+        },
+        {
+          "key": "খ",
+          "text": "আড়াই"
+        },
+        {
+          "key": "গ",
+          "text": "আশি"
+        },
+        {
+          "key": "ঘ",
+          "text": "তেহাই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 16,
+      "topic": "সংখ্যাবাচক শব্দ",
+      "topic_en": "Numerals",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0096",
+      "type": "mcq",
+      "question": "সাধারণ পুরণবাচকের নারীবাচক রূপের ব্যবহার আছে কোনটিতে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দশমী"
+        },
+        {
+          "key": "খ",
+          "text": "ষোড়শ"
+        },
+        {
+          "key": "গ",
+          "text": "আটাশে"
+        },
+        {
+          "key": "ঘ",
+          "text": "ষোলই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 16,
+      "topic": "সংখ্যাবাচক শব্দ",
+      "topic_en": "Numerals",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0097",
+      "type": "mcq",
+      "question": "উৎস বিবেচনায় বাংলা শব্দভাণ্ডার কত প্রকার",
+      "options": [
+        {
+          "key": "ক",
+          "text": "তিন"
+        },
+        {
+          "key": "খ",
+          "text": "চার"
+        },
+        {
+          "key": "গ",
+          "text": "পাঁচ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ছয়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 17,
+      "topic": "শব্দের শ্রেণিবিভাগ",
+      "topic_en": "Word Classification",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0098",
+      "type": "mcq",
+      "question": "নিচের কোনটি তৎসম শব্দ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "গ্রহ"
+        },
+        {
+          "key": "খ",
+          "text": "কুড়ি"
+        },
+        {
+          "key": "গ",
+          "text": "কলম"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাখি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 17,
+      "topic": "শব্দের শ্রেণিবিভাগ",
+      "topic_en": "Word Classification",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0099",
+      "type": "mcq",
+      "question": "কোন শ্রেণির বাংলা শব্দের লিখিত চেহারা অনুরূপ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "তৎসম"
+        },
+        {
+          "key": "খ",
+          "text": "তদ্ভব"
+        },
+        {
+          "key": "গ",
+          "text": "দেশি"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিদেশি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 17,
+      "topic": "শব্দের শ্রেণিবিভাগ",
+      "topic_en": "Word Classification",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0100",
+      "type": "mcq",
+      "question": "গঠন বিবেচনায় শব্দ দুই ভাগে বিভক্ত, যথা",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রত্যয় ও বিভক্তি"
+        },
+        {
+          "key": "খ",
+          "text": "ধ্বনি ও বর্ণ"
+        },
+        {
+          "key": "গ",
+          "text": "মৌলিক ও সাধিত"
+        },
+        {
+          "key": "ঘ",
+          "text": "তৎসম ও"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 17,
+      "topic": "শব্দের শ্রেণিবিভাগ",
+      "topic_en": "Word Classification",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0101",
+      "type": "mcq",
+      "question": "পদ বিবেচনায় শব্দ কত প্রকার",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পাঁচ"
+        },
+        {
+          "key": "খ",
+          "text": "সাত"
+        },
+        {
+          "key": "গ",
+          "text": "আট"
+        },
+        {
+          "key": "ঘ",
+          "text": "দশ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 17,
+      "topic": "শব্দের শ্রেণিবিভাগ",
+      "topic_en": "Word Classification",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0102",
+      "type": "mcq",
+      "question": "কোনটি পদের নাম নয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "আবেগ"
+        },
+        {
+          "key": "খ",
+          "text": "অনুসর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "যোজক"
+        },
+        {
+          "key": "ঘ",
+          "text": "পদাণু"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 17,
+      "topic": "শব্দের শ্রেণিবিভাগ",
+      "topic_en": "Word Classification",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0103",
+      "type": "mcq",
+      "question": "যে সব শব্দ দিয়ে কোনো কিছুর নাম বোঝায় তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্য"
+        },
+        {
+          "key": "খ",
+          "text": "অনুসর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "যোজক"
+        },
+        {
+          "key": "ঘ",
+          "text": "সর্বনাম"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 18,
+      "topic": "বিশেষ্য পদ",
+      "topic_en": "Nouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0104",
+      "type": "mcq",
+      "question": "জাতি-বিশেষ্যের উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "আকাশ"
+        },
+        {
+          "key": "খ",
+          "text": "নদী"
+        },
+        {
+          "key": "গ",
+          "text": "পদ্মা"
+        },
+        {
+          "key": "ঘ",
+          "text": "হিমালয়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 18,
+      "topic": "বিশেষ্য পদ",
+      "topic_en": "Nouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0105",
+      "type": "mcq",
+      "question": "নিচের কোনগুলি সমষ্টি-বিশেষ্যের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পরিবার ও মিছিল"
+        },
+        {
+          "key": "খ",
+          "text": "নদী ও সাগর"
+        },
+        {
+          "key": "গ",
+          "text": "সঞ্চিতা ও ইত্তেফাঁক"
+        },
+        {
+          "key": "ঘ",
+          "text": "আকাশ ও বই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 18,
+      "topic": "বিশেষ্য পদ",
+      "topic_en": "Nouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0106",
+      "type": "mcq",
+      "question": "গুণ-বিশেষ্য কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাগর"
+        },
+        {
+          "key": "খ",
+          "text": "সততা"
+        },
+        {
+          "key": "গ",
+          "text": "ভোজন"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাহিনী"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 18,
+      "topic": "বিশেষ্য পদ",
+      "topic_en": "Nouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0107",
+      "type": "mcq",
+      "question": "বিশেষ্যের পরিবর্তে ব্যবহৃত শব্দকে কী শব্দ বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সর্বনাম"
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষণ"
+        },
+        {
+          "key": "গ",
+          "text": "অনুসর্গ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0108",
+      "type": "mcq",
+      "question": "সর্বনামকে কয়টি ভাগে ভাগ করা যায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পাঁচ"
+        },
+        {
+          "key": "খ",
+          "text": "ছয়"
+        },
+        {
+          "key": "গ",
+          "text": "নয়"
+        },
+        {
+          "key": "ঘ",
+          "text": "এগারো"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0109",
+      "type": "mcq",
+      "question": "নিচের কোনটি ব্যক্তিবাচক সর্বনাম",
+      "options": [
+        {
+          "key": "ক",
+          "text": "একজন"
+        },
+        {
+          "key": "খ",
+          "text": "এই"
+        },
+        {
+          "key": "গ",
+          "text": "স্বয়ং"
+        },
+        {
+          "key": "ঘ",
+          "text": "আমি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0110",
+      "type": "mcq",
+      "question": "কর্তা নিজেই কাজটি করেছেন, তা বোঝালে কোন সর্বনাম হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ব্যক্তিবাচক"
+        },
+        {
+          "key": "খ",
+          "text": "আত্মবাচক"
+        },
+        {
+          "key": "গ",
+          "text": "নির্দেশক"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনির্দিষ্ট"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0111",
+      "type": "mcq",
+      "question": "সাপেক্ষ সর্বনামের উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অন্য"
+        },
+        {
+          "key": "খ",
+          "text": "এ"
+        },
+        {
+          "key": "গ",
+          "text": "যেসে"
+        },
+        {
+          "key": "ঘ",
+          "text": "পরস্পর"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0112",
+      "type": "mcq",
+      "question": "নিজ ভিন্ন অন্য কোনো অনির্দিষ্ট ব্যক্তি বোঝাতে কোন সর্বনাম ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অনির্দিষ্ট."
+        },
+        {
+          "key": "খ",
+          "text": "আত্মবাচক"
+        },
+        {
+          "key": "গ",
+          "text": "অন্যবাচক"
+        },
+        {
+          "key": "ঘ",
+          "text": "সফলবাচক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0113",
+      "type": "mcq",
+      "question": "কোন সর্বনাম নৈকট্য বা দূরত্ব নির্দেশ করে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাপেক্ষ সর্বনাম"
+        },
+        {
+          "key": "খ",
+          "text": "অনির্দিষ্ট সর্বনাম"
+        },
+        {
+          "key": "গ",
+          "text": "আত্মবাচক সর্বনাম"
+        },
+        {
+          "key": "ঘ",
+          "text": "নির্দেশক সর্বনাম"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 19,
+      "topic": "সর্বনাম পদ",
+      "topic_en": "Pronouns",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0114",
+      "type": "mcq",
+      "question": "সবুজ মাঠের পরে আমাদের গ্রাম - বাক্যটিতে বিশেষণ পদ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "মাঠের"
+        },
+        {
+          "key": "খ",
+          "text": "আমাদের"
+        },
+        {
+          "key": "গ",
+          "text": "সবুজ"
+        },
+        {
+          "key": "ঘ",
+          "text": "পরে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 20,
+      "topic": "বিশেষণ পদ",
+      "topic_en": "Adjectives",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0115",
+      "type": "mcq",
+      "question": "বর্ণবাচক বিশেষণের উদাহরণ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "লাল"
+        },
+        {
+          "key": "খ",
+          "text": "আধা"
+        },
+        {
+          "key": "গ",
+          "text": "পাথুরে"
+        },
+        {
+          "key": "ঘ",
+          "text": "এক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 20,
+      "topic": "বিশেষণ পদ",
+      "topic_en": "Adjectives",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0116",
+      "type": "mcq",
+      "question": "চলন্ত ট্রেন থেকে লাফ দিয়ো না - বাক্যটিতে কোন জাতীয় বিশেষণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অবস্থাবাচক"
+        },
+        {
+          "key": "খ",
+          "text": "উপাদান বাচক"
+        },
+        {
+          "key": "গ",
+          "text": "গুণবাচক"
+        },
+        {
+          "key": "ঘ",
+          "text": "ভাববাচক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 20,
+      "topic": "বিশেষণ পদ",
+      "topic_en": "Adjectives",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0117",
+      "type": "mcq",
+      "question": "নিচের কোন উদাহরণে ভাববাচক বিশেষণ রয়েছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "খুব ভালো খবর"
+        },
+        {
+          "key": "খ",
+          "text": "লোকটা পাগল"
+        },
+        {
+          "key": "গ",
+          "text": "আধা কেজি চাল"
+        },
+        {
+          "key": "ঘ",
+          "text": "কতক্ষণ সময়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 20,
+      "topic": "বিশেষণ পদ",
+      "topic_en": "Adjectives",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0118",
+      "type": "mcq",
+      "question": "কোন জাতীয় বিশেষণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পুরণবাচক"
+        },
+        {
+          "key": "খ",
+          "text": "পরিমাণবাচক"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রমবাচক"
+        },
+        {
+          "key": "ঘ",
+          "text": "গুণবাচক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 20,
+      "topic": "বিশেষণ পদ",
+      "topic_en": "Adjectives",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0119",
+      "type": "mcq",
+      "question": "বাক্যের উদ্দেশ্য বা কর্তা কী করে বা কর্তার কী ঘটে বা হয় তা কোন পদের দ্বারা নির্দেশিত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্য"
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষণ"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রিয়া"
+        },
+        {
+          "key": "ঘ",
+          "text": "যোজক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 21,
+      "topic": "ক্রিয়া পদ",
+      "topic_en": "Verbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0120",
+      "type": "mcq",
+      "question": "ক্রিয়ার রূপ পরিবর্তিত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পুরুষ ভেদে"
+        },
+        {
+          "key": "খ",
+          "text": "কাল ভেদে"
+        },
+        {
+          "key": "গ",
+          "text": "বভেদে"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক ও খ উভয়ই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 21,
+      "topic": "ক্রিয়া পদ",
+      "topic_en": "Verbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0121",
+      "type": "mcq",
+      "question": "কোনটি অসমাপিকা ক্রিয়ার ধরন",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শর্ত"
+        },
+        {
+          "key": "খ",
+          "text": "ভূত"
+        },
+        {
+          "key": "গ",
+          "text": "ভাবী"
+        },
+        {
+          "key": "ঘ",
+          "text": "সবগুলোই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 21,
+      "topic": "ক্রিয়া পদ",
+      "topic_en": "Verbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0122",
+      "type": "mcq",
+      "question": "সমাপিকা ও অসমাপিকা ক্রিয়া যুক্ত হয়ে যে ক্রিয়া গঠন করে তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সংযোগ ক্রিয়া"
+        },
+        {
+          "key": "খ",
+          "text": "নাম ক্রিয়া"
+        },
+        {
+          "key": "গ",
+          "text": "সরলক্রিয়া"
+        },
+        {
+          "key": "ঘ",
+          "text": "যৌগিক ক্রিয়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 21,
+      "topic": "ক্রিয়া পদ",
+      "topic_en": "Verbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0123",
+      "type": "mcq",
+      "question": "নিচের কোনটি যৌগিক ক্রিয়ার উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "এগিয়ে চলা"
+        },
+        {
+          "key": "খ",
+          "text": "উদয় হওয়া"
+        },
+        {
+          "key": "গ",
+          "text": "ডিগবাজি খাওয়া"
+        },
+        {
+          "key": "ঘ",
+          "text": "বৃদ্ধি পাওয়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 21,
+      "topic": "ক্রিয়া পদ",
+      "topic_en": "Verbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0124",
+      "type": "mcq",
+      "question": "যে শব্দ ক্রিয়াকে বিশেষিত করে তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ক্রিয়া-বিশেষ্য"
+        },
+        {
+          "key": "খ",
+          "text": "ক্রিয়াবিশেষণ"
+        },
+        {
+          "key": "গ",
+          "text": "গুণ-বিশেষ্য"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনুসর্"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 22,
+      "topic": "ক্রিয়াবিশেষণ",
+      "topic_en": "Adverbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0125",
+      "type": "mcq",
+      "question": "নিচের কোনটি একপদী ক্রিয়াবিশেষণের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "জোরে"
+        },
+        {
+          "key": "খ",
+          "text": "ভয়ে ভয়ে"
+        },
+        {
+          "key": "গ",
+          "text": "মরতে মরতে"
+        },
+        {
+          "key": "ঘ",
+          "text": "যায় যায়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 22,
+      "topic": "ক্রিয়াবিশেষণ",
+      "topic_en": "Adverbs",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0126",
+      "type": "mcq",
+      "question": "অনুসর্গকে কত ভাগে ভাগ করা যায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দুই"
+        },
+        {
+          "key": "খ",
+          "text": "তিন"
+        },
+        {
+          "key": "গ",
+          "text": "চার"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাচ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 23,
+      "topic": "অনুসর্গ",
+      "topic_en": "Postpositions",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0127",
+      "type": "mcq",
+      "question": "কোন দুটি অনুসর্গের উদাহরণ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "আপন, তুমি"
+        },
+        {
+          "key": "খ",
+          "text": "বলে, কয়ে"
+        },
+        {
+          "key": "গ",
+          "text": "অভিমুখে, কাছে"
+        },
+        {
+          "key": "ঘ",
+          "text": "জোরে, আস্তে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 23,
+      "topic": "অনুসর্গ",
+      "topic_en": "Postpositions",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0128",
+      "type": "mcq",
+      "question": "যোজক কাকে যুক্ত করে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পদ"
+        },
+        {
+          "key": "খ",
+          "text": "বর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "বাক্য"
+        },
+        {
+          "key": "ঘ",
+          "text": "সবগুলো"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 24,
+      "topic": "যোজক",
+      "topic_en": "Conjunctions",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0129",
+      "type": "mcq",
+      "question": "কোন দেখাতে দুটি বাক্যের মধ্যে সংযোগ ঘটায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাধারণ যোজক"
+        },
+        {
+          "key": "খ",
+          "text": "বিকল্প যোজক"
+        },
+        {
+          "key": "গ",
+          "text": "কারণ যোজক"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিরোধ যোজক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 24,
+      "topic": "যোজক",
+      "topic_en": "Conjunctions",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0130",
+      "type": "mcq",
+      "question": "কোন যোজক একে অন্যের পরিপূরক হিসাবে বাক্যে ব্যবহৃত হয়ঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কারণ যোজক"
+        },
+        {
+          "key": "খ",
+          "text": "বিকল্প যোজক"
+        },
+        {
+          "key": "গ",
+          "text": "সাপেক্ষ যোজক"
+        },
+        {
+          "key": "ঘ",
+          "text": "কারণ যোজক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 24,
+      "topic": "যোজক",
+      "topic_en": "Conjunctions",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0131",
+      "type": "mcq",
+      "question": "যদি রোদ ওঠে তবে রওনা দেবো - বাক্যটি কোন যোজক নির্দেশ করেছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাধারণ যোজক"
+        },
+        {
+          "key": "খ",
+          "text": "বিকল্প যোজক"
+        },
+        {
+          "key": "গ",
+          "text": "বিরোধ যোজক"
+        },
+        {
+          "key": "ঘ",
+          "text": "সাপেক্ষ যোজক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 24,
+      "topic": "যোজক",
+      "topic_en": "Conjunctions",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0132",
+      "type": "mcq",
+      "question": "আবেগ শব্দ কীভাবে ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "স্বাধীনভাবে"
+        },
+        {
+          "key": "খ",
+          "text": "অনুমোদিতভাবে"
+        },
+        {
+          "key": "গ",
+          "text": "নিয়ন্ত্রিতভাবে"
+        },
+        {
+          "key": "ঘ",
+          "text": "শর্তসাপেক্ষে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 25,
+      "topic": "আবেগ শব্দ",
+      "topic_en": "Interjections",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0133",
+      "type": "mcq",
+      "question": "অনুমোদন, সম্মতি ও সমর্থন প্রকাশ পায় কোন জাতীয় আবেগ শব্দে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সিদ্ধান্ত আবেগ"
+        },
+        {
+          "key": "খ",
+          "text": "অলঙ্কার আবেগ"
+        },
+        {
+          "key": "গ",
+          "text": "বিস্ময় আবেগ"
+        },
+        {
+          "key": "ঘ",
+          "text": "সম্বোধন আবেগ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 25,
+      "topic": "আবেগ শব্দ",
+      "topic_en": "Interjections",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0134",
+      "type": "mcq",
+      "question": "কোনটি নির্দেশক নয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-টা"
+        },
+        {
+          "key": "খ",
+          "text": "-তম"
+        },
+        {
+          "key": "গ",
+          "text": "-খানা"
+        },
+        {
+          "key": "ঘ",
+          "text": "-জন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 26,
+      "topic": "নির্দেশক",
+      "topic_en": "Determiners",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0135",
+      "type": "mcq",
+      "question": "কিছুটা বা সামান্য অংশ বা অল্প পরিমাণ বোঝাতে কোন নির্দেশক ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "টুক"
+        },
+        {
+          "key": "খ",
+          "text": "-টি"
+        },
+        {
+          "key": "গ",
+          "text": "-খানা"
+        },
+        {
+          "key": "ঘ",
+          "text": "-খানি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 26,
+      "topic": "নির্দেশক",
+      "topic_en": "Determiners",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0136",
+      "type": "mcq",
+      "question": "নির্দেশক যুক্ত হয় কোন শব্দের সঙ্গে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্য"
+        },
+        {
+          "key": "খ",
+          "text": "সর্বনাম"
+        },
+        {
+          "key": "গ",
+          "text": "বিশেষণ"
+        },
+        {
+          "key": "ঘ",
+          "text": "সবগুলোই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 26,
+      "topic": "নির্দেশক",
+      "topic_en": "Determiners",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0137",
+      "type": "mcq",
+      "question": "একাধিক সংখ্যা বোঝাতে যেসব লগ্নক বিশেষ্য বা সর্বনামের পরে যুক্ত হয়, তার নাম",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ব"
+        },
+        {
+          "key": "খ",
+          "text": "যোজক"
+        },
+        {
+          "key": "গ",
+          "text": "আবেগ"
+        },
+        {
+          "key": "ঘ",
+          "text": "পদাণু"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 27,
+      "topic": "বচন",
+      "topic_en": "Number (Singular/Plural)",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0138",
+      "type": "mcq",
+      "question": "নিচের কোনটি একব",
+      "options": [
+        {
+          "key": "ক",
+          "text": "আমি"
+        },
+        {
+          "key": "খ",
+          "text": "বইগুলি"
+        },
+        {
+          "key": "গ",
+          "text": "মাঝিরা"
+        },
+        {
+          "key": "ঘ",
+          "text": "কলমগ্ডলো"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 27,
+      "topic": "বচন",
+      "topic_en": "Number (Singular/Plural)",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0139",
+      "type": "mcq",
+      "question": "লোকের বেলায় বহুবে কী ব্যবহৃত হয়ঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বৃন্দ"
+        },
+        {
+          "key": "খ",
+          "text": "মালা"
+        },
+        {
+          "key": "গ",
+          "text": "সব"
+        },
+        {
+          "key": "ঘ",
+          "text": "রাজি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 27,
+      "topic": "বচন",
+      "topic_en": "Number (Singular/Plural)",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0140",
+      "type": "mcq",
+      "question": "শব্দকে বহুব করতে কোন লগ্নকটি ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কুল"
+        },
+        {
+          "key": "খ",
+          "text": "সব"
+        },
+        {
+          "key": "গ",
+          "text": "সমূহ"
+        },
+        {
+          "key": "ঘ",
+          "text": "মালা"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 27,
+      "topic": "বচন",
+      "topic_en": "Number (Singular/Plural)",
+      "unit": 3,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0141",
+      "type": "mcq",
+      "question": "লোকে কিনা বলে' - বাক্যের লোক শব্দের সঙ্গে কোন বিভক্তি যুক্ত আছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-এ"
+        },
+        {
+          "key": "খ",
+          "text": "-তে"
+        },
+        {
+          "key": "গ",
+          "text": "-যে"
+        },
+        {
+          "key": "ঘ",
+          "text": "-রে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0142",
+      "type": "mcq",
+      "question": "সাধারণত ক্রিয়ার কাল, স্থান ও ভাব বোঝাতে কোন বিভক্তি যুক্ত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-কে, -রে"
+        },
+        {
+          "key": "খ",
+          "text": "-র, -এর"
+        },
+        {
+          "key": "গ",
+          "text": "-এ, -তে"
+        },
+        {
+          "key": "ঘ",
+          "text": "-এ, -য়ের"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0143",
+      "type": "mcq",
+      "question": "শব্দের শেষে ই-কার ও উ-কার থাকলে -এ বিভক্তির রূপভেদ হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-য়ে"
+        },
+        {
+          "key": "খ",
+          "text": "-এ"
+        },
+        {
+          "key": "গ",
+          "text": "-কে"
+        },
+        {
+          "key": "ঘ",
+          "text": "-তে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0144",
+      "type": "mcq",
+      "question": "আ-কারান্ত শব্দের শেষে -এ বিভক্তির রূপভেদ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-ই"
+        },
+        {
+          "key": "খ",
+          "text": "-রে"
+        },
+        {
+          "key": "গ",
+          "text": "-র"
+        },
+        {
+          "key": "ঘ",
+          "text": "-য়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0145",
+      "type": "mcq",
+      "question": "শব্দের শেষে থাকলে -এ বিভক্তির রূপভেদ হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-এ"
+        },
+        {
+          "key": "খ",
+          "text": "-তে"
+        },
+        {
+          "key": "গ",
+          "text": "-য়ে"
+        },
+        {
+          "key": "ঘ",
+          "text": "-রে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0146",
+      "type": "mcq",
+      "question": "বাক্যে গৌণ কর্মের সঙ্গে কোন বিভক্তির প্রয়োগ হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-র"
+        },
+        {
+          "key": "খ",
+          "text": "-এ"
+        },
+        {
+          "key": "গ",
+          "text": "-কে"
+        },
+        {
+          "key": "ঘ",
+          "text": "-তে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0147",
+      "type": "mcq",
+      "question": "বাক্যের মধ্যে পরবর্তী শব্দের সঙ্গে সম্বন্ধ বোঝাতে কোন বিভক্তি হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-র"
+        },
+        {
+          "key": "খ",
+          "text": "-এ"
+        },
+        {
+          "key": "গ",
+          "text": "-কে"
+        },
+        {
+          "key": "ঘ",
+          "text": "-তে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 28,
+      "topic": "বিভক্তি",
+      "topic_en": "Case Markers",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0148",
+      "type": "mcq",
+      "question": "ক্রিয়ার প্রথম অংশকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শব্দ"
+        },
+        {
+          "key": "খ",
+          "text": "শব্দমূল"
+        },
+        {
+          "key": "গ",
+          "text": "ধাতু"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়াবিভক্তি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 29,
+      "topic": "ক্রিয়াবিভক্তি",
+      "topic_en": "Verb Inflections",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0149",
+      "type": "mcq",
+      "question": "সাধারণ ক্রিয়ার বর্তমান কালে বক্তা পক্ষের ক্রিয়াবিভক্তি কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-ই (করি)"
+        },
+        {
+          "key": "খ",
+          "text": "-আই (করাই)"
+        },
+        {
+          "key": "গ",
+          "text": "-লে (করলে)"
+        },
+        {
+          "key": "ঘ",
+          "text": "-এন (করেন)"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 29,
+      "topic": "ক্রিয়াবিভক্তি",
+      "topic_en": "Verb Inflections",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0150",
+      "type": "mcq",
+      "question": "সাধারণ ক্রিয়ার নিত্য অতীত কালে শ্রোতা পক্ষের ঘনিষ্ঠ ক্রিয়াবিভক্তি কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-ব কেরব)"
+        },
+        {
+          "key": "খ",
+          "text": "-তি (করতি)"
+        },
+        {
+          "key": "গ",
+          "text": "-বে (করবে)"
+        },
+        {
+          "key": "ঘ",
+          "text": "-এন (করেন)"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 29,
+      "topic": "ক্রিয়াবিভক্তি",
+      "topic_en": "Verb Inflections",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0151",
+      "type": "mcq",
+      "question": "প্রযোজক ক্রিয়ার সাধারণত বর্তমান কালে বক্তা পক্ষের ক্রিয়াবিভক্তি কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-আও (করাও)"
+        },
+        {
+          "key": "খ",
+          "text": "-আস (করাস)"
+        },
+        {
+          "key": "গ",
+          "text": "-আয় (করায়)"
+        },
+        {
+          "key": "ঘ",
+          "text": "-আই (করাই)"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 29,
+      "topic": "ক্রিয়াবিভক্তি",
+      "topic_en": "Verb Inflections",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0152",
+      "type": "mcq",
+      "question": "নিচের কোনটি প্রযোজক ক্রিয়ার ভাবী অসমাপিকা ক্রিয়াবিভক্তি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-আনো (করানো)"
+        },
+        {
+          "key": "খ",
+          "text": "-ইয়ে (করিয়ে)"
+        },
+        {
+          "key": "গ",
+          "text": "-আতে (করাতে)"
+        },
+        {
+          "key": "ঘ",
+          "text": "-আলে কেরালে)"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 29,
+      "topic": "ক্রিয়াবিভক্তি",
+      "topic_en": "Verb Inflections",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0153",
+      "type": "mcq",
+      "question": "ক্রিয়া সংঘটনের সময়কে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ক্রিয়ার মূল"
+        },
+        {
+          "key": "খ",
+          "text": "ক্রিয়ার স্থান"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রিয়ার কাল"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়ার বিভক্তি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 30,
+      "topic": "কাল",
+      "topic_en": "Tense",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0154",
+      "type": "mcq",
+      "question": "কাজটি চলছে এখনও শেষ হয়নি, এমন বোঝাতে কোন বর্তমান কাল ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাধারণ বর্তমান"
+        },
+        {
+          "key": "খ",
+          "text": "ঘটমান বর্তমান"
+        },
+        {
+          "key": "গ",
+          "text": "পুরাঘটিত বর্তমান"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনুজ্ঞা বর্তমান"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 30,
+      "topic": "কাল",
+      "topic_en": "Tense",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0155",
+      "type": "mcq",
+      "question": "আমার আশীর্বাদ নিয়ো - বাক্যটি কোন কালের",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সাধারণ বর্তমান"
+        },
+        {
+          "key": "খ",
+          "text": "অনুজ্ঞা বর্তমান"
+        },
+        {
+          "key": "গ",
+          "text": "সাধারণ অতীত"
+        },
+        {
+          "key": "ঘ",
+          "text": "নিত্য অতীত"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 30,
+      "topic": "কাল",
+      "topic_en": "Tense",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0156",
+      "type": "mcq",
+      "question": "বাক্যের মধ্যে স্থান পাওয়া প্রত্যেকটি শব্দকে কী বলা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "যোজক"
+        },
+        {
+          "key": "খ",
+          "text": "বর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "ধ্বনি"
+        },
+        {
+          "key": "ঘ",
+          "text": "পদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0157",
+      "type": "mcq",
+      "question": "বাক্যের মধ্যে একাধিক শব্দের গুচ্ছকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বর্ণ"
+        },
+        {
+          "key": "খ",
+          "text": "বর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "পদ"
+        },
+        {
+          "key": "ঘ",
+          "text": "শব্দ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0158",
+      "type": "mcq",
+      "question": "বাক্যের ক্রিয়াকে যে চালায় তাকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কর্তা"
+        },
+        {
+          "key": "খ",
+          "text": "কর্ম"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রিয়া"
+        },
+        {
+          "key": "ঘ",
+          "text": "পদ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0159",
+      "type": "mcq",
+      "question": "সজল দুলে যায় বাক্যের উদ্দেশ্য",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সজল"
+        },
+        {
+          "key": "খ",
+          "text": "স্কুলে"
+        },
+        {
+          "key": "গ",
+          "text": "যায়"
+        },
+        {
+          "key": "ঘ",
+          "text": "স্কুলে যায়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0160",
+      "type": "mcq",
+      "question": "একটি মূল বাক্যের অধীনে এক বা একাধিক আশ্রিত বাক্য বা বাক্যাংশ থাকলে তাকে কোন বাক্য বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সরল বাক্য"
+        },
+        {
+          "key": "খ",
+          "text": "যৌগিক বাক্য"
+        },
+        {
+          "key": "গ",
+          "text": "জটিল বাক্য"
+        },
+        {
+          "key": "ঘ",
+          "text": "সক্রিয় বাক্য"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0161",
+      "type": "mcq",
+      "question": "এক বা একাধিক বাক্য বা বাক্যাংশ যোজকের মাধ্যমে মিলে যে বাক্য হয় তাকে কী বাক্য বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সরল বাক্য"
+        },
+        {
+          "key": "খ",
+          "text": "যৌগিক বাক্য"
+        },
+        {
+          "key": "গ",
+          "text": "জটিল বাক্য"
+        },
+        {
+          "key": "ঘ",
+          "text": "অক্রিয় বাক্য"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0162",
+      "type": "mcq",
+      "question": "বাক্যের বিধেয় অংশে ক্রিয়া থাকা না থাকা বিবেচনায় বাক্যকে কতভাগে ভাগ করা যায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দুই"
+        },
+        {
+          "key": "খ",
+          "text": "তিন"
+        },
+        {
+          "key": "গ",
+          "text": "চার"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাঁচ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0163",
+      "type": "mcq",
+      "question": "কোনো কিছু দেখে বা শুনে অবাক বা বিস্মিত হলে কোন ধরনের বাক্য তৈরি হয়ঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "নেতিবাচক বাক্য"
+        },
+        {
+          "key": "খ",
+          "text": "অনুজ্ঞাবাচক বাক্য"
+        },
+        {
+          "key": "গ",
+          "text": "প্রশ্নবাচক বাক্য"
+        },
+        {
+          "key": "ঘ",
+          "text": "আবেগবাচক বাক্য"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 31,
+      "topic": "বাক্যের অংশ",
+      "topic_en": "Parts of a Sentence",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0164",
+      "type": "mcq",
+      "question": "বাক্যের মধ্যে একাধিক শব্দ দিয়ে গঠিত বাক্যাংশকে কী বলেঃ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বর্গ"
+        },
+        {
+          "key": "খ",
+          "text": "উদ্েশ্য"
+        },
+        {
+          "key": "গ",
+          "text": "বিধেয়"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাক্যাংশ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 32,
+      "topic": "বর্গ",
+      "topic_en": "Phrase/Groups",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0165",
+      "type": "mcq",
+      "question": "বর্গ আসলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বাক্যের বিন্যাস"
+        },
+        {
+          "key": "খ",
+          "text": "ধ্বনিগুচ্ছ"
+        },
+        {
+          "key": "গ",
+          "text": "বর্ণের সমষ্টি"
+        },
+        {
+          "key": "ঘ",
+          "text": "শব্দের গুচ্ছ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 32,
+      "topic": "বর্গ",
+      "topic_en": "Phrase/Groups",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0166",
+      "type": "mcq",
+      "question": "বর্ণের নাম হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "পদ অনুযায়ী"
+        },
+        {
+          "key": "খ",
+          "text": "বাক্য অনুযায়ী"
+        },
+        {
+          "key": "গ",
+          "text": "ধ্বনি অনুযায়ী"
+        },
+        {
+          "key": "ঘ",
+          "text": "বর্ণ অনুযায়ী"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 32,
+      "topic": "বর্গ",
+      "topic_en": "Phrase/Groups",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0167",
+      "type": "mcq",
+      "question": "বিশেষ্যের আগে এক বা একাধিক বিশেষণ বা সম্বন্ধপদ যুক্ত হয়ে কোন বর্গ তৈরি হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্যবর্গ"
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষণবর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রিয়াবিশেষণবর্গ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়াবর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 32,
+      "topic": "বর্গ",
+      "topic_en": "Phrase/Groups",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0168",
+      "type": "mcq",
+      "question": "বিশেষণ জাতীয় শব্দের গুচ্ছকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্যবর্গ"
+        },
+        {
+          "key": "খ",
+          "text": "ক্রিয়াবিশেষণ-বর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "বিশেষণবর্গ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়াবর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 32,
+      "topic": "বর্গ",
+      "topic_en": "Phrase/Groups",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0169",
+      "type": "mcq",
+      "question": "বিধেয় অংশের ক্রিয়া সাধারণত",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্যবর্গ"
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষণবর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রিয়াবিশেষণ-বর্গ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়াবর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 32,
+      "topic": "বর্গ",
+      "topic_en": "Phrase/Groups",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0170",
+      "type": "mcq",
+      "question": "বাক্যের দুই অংশ",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্য ও কর্তা"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয় ও কর্ম"
+        },
+        {
+          "key": "গ",
+          "text": "উদ্দেশ্য ও বিধেয়"
+        },
+        {
+          "key": "ঘ",
+          "text": "উদ্দেশ্য ও কর্ম"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0171",
+      "type": "mcq",
+      "question": "বাক্যে উদ্দেশ্য সম্পর্কে যা বলা হয় তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্য"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয়"
+        },
+        {
+          "key": "গ",
+          "text": "পূুরক"
+        },
+        {
+          "key": "ঘ",
+          "text": "প্রসারক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0172",
+      "type": "mcq",
+      "question": "উদ্দেশ্য ও বিধেয়কে প্রসারিত করা হয় যেসব শব্দ ও বর্গ দিয়ে, তাকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্য"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয়"
+        },
+        {
+          "key": "গ",
+          "text": "পুরক"
+        },
+        {
+          "key": "ঘ",
+          "text": "প্রসারক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0173",
+      "type": "mcq",
+      "question": "বিধেয় ক্রিয়ার বিশেষ্য অংশকে বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্য"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয়"
+        },
+        {
+          "key": "গ",
+          "text": "পুরক"
+        },
+        {
+          "key": "ঘ",
+          "text": "প্রসারক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0174",
+      "type": "mcq",
+      "question": "বাংলা বাক্যে উদ্দেশ্য কোথায় বসে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বাক্যের শুরুতে"
+        },
+        {
+          "key": "খ",
+          "text": "বাক্যের মাঝে"
+        },
+        {
+          "key": "গ",
+          "text": "বাক্যের শেষে"
+        },
+        {
+          "key": "ঘ",
+          "text": "যে কোনো জায়গায়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0175",
+      "type": "mcq",
+      "question": "এইসব মিলিয়ে তৈরি হয় চিনি বা শর্করা\" এখানে এইসব মিলিয়ে\" বর্গ হলো",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্য"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয়"
+        },
+        {
+          "key": "গ",
+          "text": "উদ্দেশ্যের প্রসারক"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিধেয়ের প্রসারক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0176",
+      "type": "mcq",
+      "question": "মুঘল স্ম্বাট শাজাহান তার ভালোবাসার নিদর্শন স্বরূপ তাজমহল নির্মাণ করেন - এখানে মুঘল স্ম্বাট",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্যের প্রসারক"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয়ের প্রসারক"
+        },
+        {
+          "key": "গ",
+          "text": "বিধেয়ের পুরক"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিখেয়ের ক্রিয়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0177",
+      "type": "mcq",
+      "question": "যারা দেশের জন্য প্রাণ দিয়েছে, তাদের ঋণ আমরা শোধ করতে পারব না - এখানে ঋণ কী",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্দেশ্যের প্রসারক"
+        },
+        {
+          "key": "খ",
+          "text": "বিধেয়ের প্রসারক"
+        },
+        {
+          "key": "গ",
+          "text": "বিধেয়ের পূরক"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিধেয়ের ক্রিয়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 33,
+      "topic": "উদ্দেশ্য ও বিধেয়",
+      "topic_en": "Subject & Predicate",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0178",
+      "type": "mcq",
+      "question": "যে বাক্যে একটি সমাপিকা ক্রিয়া থাকে তাকে কোন বাক্য বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সরল"
+        },
+        {
+          "key": "খ",
+          "text": "যৌগিক"
+        },
+        {
+          "key": "গ",
+          "text": "জটিল"
+        },
+        {
+          "key": "ঘ",
+          "text": "অধীন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 34,
+      "topic": "বাক্যের প্রকারভেদ",
+      "topic_en": "Types of Sentences",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0179",
+      "type": "mcq",
+      "question": "তিনি ভাত খেয়ে চেয়ারে বসলেন' - বাক্যে সমাপিকা ক্রিয়া কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ভাত"
+        },
+        {
+          "key": "খ",
+          "text": "খেয়ে"
+        },
+        {
+          "key": "গ",
+          "text": "চেয়ারে"
+        },
+        {
+          "key": "ঘ",
+          "text": "বসলেন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 34,
+      "topic": "বাক্যের প্রকারভেদ",
+      "topic_en": "Types of Sentences",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0180",
+      "type": "mcq",
+      "question": "একাধিক সমাপিকা ক্রিয়া কী দিয়ে যুক্ত হলে যৌগিক বাক্য হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্য."
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষণ"
+        },
+        {
+          "key": "গ",
+          "text": "যোজক"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনুসর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 34,
+      "topic": "বাক্যের প্রকারভেদ",
+      "topic_en": "Types of Sentences",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0181",
+      "type": "mcq",
+      "question": "সময় বোঝাতে জটিল বাক্যে যোজকের কোন জোড় ব্যবহার করা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "যে-সে"
+        },
+        {
+          "key": "খ",
+          "text": "যত-তত"
+        },
+        {
+          "key": "গ",
+          "text": "যেটুকু-সেটুকু"
+        },
+        {
+          "key": "ঘ",
+          "text": "যখন-তখন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 34,
+      "topic": "বাক্যের প্রকারভেদ",
+      "topic_en": "Types of Sentences",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0182",
+      "type": "mcq",
+      "question": "বাংলা ভাষায় কারকের সংখ্যা কয়টি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "তিন"
+        },
+        {
+          "key": "খ",
+          "text": "চার"
+        },
+        {
+          "key": "গ",
+          "text": "পাচ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ছয়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 35,
+      "topic": "কারক",
+      "topic_en": "Karak (Case Relations)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0183",
+      "type": "mcq",
+      "question": "যাকে আশ্রয় করে কর্তা ক্রিয়া সম্পাদন করে তাকে কোন কারক বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কর্তা"
+        },
+        {
+          "key": "খ",
+          "text": "কর্ম"
+        },
+        {
+          "key": "গ",
+          "text": "অধিকরণ"
+        },
+        {
+          "key": "ঘ",
+          "text": "অপাদান"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 35,
+      "topic": "কারক",
+      "topic_en": "Karak (Case Relations)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0184",
+      "type": "mcq",
+      "question": "শিক্ষককে জানাও - এই বাক্যে শিক্ষককে\" কোন কারক",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অধিকরণ"
+        },
+        {
+          "key": "খ",
+          "text": "অপাদান"
+        },
+        {
+          "key": "গ",
+          "text": "কর্তা"
+        },
+        {
+          "key": "ঘ",
+          "text": "কর্ম"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 35,
+      "topic": "কারক",
+      "topic_en": "Karak (Case Relations)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0185",
+      "type": "mcq",
+      "question": "জমি থেকে ফসল পাই' - বাক্যটিতে জমি থেকে' কোন কারক",
+      "options": [
+        {
+          "key": "ক",
+          "text": "করণ"
+        },
+        {
+          "key": "খ",
+          "text": "কর্ম"
+        },
+        {
+          "key": "গ",
+          "text": "অপাদান"
+        },
+        {
+          "key": "ঘ",
+          "text": "অধিকরণ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 35,
+      "topic": "কারক",
+      "topic_en": "Karak (Case Relations)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0186",
+      "type": "mcq",
+      "question": "কোন কারকে মূলত ক্রিয়ার স্থান, সময় ইত্যাদি বোঝায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অপাদান"
+        },
+        {
+          "key": "খ",
+          "text": "অধিকরণ"
+        },
+        {
+          "key": "গ",
+          "text": "সম্বন্ধ"
+        },
+        {
+          "key": "ঘ",
+          "text": "কর্ম"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 35,
+      "topic": "কারক",
+      "topic_en": "Karak (Case Relations)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0187",
+      "type": "mcq",
+      "question": "গাছের ফল পেকেছে' - এখানে কোন বিভক্তির প্রয়োগ হয়েছে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "-র"
+        },
+        {
+          "key": "খ",
+          "text": "-এর"
+        },
+        {
+          "key": "গ",
+          "text": "-য়ের"
+        },
+        {
+          "key": "ঘ",
+          "text": "-এ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 35,
+      "topic": "কারক",
+      "topic_en": "Karak (Case Relations)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0188",
+      "type": "mcq",
+      "question": "বাচ্য বলতে বোঝায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বাক্যের অর্থ"
+        },
+        {
+          "key": "খ",
+          "text": "বাক্যের প্রকাশভঙ্গি"
+        },
+        {
+          "key": "গ",
+          "text": "বাক্যের ভাব"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাক্যের প্রয়োগ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 36,
+      "topic": "বাচ্য",
+      "topic_en": "Voice (Active/Passive)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0189",
+      "type": "mcq",
+      "question": "বাক্যের মধ্যে কিসের ভূমিকা বদলে গিয়ে একই বাক্যের প্রকাশভঙ্গি আলাদা হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "যোজক"
+        },
+        {
+          "key": "খ",
+          "text": "অনুসর্গ"
+        },
+        {
+          "key": "গ",
+          "text": "আবেগ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়া"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 36,
+      "topic": "বাচ্য",
+      "topic_en": "Voice (Active/Passive)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0190",
+      "type": "mcq",
+      "question": "বাচ্য কত প্রকার",
+      "options": [
+        {
+          "key": "ক",
+          "text": "দুই"
+        },
+        {
+          "key": "খ",
+          "text": "তিন"
+        },
+        {
+          "key": "গ",
+          "text": "চার"
+        },
+        {
+          "key": "ঘ",
+          "text": "পাচ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 36,
+      "topic": "বাচ্য",
+      "topic_en": "Voice (Active/Passive)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0191",
+      "type": "mcq",
+      "question": "কর্তাবাচ্যের বাক্যকে ভাববাচ্যে রূপান্তরিত করতে হলে কোন পদকে নিয়ন্ত্রণ করতে হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিশেষ্য"
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষণ"
+        },
+        {
+          "key": "গ",
+          "text": "ক্রিয়া"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক্রিয়া-বিশেষ্য"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 36,
+      "topic": "বাচ্য",
+      "topic_en": "Voice (Active/Passive)",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0192",
+      "type": "mcq",
+      "question": "অর্থের সংগতি রাখার জন্য উক্তি পরিবর্তনের সময়ে কোন পদের পরিবর্তন প্রয়োজন হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সর্বনাম"
+        },
+        {
+          "key": "খ",
+          "text": "বিশেষ্য"
+        },
+        {
+          "key": "গ",
+          "text": "বিশেষণ"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনুসর্গ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 37,
+      "topic": "উক্তি",
+      "topic_en": "Direct & Indirect Speech",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0193",
+      "type": "mcq",
+      "question": "প্রত্যক্ষ উক্তিতে চিরন্তন সত্যের উদ্ধৃতি থাকলে পরোক্ষ উক্তিতে পরিবর্তন হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উদ্ধৃতিচিহ্নবের"
+        },
+        {
+          "key": "খ",
+          "text": "ক্রিয়ার কালের"
+        },
+        {
+          "key": "গ",
+          "text": "ভাব বিশেষ্যের"
+        },
+        {
+          "key": "ঘ",
+          "text": "নামবিভক্তির"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 37,
+      "topic": "উক্তি",
+      "topic_en": "Direct & Indirect Speech",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0194",
+      "type": "mcq",
+      "question": "পরোক্ষ উক্তিতে ক্রিয়ারূপের পরিবর্তন হয় কী অনুযায়ী",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কর্তা"
+        },
+        {
+          "key": "খ",
+          "text": "কর্ম"
+        },
+        {
+          "key": "গ",
+          "text": "উদ্দেশ্য"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিধেয়"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 37,
+      "topic": "উক্তি",
+      "topic_en": "Direct & Indirect Speech",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0195",
+      "type": "mcq",
+      "question": "যতিচিহের অপর নাম কী",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিরামচিহন"
+        },
+        {
+          "key": "খ",
+          "text": "বিরতিচিহ্ত"
+        },
+        {
+          "key": "গ",
+          "text": "বিস্ময়চিহন"
+        },
+        {
+          "key": "ঘ",
+          "text": "ক ও খ উভয়ই"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 38,
+      "topic": "যতিচিহ্ন",
+      "topic_en": "Punctuation",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0196",
+      "type": "mcq",
+      "question": "বাক্যের পূর্ণ সমাপ্তি বা পূর্ণ বিরতি নির্দেশ করতে কোন বিরামচিহ্ন ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কমা"
+        },
+        {
+          "key": "খ",
+          "text": "সেমিকোলন"
+        },
+        {
+          "key": "গ",
+          "text": "বিকল্পচিহন"
+        },
+        {
+          "key": "ঘ",
+          "text": "দীড়ি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 38,
+      "topic": "যতিচিহ্ন",
+      "topic_en": "Punctuation",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0197",
+      "type": "mcq",
+      "question": "দুটি অধীন বাক্যের মধ্যে অর্থের ঘনিষ্ঠতা নির্দেশ করতে কোন ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কমা"
+        },
+        {
+          "key": "খ",
+          "text": "কোলন"
+        },
+        {
+          "key": "গ",
+          "text": "সেমিকোলন"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিকল্পচিহ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 38,
+      "topic": "যতিচিহ্ন",
+      "topic_en": "Punctuation",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0198",
+      "type": "mcq",
+      "question": "প্রশ্ন বোঝাতে কোন যতিচিহেন্র ব্যবহার হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রশ্নচিহন"
+        },
+        {
+          "key": "খ",
+          "text": "বিস্ময়চিহ"
+        },
+        {
+          "key": "গ",
+          "text": "দীড়ি"
+        },
+        {
+          "key": "ঘ",
+          "text": "উদ্ধারচিহ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 38,
+      "topic": "যতিচিহ্ন",
+      "topic_en": "Punctuation",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0199",
+      "type": "mcq",
+      "question": "শব্দসংক্ষেপ ও ক্রম নির্দেশ করতে কোন যতিচিহ ব্যবহৃত হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বিন্দু"
+        },
+        {
+          "key": "খ",
+          "text": "ত্রিবিন্দু"
+        },
+        {
+          "key": "গ",
+          "text": "বিকল্পচিহত"
+        },
+        {
+          "key": "ঘ",
+          "text": "কোলন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 38,
+      "topic": "যতিচিহ্ন",
+      "topic_en": "Punctuation",
+      "unit": 4,
+      "difficulty": "medium",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0200",
+      "type": "mcq",
+      "question": "একটি শব্দ শোনার সাথে সাথে আমাদের মনে যে ছবি বা বোধ জেগে ওঠে তাকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "শব্দার্থ"
+        },
+        {
+          "key": "খ",
+          "text": "লক্ষ্যার্থ"
+        },
+        {
+          "key": "গ",
+          "text": "বাচ্যার্থ"
+        },
+        {
+          "key": "ঘ",
+          "text": "বাগর্থ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 39,
+      "topic": "অর্থতত্ত্ব",
+      "topic_en": "Semantics",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0201",
+      "type": "mcq",
+      "question": "অঞ্চল শব্দটি শাড়ির পাড় না বুঝিয়ে এলাকা বোঝালে অর্থের কী ধরনের পরিবর্তন হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অর্থপ্রসার"
+        },
+        {
+          "key": "খ",
+          "text": "অর্থসংকোচ"
+        },
+        {
+          "key": "গ",
+          "text": "অর্থের উন্নতি"
+        },
+        {
+          "key": "ঘ",
+          "text": "অর্থের অবনতি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 39,
+      "topic": "অর্থতত্ত্ব",
+      "topic_en": "Semantics",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0202",
+      "type": "mcq",
+      "question": "মৃগয়া শব্দের দ্বারা হরিণ বোঝালে অর্থের কী ধরনের পরিবর্তন হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অর্থপ্রসার"
+        },
+        {
+          "key": "খ",
+          "text": "অর্থসংকোচ"
+        },
+        {
+          "key": "গ",
+          "text": "অর্থ-বদল"
+        },
+        {
+          "key": "ঘ",
+          "text": "অর্থের উন্নতি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 39,
+      "topic": "অর্থতত্ত্ব",
+      "topic_en": "Semantics",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0203",
+      "type": "mcq",
+      "question": "হাতটান (চুরির অভ্যাস): লোকটির হাতটানের অভ্যাস আছে, সাবধানে থেকো হাতেখড়ি (শিক্ষার শুরু): ওস্তাদ রবিউল ইসলামের কাছে তার সংগীত চর্চার হাতেখড়ি হয়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রত্যয়"
+        },
+        {
+          "key": "খ",
+          "text": "বাগ্‌ধারা"
+        },
+        {
+          "key": "গ",
+          "text": "সমাস"
+        },
+        {
+          "key": "ঘ",
+          "text": "কারক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 40,
+      "topic": "বাগ্‌ধারা",
+      "topic_en": "Idioms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0204",
+      "type": "mcq",
+      "question": "কী প্রয়োগের মাধ্যমে ভাষা প্রাণবন্ত ও বাক্য অধিক ব্যঞ্জনা সৃষ্টি করতে পারে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বাগ্‌ধারা"
+        },
+        {
+          "key": "খ",
+          "text": "প্রত্যয়"
+        },
+        {
+          "key": "গ",
+          "text": "কারক"
+        },
+        {
+          "key": "ঘ",
+          "text": "সমাস"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 40,
+      "topic": "বাগ্‌ধারা",
+      "topic_en": "Idioms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0205",
+      "type": "mcq",
+      "question": "প্রতিশব্দ কী",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অভিন্ন শব্দ"
+        },
+        {
+          "key": "খ",
+          "text": "ভিন্ন শব্দ"
+        },
+        {
+          "key": "গ",
+          "text": "ভিন্নার্থক শব্দ"
+        },
+        {
+          "key": "ঘ",
+          "text": "বিপরীত শব্দ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 41,
+      "topic": "প্রতিশব্দ",
+      "topic_en": "Synonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0206",
+      "type": "mcq",
+      "question": "আইন\" শব্দের প্রতিশব্দ নয় কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "কানুনা"
+        },
+        {
+          "key": "খ",
+          "text": "নিয়ম"
+        },
+        {
+          "key": "গ",
+          "text": "বিধান"
+        },
+        {
+          "key": "ঘ",
+          "text": "শশী"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 41,
+      "topic": "প্রতিশব্দ",
+      "topic_en": "Synonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0207",
+      "type": "mcq",
+      "question": "একটি শব্দের অনুরূপ, অবিকল ও নিকটবর্তী অর্থ প্রকাশকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "প্রতিশব্দ"
+        },
+        {
+          "key": "খ",
+          "text": "ভিনার্থক শব্দ"
+        },
+        {
+          "key": "গ",
+          "text": "বিপরীত শব্দ"
+        },
+        {
+          "key": "ঘ",
+          "text": "সমোচ্চারিত শব্দ"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 41,
+      "topic": "প্রতিশব্দ",
+      "topic_en": "Synonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0208",
+      "type": "mcq",
+      "question": "পৃথিবী' শব্দের সঠিক প্রতিশব্দ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "অবনী"
+        },
+        {
+          "key": "খ",
+          "text": "জননী"
+        },
+        {
+          "key": "গ",
+          "text": "নীর"
+        },
+        {
+          "key": "ঘ",
+          "text": "জীবন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 41,
+      "topic": "প্রতিশব্দ",
+      "topic_en": "Synonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0209",
+      "type": "mcq",
+      "question": "বিপরীত শব্দ একে অন্যের কী",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সমার্থক"
+        },
+        {
+          "key": "খ",
+          "text": "পরিপূরক"
+        },
+        {
+          "key": "গ",
+          "text": "ভিন্নার্থক"
+        },
+        {
+          "key": "ঘ",
+          "text": "সদার্থক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 42,
+      "topic": "বিপরীত শব্দ",
+      "topic_en": "Antonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0210",
+      "type": "mcq",
+      "question": "শব্দের বিপরীত শব্দ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বৃদ্ধি"
+        },
+        {
+          "key": "খ",
+          "text": "বর্ধন"
+        },
+        {
+          "key": "গ",
+          "text": "বেশি"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনেক"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 42,
+      "topic": "বিপরীত শব্দ",
+      "topic_en": "Antonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0211",
+      "type": "mcq",
+      "question": "'অতিবৃষ্টি' শব্দের বিপরীত শব্দ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ভারী বৃষ্টি"
+        },
+        {
+          "key": "খ",
+          "text": "খুব বৃষ্টি"
+        },
+        {
+          "key": "গ",
+          "text": "অল্প বৃষ্টি"
+        },
+        {
+          "key": "ঘ",
+          "text": "অনাবৃষ্টি"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 42,
+      "topic": "বিপরীত শব্দ",
+      "topic_en": "Antonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0212",
+      "type": "mcq",
+      "question": "নিচের কোনটি ভূত শব্দের বিপরীত অর্থ প্রকাশ করে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "ভালো"
+        },
+        {
+          "key": "খ",
+          "text": "পেতনি"
+        },
+        {
+          "key": "গ",
+          "text": "ভবিষ্যৎ"
+        },
+        {
+          "key": "ঘ",
+          "text": "ভীরু"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 42,
+      "topic": "বিপরীত শব্দ",
+      "topic_en": "Antonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0213",
+      "type": "mcq",
+      "question": "ভাটা শব্দের বিপরীত শব্দ কোনটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "তেজ"
+        },
+        {
+          "key": "খ",
+          "text": "জোয়ার"
+        },
+        {
+          "key": "গ",
+          "text": "স্থাবর"
+        },
+        {
+          "key": "ঘ",
+          "text": "ভারী"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 42,
+      "topic": "বিপরীত শব্দ",
+      "topic_en": "Antonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0214",
+      "type": "mcq",
+      "question": "শব্দের বিপরীত অর্থ প্রকাশ করছে নিচের কোন শব্দটি",
+      "options": [
+        {
+          "key": "ক",
+          "text": "সচেতন"
+        },
+        {
+          "key": "খ",
+          "text": "অচেতন"
+        },
+        {
+          "key": "গ",
+          "text": "অবচেতন"
+        },
+        {
+          "key": "ঘ",
+          "text": "অসচেতন"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 42,
+      "topic": "বিপরীত শব্দ",
+      "topic_en": "Antonyms",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0215",
+      "type": "mcq",
+      "question": "দুটি শব্দের উচ্চারণ এক বা প্রায় এক কিন্তু অর্থ আলাদা, সেগুলোকে কী বলে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বর্গ"
+        },
+        {
+          "key": "খ",
+          "text": "প্রবাদ"
+        },
+        {
+          "key": "গ",
+          "text": "শব্দজোড়"
+        },
+        {
+          "key": "ঘ",
+          "text": "শব্দদ্বৈত"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 43,
+      "topic": "শব্দজোড়",
+      "topic_en": "Word Pairs",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0216",
+      "type": "mcq",
+      "question": "এবং অণু\" এই শব্দ দুটির মধ্যে তফাত কোন ক্ষেত্রে",
+      "options": [
+        {
+          "key": "ক",
+          "text": "বানানে"
+        },
+        {
+          "key": "খ",
+          "text": "উচ্চারণে"
+        },
+        {
+          "key": "গ",
+          "text": "অর্থে"
+        },
+        {
+          "key": "ঘ",
+          "text": "বানানে ও অর্থে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 43,
+      "topic": "শব্দজোড়",
+      "topic_en": "Word Pairs",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    },
+    {
+      "id": "mcq_0217",
+      "type": "mcq",
+      "question": "ও নিভৃত\" - শব্দজোড়ের মধ্যে মিল কোথায়",
+      "options": [
+        {
+          "key": "ক",
+          "text": "উচ্চারণে"
+        },
+        {
+          "key": "খ",
+          "text": "বানানে"
+        },
+        {
+          "key": "গ",
+          "text": "অর্থে"
+        },
+        {
+          "key": "ঘ",
+          "text": "শব্দশ্রেণিতে"
+        }
+      ],
+      "correct_option": null,
+      "chapter": 43,
+      "topic": "শব্দজোড়",
+      "topic_en": "Word Pairs",
+      "unit": 5,
+      "difficulty": "hard",
+      "source": "textbook_ocr"
+    }
+  ]
+}

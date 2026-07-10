@@ -1,0 +1,51 @@
+---
+config:
+  theme: neutral
+---
+%% Use Case Diagram (Mermaid approximation — Mermaid has no native use-case type;
+%% the .drawio and .svg versions use standard UML notation)
+flowchart LR
+    Learner(["🧑‍🎓 Learner"])
+    Admin(["🧑‍💼 Admin"])
+    Gemini(["🤖 Gemini AI Service<br/>«external»"])
+
+    subgraph System["Bangla Shikhun — AI-Assisted Bengali Grammar Learning Platform"]
+        UC1(["Register / Log In"])
+        UC2(["Browse Curriculum<br/>(Tracks · Units · Lessons)"])
+        UC3(["Study Grammar Lesson"])
+        UC4(["Take Grammar Quiz"])
+        UC5(["Do Daily Practice<br/>(Spaced Repetition)"])
+        UC6(["Review Vocabulary Flashcards"])
+        UC7(["Play Learning Games<br/>(Sandhi · Samasa · Sentence Builder …)"])
+        UC8(["Chat with AI Tutor"])
+        UC9(["Practice Pronunciation<br/>(Voice Chat)"])
+        UC10(["View Progress<br/>(XP · Streaks · Achievements)"])
+        UC11(["Manage Profile & Settings"])
+        UC12(["Log In as Admin"])
+        UC13(["View Admin Dashboard"])
+        UC14(["Generate Practice Content (AI)"])
+        UC15(["Review & Approve AI Content"])
+        UC16(["Manage Words & Groups"])
+    end
+
+    Learner --- UC1
+    Learner --- UC2
+    Learner --- UC3
+    Learner --- UC4
+    Learner --- UC5
+    Learner --- UC6
+    Learner --- UC7
+    Learner --- UC8
+    Learner --- UC9
+    Learner --- UC10
+    Learner --- UC11
+
+    Admin --- UC12
+    Admin --- UC13
+    Admin --- UC14
+    Admin --- UC15
+    Admin --- UC16
+
+    UC8 --- Gemini
+    UC9 --- Gemini
+    UC14 --- Gemini

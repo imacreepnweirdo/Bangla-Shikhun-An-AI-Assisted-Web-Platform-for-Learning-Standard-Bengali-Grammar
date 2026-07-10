@@ -1,0 +1,62 @@
+---
+config:
+  theme: neutral
+---
+%% DFD Level 1 — Bangla Shikhun
+flowchart TB
+    Learner["Learner"]
+    Admin["Admin"]
+    Gemini["Gemini AI<br/>(External LLM API)"]
+
+    P1(("1.0<br/>Authentication &<br/>Profile Mgmt"))
+    P2(("2.0<br/>Curriculum &<br/>Lesson Delivery"))
+    P3(("3.0<br/>Practice & Spaced<br/>Repetition"))
+    P4(("4.0<br/>Progress &<br/>Gamification"))
+    P5(("5.0<br/>AI Content<br/>Generation"))
+    P6(("6.0<br/>Content Review<br/>& Publishing"))
+    P7(("7.0<br/>AI Tutor Chat<br/>& Voice"))
+
+    D1[("D1 users")]
+    D2[("D2 curriculum<br/>(tracks · units · lessons)")]
+    D3[("D3 practice_items")]
+    D4[("D4 user_reviews (SRS)")]
+    D5[("D5 daily_sessions")]
+    D6[("D6 user_progress ·<br/>xp · achievements")]
+    D7[("D7 generation_batches")]
+    D8[("D8 content_reviews")]
+
+    Learner -- "credentials" --> P1
+    P1 -- "session token" --> Learner
+    P1 <-- "user records" --> D1
+
+    Learner -- "lesson request · quiz answers" --> P2
+    P2 -- "lesson content · quiz feedback" --> Learner
+    P2 <-- "lessons · sections" --> D2
+    P2 -- "completion & scores" --> P4
+
+    Learner -- "practice answers" --> P3
+    P3 -- "today's items · instant feedback" --> Learner
+    P3 <-- "published items" --> D3
+    P3 <-- "SRS state" --> D4
+    P3 <-- "session items" --> D5
+    P3 -- "XP events" --> P4
+
+    P4 <-- "read / write" --> D6
+    P4 -- "dashboards · XP · streaks · badges" --> Learner
+
+    Admin -- "generation request (topic · type · count)" --> P5
+    P5 -- "generation prompt" --> Gemini
+    Gemini -- "candidate items" --> P5
+    P5 -- "draft items (pending review)" --> D3
+    P5 <-- "batch records" --> D7
+
+    Admin -- "approve / edit / reject" --> P6
+    P6 -- "review queue · batch status" --> Admin
+    P6 <-- "publish / reject" --> D3
+    P6 -- "review audit trail" --> D8
+
+    Learner -- "chat / voice input" --> P7
+    P7 -- "tutor replies" --> Learner
+    P7 -- "chat prompt + lesson context" --> Gemini
+    Gemini -- "AI response" --> P7
+    D2 -. "lesson context (RAG)" .-> P7

@@ -1,0 +1,38 @@
+[
+  {
+    "type": "TYPE_INPUT",
+    "question": "হিম + আলয় = ?",
+    "correctAnswer": "হিমালয়"
+  },
+  {
+    "type": "TYPE_INPUT",
+    "question": "বিদ্যা + আলয় = ?",
+    "correctAnswer": "বিদ্যালয়"
+  },
+  {
+    "type": "MATCHING",
+    "question": "সূত্র ও উদাহরণ মেলান",
+    "leftItems": ["অ + অ = আ", "ই + ই = ঈ", "উ + উ = ঊ"],
+    "rightItems": ["হিমালয়", "রবীন্দ্র", "মরূদ্যান"],
+    "matches": {"1": "A", "2": "B", "3": "C"}
+  },
+  {
+    "type": "MATCHING",
+    "question": "সূত্র ও উদাহরণ মেলান",
+    "leftItems": ["অ + অ = আ", "ই + ই = ঈ", "উ + উ = ঊ"],
+    "rightItems": ["উচ্চারণ", "দিগন্ত", "নবান্ন"],
+    "matches": {"1": "A", "2": "B", "3": "C"}
+  },
+  {
+    "type": "MULTIPLE_CHOICE",
+    "question": "উৎ + চারণ = ?",
+    "correctAnswer": "উচ্চারণ",
+    "options": ["উচ্চারণ", "উচ্চারণে", "উচ্চারণী", "উচ্চারণি"]
+  },
+  {
+    "type": "MULTIPLE_CHOICE",
+    "question": "দিক + অন্ত = ?",
+    "correctAnswer": "দিগন্ত",
+    "options": ["দিগন্ত", "দিগন্তে", "দিগন্তি", "দিগন্তী"]
+  }
+]

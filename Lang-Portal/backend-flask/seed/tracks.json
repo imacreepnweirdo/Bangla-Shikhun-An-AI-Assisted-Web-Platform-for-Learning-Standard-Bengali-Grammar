@@ -1,0 +1,47 @@
+[
+  {
+    "key": "school_3_5",
+    "name": "স্কুল (৩য়-৫ম)",
+    "name_en": "School (Grade 3-5)",
+    "description": "বর্ণমালা, উচ্চারণ ও সরল শব্দভাণ্ডার",
+    "min_level": 1,
+    "max_level": 1,
+    "sort_order": 1
+  },
+  {
+    "key": "school_6_8",
+    "name": "স্কুল (৬ষ্ঠ-৮ম)",
+    "name_en": "School (Grade 6-8)",
+    "description": "ব্যাকরণের ভিত্তি, বাক্য গঠন ও শব্দভাণ্ডার",
+    "min_level": 1,
+    "max_level": 4,
+    "sort_order": 2
+  },
+  {
+    "key": "school_9_12",
+    "name": "স্কুল (৯ম-১২শ)",
+    "name_en": "School (Grade 9-12)",
+    "description": "উন্নত ব্যাকরণ, রচনা ও সাহিত্য",
+    "min_level": 1,
+    "max_level": 5,
+    "sort_order": 3
+  },
+  {
+    "key": "bcs",
+    "name": "বিসিএস/চাকরি",
+    "name_en": "BCS / Job Prep",
+    "description": "সম্পূর্ণ ব্যাকরণ, উন্নত শব্দভাণ্ডার, শুদ্ধিকরণ ও মক পরীক্ষা",
+    "min_level": 1,
+    "max_level": 5,
+    "sort_order": 4
+  },
+  {
+    "key": "general",
+    "name": "সাধারণ",
+    "name_en": "General",
+    "description": "সম্পূর্ণ পাঠক্রমে সম্পূর্ণ প্রবেশাধিকার",
+    "min_level": 1,
+    "max_level": 5,
+    "sort_order": 5
+  }
+]

@@ -1,0 +1,23 @@
+[
+  { "key": "borno_o_dhoni",        "title": "বর্ণ ও ধ্বনি",              "title_en": "Letters & Sounds",       "unit_order": 1, "unit_title": "ধ্বনিতত্ত্ব", "sort_order": 1 },
+  { "key": "juktoborno_fola",      "title": "যুক্তবর্ণ ও ফলা",           "title_en": "Conjuncts & Fola",       "unit_order": 1, "unit_title": "ধ্বনিতত্ত্ব", "sort_order": 2 },
+  { "key": "noto_sho_bidhan",      "title": "ণত্ব-ষত্ব বিধান",           "title_en": "Noto-Shoto Rules",       "unit_order": 1, "unit_title": "ধ্বনিতত্ত্ব", "sort_order": 3 },
+
+  { "key": "pod_prokoron",         "title": "পদ প্রকরণ",                 "title_en": "Parts of Speech",        "unit_order": 2, "unit_title": "শব্দতত্ত্ব",  "sort_order": 1 },
+  { "key": "shobder_utso",         "title": "শব্দের উৎস",                "title_en": "Word Origins",           "unit_order": 2, "unit_title": "শব্দতত্ত্ব",  "sort_order": 2 },
+  { "key": "upasarga",             "title": "উপসর্গ",                    "title_en": "Prefixes",               "unit_order": 2, "unit_title": "শব্দতত্ত্ব",  "sort_order": 3 },
+  { "key": "protyoy",              "title": "প্রত্যয়",                   "title_en": "Suffixes",               "unit_order": 2, "unit_title": "শব্দতত্ত্ব",  "sort_order": 4 },
+  { "key": "shondhi",              "title": "সন্ধি",                     "title_en": "Sandhi",                 "unit_order": 2, "unit_title": "শব্দতত্ত্ব",  "sort_order": 5 },
+
+  { "key": "shomas",               "title": "সমাস",                      "title_en": "Compounds (Samas)",      "unit_order": 3, "unit_title": "বাক্যতত্ত্ব", "sort_order": 1 },
+  { "key": "karok_bibhokti",       "title": "কারক ও বিভক্তি",            "title_en": "Case & Case-endings",    "unit_order": 3, "unit_title": "বাক্যতত্ত্ব", "sort_order": 2 },
+  { "key": "bakko_gothon",         "title": "বাক্য গঠন",                 "title_en": "Sentence Construction",  "unit_order": 3, "unit_title": "বাক্যতত্ত্ব", "sort_order": 3 },
+  { "key": "biramchinho",          "title": "বিরামচিহ্ন",                "title_en": "Punctuation",            "unit_order": 3, "unit_title": "বাক্যতত্ত্ব", "sort_order": 4 },
+  { "key": "shuddho_banan",        "title": "শুদ্ধ বানান",               "title_en": "Correct Spelling",       "unit_order": 3, "unit_title": "বাক্যতত্ত্ব", "sort_order": 5 },
+  { "key": "bagdhara_probad",      "title": "বাগধারা ও প্রবাদ",          "title_en": "Idioms & Proverbs",      "unit_order": 3, "unit_title": "বাক্যতত্ত্ব", "sort_order": 6 },
+
+  { "key": "shobdartho",           "title": "শব্দার্থ",                  "title_en": "Word Meaning",           "unit_order": 4, "unit_title": "অর্থতত্ত্ব",  "sort_order": 1 },
+  { "key": "shomarthok_biporit",   "title": "সমার্থক ও বিপরীত শব্দ",     "title_en": "Synonyms & Antonyms",    "unit_order": 4, "unit_title": "অর্থতত্ত্ব",  "sort_order": 2 },
+  { "key": "shobder_shrenibibhag", "title": "শব্দের শ্রেণিবিভাগ",        "title_en": "Word Classification",    "unit_order": 4, "unit_title": "অর্থতত্ত্ব",  "sort_order": 3 },
+  { "key": "sharbik_porjalochona", "title": "সার্বিক পর্যালোচনা",        "title_en": "Overall Review",         "unit_order": 4, "unit_title": "অর্থতত্ত্ব",  "sort_order": 4 }
+]

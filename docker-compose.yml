@@ -1,0 +1,63 @@
+services:
+  flask-backend:
+    build:
+      context: ./Lang-Portal/backend-flask
+      dockerfile: Dockerfile
+    container_name: flask-backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+      - FLASK_APP=app.py
+      - CORS_ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173
+      # Primary provider: Gemini (no Ollama needed)
+      - DEFAULT_AI_PROVIDER=gemini
+      - GEMINI_API_URL=https://generativelanguage.googleapis.com/v1beta
+      - GEMINI_MODEL=models/gemini-1.5-flash
+      # Gemini API key — set this in a .env file (never commit the key)
+      # Create .env with: GEMINI_API_KEY=your-key-here
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      # BanglaBERT embeddings are OFF by default (saves 2GB RAM on Vostro 5568)
+      - AI_CHAT_USE_EMBEDDINGS=false
+      - BANGLABERT_MODEL_PATH=/app/models/banglabert
+      # Optional Ollama fallback — only needed if DEFAULT_AI_PROVIDER=local
+      # Docker Engine in WSL2: host.docker.internal resolves via host-gateway below
+      - OLLAMA_API_URL=http://host.docker.internal:11434/api/generate
+      - LLM_MODEL=llama3.2:1b
+    volumes:
+      - ./Lang-Portal/backend-flask:/app
+      - ./models:/app/models
+      - ./Lang-Portal/backend-flask/seed:/app/seed
+    # host-gateway works with Docker Engine 20.10+ in WSL2 (no Docker Desktop needed)
+    # It maps host.docker.internal → the WSL2 host IP automatically, no hardcoding
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/ai/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  # Frontend for production-like testing only.
+  # For development: run `npm run dev` directly in WSL2 — much faster HMR.
+  # Uncomment this block only when you want to test the production build.
+  #
+  # frontend:
+  #   build:
+  #     context: ./Lang-Portal/frontend
+  #     dockerfile: Dockerfile
+  #   container_name: frontend
+  #   restart: unless-stopped
+  #   ports:
+  #     - "3000:3000"
+  #   depends_on:
+  #     flask-backend:
+  #       condition: service_healthy
+  #   environment:
+  #     - VITE_API_BASE_URL=http://flask-backend:5000
+
+networks:
+  default:
+    name: bangla-learning-network

@@ -1,0 +1,30 @@
+# Core Flask dependencies
+flask
+flask-cors
+requests
+invoke
+pyjwt
+
+# Testing
+pytest==7.4.3
+pytest-flask==1.3.0
+
+# Gemini AI (primary provider) — google-genai is the current unified SDK
+# (replaces the deprecated google-generativeai package); used for both text
+# chat (lib/generative_client.py) and the Live API voice bridge
+# (lib/live_voice_bridge.py).
+google-genai
+websockets
+
+# Real-time voice chat: browser-facing WebSocket endpoint (routes/voice_chat.py)
+flask-sock
+
+# Bengali NLP — optional; only needed when AI_CHAT_USE_EMBEDDINGS=true
+# Install with: pip install -r requirements.txt -r requirements-semantic.txt
+# torch and transformers are heavy (~2GB) and require GPU/large RAM
+# On Vostro 5568 with 8GB RAM + 2GB VRAM, keep AI_CHAT_USE_EMBEDDINGS=false
+
+# Uncomment to enable BanglaBERT semantic embeddings:
+# torch
+# transformers==4.39.3
+# sentencepiece

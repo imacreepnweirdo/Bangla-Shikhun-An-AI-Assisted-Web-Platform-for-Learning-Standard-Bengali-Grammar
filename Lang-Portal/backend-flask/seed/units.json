@@ -1,0 +1,42 @@
+[
+  {
+    "key": "dhonitattwo",
+    "title": "ধ্বনিতত্ত্ব",
+    "title_en": "Phonology",
+    "subtitle": "বর্ণ, ধ্বনি ও উচ্চারণ",
+    "icon": "🔤",
+    "color": "#1CB0F6",
+    "text_color": "#0369a1",
+    "sort_order": 1
+  },
+  {
+    "key": "shobdotottwo",
+    "title": "শব্দতত্ত্ব",
+    "title_en": "Morphology",
+    "subtitle": "পদ, শব্দ গঠন ও শ্রেণিবিভাগ",
+    "icon": "📝",
+    "color": "#FF9600",
+    "text_color": "#b45309",
+    "sort_order": 2
+  },
+  {
+    "key": "bakkotottwo",
+    "title": "বাক্যতত্ত্ব",
+    "title_en": "Syntax",
+    "subtitle": "বাক্য গঠন, কারক ও বিভক্তি",
+    "icon": "💬",
+    "color": "#58CC02",
+    "text_color": "#166534",
+    "sort_order": 3
+  },
+  {
+    "key": "orthotottwo",
+    "title": "অর্থতত্ত্ব",
+    "title_en": "Semantics",
+    "subtitle": "শব্দার্থ, বাগধারা ও প্রবাদ",
+    "icon": "💡",
+    "color": "#CE82FF",
+    "text_color": "#7e22ce",
+    "sort_order": 4
+  }
+]

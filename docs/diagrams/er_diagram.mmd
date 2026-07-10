@@ -1,0 +1,159 @@
+---
+config:
+  theme: neutral
+  er:
+    fontSize: 14
+    minEntityWidth: 120
+    entityPadding: 12
+---
+erDiagram
+    users {
+        int id PK
+        string name
+        string email UK
+        string password_hash
+        string role
+        string goal
+        string klass
+    }
+    tracks {
+        int id PK
+        string key UK
+        string name
+        int min_level
+        int max_level
+    }
+    units {
+        int id PK
+        string key UK
+        string title
+        string title_en
+    }
+    track_units {
+        int track_id PK, FK
+        int unit_id PK, FK
+        int sort_order
+    }
+    grammar_topics {
+        int id PK
+        int unit_id FK
+        string key UK
+        string title
+    }
+    lessons {
+        int id PK
+        int topic_id FK
+        int unit_id FK
+        string key UK
+        string title
+        int level
+        string source
+    }
+    lesson_sections {
+        int id PK
+        int lesson_id FK
+        int sort_order
+        string section_type
+        string body
+    }
+    words {
+        int id PK
+        string bangla
+        string english
+        string part_of_speech
+    }
+    practice_items {
+        int id PK
+        string item_type
+        int topic_id FK
+        int lesson_id FK
+        int word_id FK
+        int level
+        string question
+        string status
+        int generation_batch_id FK
+    }
+    user_reviews {
+        int id PK
+        int user_id FK
+        int practice_item_id FK
+        real ease_factor
+        int interval_days
+        string next_review_at
+    }
+    daily_sessions {
+        int id PK
+        int user_id FK
+        string session_date
+        string status
+    }
+    daily_practice_items {
+        int id PK
+        int daily_session_id FK
+        int practice_item_id FK
+        int position
+        int answered_correct
+    }
+    user_progress {
+        int id PK
+        int user_id FK
+        int lesson_id FK
+        string status
+        int score
+        int xp_earned
+    }
+    xp_history {
+        int id PK
+        int user_id FK
+        int delta
+        string reason
+    }
+    achievements {
+        int id PK
+        string key UK
+        string title
+        string criteria_json
+    }
+    user_achievements {
+        int user_id PK, FK
+        int achievement_id PK, FK
+        string unlocked_at
+    }
+    generation_batches {
+        int id PK
+        int requested_by FK
+        int lesson_id FK
+        string item_type
+        string model
+        string status
+    }
+    content_reviews {
+        int id PK
+        int practice_item_id FK
+        int reviewer_id FK
+        string action
+        string new_status
+    }
+
+    tracks ||--o{ track_units : "contains"
+    units ||--o{ track_units : "belongs to"
+    units ||--o{ grammar_topics : "has"
+    grammar_topics ||--o{ lessons : "has"
+    lessons ||--o{ lesson_sections : "composed of"
+    grammar_topics ||--o{ practice_items : "categorizes"
+    lessons ||--o{ practice_items : "drills"
+    words ||--o{ practice_items : "used in"
+    users ||--o{ user_reviews : "tracks"
+    practice_items ||--o{ user_reviews : "reviewed via"
+    users ||--o{ daily_sessions : "does"
+    daily_sessions ||--o{ daily_practice_items : "includes"
+    practice_items ||--o{ daily_practice_items : "appears in"
+    users ||--o{ user_progress : "achieves"
+    lessons ||--o{ user_progress : "measured by"
+    users ||--o{ xp_history : "earns"
+    users ||--o{ user_achievements : "unlocks"
+    achievements ||--o{ user_achievements : "granted as"
+    users ||--o{ generation_batches : "requests"
+    generation_batches ||--o{ practice_items : "produces"
+    practice_items ||--o{ content_reviews : "audited by"
+    users ||--o{ content_reviews : "reviews"

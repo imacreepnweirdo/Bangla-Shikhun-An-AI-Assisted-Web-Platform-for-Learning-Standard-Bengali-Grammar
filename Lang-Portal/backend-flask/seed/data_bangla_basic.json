@@ -1,0 +1,59 @@
+[
+  {
+    "bengali": "উন্নয়ন",
+    "transliteration": "unnayan",
+    "english": "development",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["উপসর্গ", "ণত্ব"],
+    "phonetic_hint": "উন্-নো-য়োন"
+  },
+  {
+    "bengali": "কর্তব্য",
+    "transliteration": "kortobbo",
+    "english": "duty",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["ষত্ব"],
+    "phonetic_hint": "কর্-তব্-বো"
+  },
+  {
+    "bengali": "বিদ্যালয়",
+    "transliteration": "biddaloy",
+    "english": "school",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["য-ফলা"],
+    "phonetic_hint": "বিদ্-দা-লয়"
+  },
+  {
+    "bengali": "শিক্ষা",
+    "transliteration": "shikkha",
+    "english": "education",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["যুক্তব্যঞ্জন"],
+    "phonetic_hint": "শিক্-খা"
+  },
+  {
+    "bengali": "প্রয়োজন",
+    "transliteration": "proyojon",
+    "english": "need / necessary",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["উপসর্গ"],
+    "phonetic_hint": "প্র-য়ো-জন"
+  },
+  {
+    "bengali": "সন্ধি",
+    "transliteration": "shondhi",
+    "english": "sandhi (phonetic combination)",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["সন্ধি"],
+    "phonetic_hint": "শোন্-ধি"
+  },
+  {
+    "bengali": "সমাস",
+    "transliteration": "shomash",
+    "english": "compound (samasa)",
+    "part_of_speech": "বিশেষ্য",
+    "grammar_tags": ["সমাস"],
+    "phonetic_hint": "শো-মাশ"
+  }
+]
+

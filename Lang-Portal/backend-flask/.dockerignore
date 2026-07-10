@@ -1,0 +1,21 @@
+# Ignore local environment/dependencies
+venv/
+.venv/
+env/
+node_modules/
+__pycache__/
+*.pyc
+
+# Ignore the models (we mount them via volumes at runtime)
+models/
+
+# Ignore source control and logs
+.git/
+.gitignore
+*.log
+.DS_Store
+
+# Ignore IDE specific folders
+.vscode/
+.windsurf/
+.cursor/

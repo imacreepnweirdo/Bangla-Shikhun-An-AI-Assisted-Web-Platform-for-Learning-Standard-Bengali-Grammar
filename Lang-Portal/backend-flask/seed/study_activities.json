@@ -1,0 +1,5 @@
+[
+  {"name": "Typing Tutor", "url": "http://localhost:8080", "preview_url": "/assets/study_activities/typing-tutor.png"},
+  {"name": "সন্ধি-বিচ্ছেদ", "url": "http://localhost:5173/study_activities/6/sandhi_bichhed", "preview_url": "/assets/study_activities/sandhi-bichhed.png"},
+  {"name": "সমাস বিশ্লেষণ", "url": "http://localhost:5173/study_activities/7/samasa_analysis", "preview_url": "/assets/study_activities/samasa-analysis.png"}
+]
