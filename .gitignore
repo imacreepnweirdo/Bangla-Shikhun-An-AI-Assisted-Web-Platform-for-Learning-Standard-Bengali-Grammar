@@ -3,6 +3,11 @@
 .env.local
 .env.*.local
 
+# API keys and secrets
+*_keys.json
+*_secrets.json
+gemini_keys.json
+
 # Database files
 *.db
 *.sqlite
